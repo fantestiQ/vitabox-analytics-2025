@@ -1,0 +1,2501 @@
+cliente_id,data_cadastro,estado,canal_aquisicao,plano,data_cancelamento,motivo_informado,churn,tempo_ativo_dias
+C0001,2024-09-26,SP,Orgânico/SEO,Básico,2025-01-01,Não informado,True,97.0
+C0002,2025-08-06,SP,Orgânico/SEO,Básico,2025-10-21,Preço / custo-benefício,True,76.0
+C0003,2024-10-23,PR,Orgânico/SEO,Básico,2025-09-07,Não informado,True,319.0
+C0004,2025-05-19,RS,Orgânico/SEO,Básico,2025-10-14,Preço / custo-benefício,True,148.0
+C0005,2025-05-25,SP,Orgânico/SEO,Básico,2025-10-02,Preço / custo-benefício,True,130.0
+C0006,2025-04-18,SP,Orgânico/SEO,Básico,2025-05-24,Falta de uso / acúmulo de produtos,True,36.0
+C0007,2025-01-17,BA,Orgânico/SEO,Básico,2025-02-11,Preço / custo-benefício,True,25.0
+C0008,2025-03-21,SP,Orgânico/SEO,Básico,2025-11-06,Outros,True,230.0
+C0009,2025-06-04,SP,Orgânico/SEO,Básico,2025-08-18,Problemas na entrega,True,75.0
+C0010,2025-08-14,BA,Orgânico/SEO,Básico,2025-12-09,Falta de uso / acúmulo de produtos,True,117.0
+C0011,2025-10-10,PR,Orgânico/SEO,Básico,2025-11-11,Preço / custo-benefício,True,32.0
+C0012,2024-11-13,SC,Orgânico/SEO,Básico,2025-10-28,Não informado,True,349.0
+C0013,2025-05-07,SP,Orgânico/SEO,Básico,2025-11-28,Falta de uso / acúmulo de produtos,True,205.0
+C0014,2025-11-19,SP,Orgânico/SEO,Básico,2025-12-20,Falta de uso / acúmulo de produtos,True,31.0
+C0015,2025-03-12,SP,Orgânico/SEO,Básico,2025-10-05,Não informado,True,207.0
+C0016,2025-08-22,MG,Orgânico/SEO,Básico,2025-10-29,Preço / custo-benefício,True,68.0
+C0017,2025-02-24,SP,Orgânico/SEO,Básico,2025-05-20,Problemas na entrega,True,85.0
+C0018,2025-07-05,PE,Orgânico/SEO,Básico,2025-12-26,Preço / custo-benefício,True,174.0
+C0019,2024-11-29,GO,Orgânico/SEO,Básico,2025-07-07,Outros,True,220.0
+C0020,2025-06-24,PE,Orgânico/SEO,Básico,2025-08-19,Outros,True,56.0
+C0021,2025-07-06,SP,Orgânico/SEO,Básico,2025-10-06,Não informado,True,92.0
+C0022,2024-10-23,SC,Orgânico/SEO,Básico,2025-02-03,Outros,True,103.0
+C0023,2025-09-12,SP,Orgânico/SEO,Básico,2025-11-21,Falta de uso / acúmulo de produtos,True,70.0
+C0024,2024-11-20,SP,Orgânico/SEO,Básico,2025-06-02,Preço / custo-benefício,True,194.0
+C0025,2025-01-08,SP,Orgânico/SEO,Básico,2025-03-22,Outros,True,73.0
+C0026,2025-08-15,RJ,Orgânico/SEO,Básico,2025-11-02,Falta de uso / acúmulo de produtos,True,79.0
+C0027,2024-11-02,PE,Orgânico/SEO,Básico,2025-03-30,Não informado,True,148.0
+C0028,2024-08-13,SP,Orgânico/SEO,Básico,2025-09-01,Não informado,True,384.0
+C0029,2025-05-17,RJ,Orgânico/SEO,Básico,2025-08-16,Falta de uso / acúmulo de produtos,True,91.0
+C0030,2025-03-12,RS,Orgânico/SEO,Básico,2025-10-28,Não informado,True,230.0
+C0031,2025-07-25,RS,Orgânico/SEO,Básico,2025-09-15,Falta de uso / acúmulo de produtos,True,52.0
+C0032,2025-01-02,SP,Orgânico/SEO,Básico,2025-04-08,Preço / custo-benefício,True,96.0
+C0033,2025-09-16,SP,Orgânico/SEO,Básico,2025-11-12,Não informado,True,57.0
+C0034,2024-07-12,SP,Orgânico/SEO,Básico,2025-02-18,Preço / custo-benefício,True,221.0
+C0035,2025-01-23,RJ,Orgânico/SEO,Básico,2025-04-18,Outros,True,85.0
+C0036,2025-10-02,MG,Orgânico/SEO,Básico,2025-11-23,Falta de uso / acúmulo de produtos,True,52.0
+C0037,2025-02-23,RJ,Orgânico/SEO,Básico,2025-06-18,Preço / custo-benefício,True,115.0
+C0038,2024-05-03,SP,Orgânico/SEO,Básico,2025-04-14,Falta de uso / acúmulo de produtos,True,346.0
+C0039,2025-02-02,RJ,Orgânico/SEO,Básico,2025-12-14,Problemas na entrega,True,315.0
+C0040,2025-03-15,SP,Orgânico/SEO,Básico,2025-08-15,Preço / custo-benefício,True,153.0
+C0041,2025-03-31,SP,Orgânico/SEO,Básico,2025-10-15,Falta de uso / acúmulo de produtos,True,198.0
+C0042,2025-04-16,SP,Orgânico/SEO,Básico,2025-06-08,Preço / custo-benefício,True,53.0
+C0043,2025-04-23,PE,Orgânico/SEO,Básico,2025-06-13,Falta de uso / acúmulo de produtos,True,51.0
+C0044,2024-11-18,PR,Orgânico/SEO,Básico,2025-03-19,Outros,True,121.0
+C0045,2025-02-12,GO,Orgânico/SEO,Básico,2025-11-22,Falta de uso / acúmulo de produtos,True,283.0
+C0046,2025-08-19,SP,Orgânico/SEO,Básico,,,False,
+C0047,2025-02-17,MG,Orgânico/SEO,Básico,,,False,
+C0048,2025-07-14,SP,Orgânico/SEO,Básico,,,False,
+C0049,2024-10-18,RJ,Orgânico/SEO,Básico,,,False,
+C0050,2025-08-19,SP,Orgânico/SEO,Básico,,,False,
+C0051,2024-08-25,SP,Orgânico/SEO,Básico,,,False,
+C0052,2024-06-29,SP,Orgânico/SEO,Básico,,,False,
+C0053,2025-03-16,RJ,Orgânico/SEO,Básico,,,False,
+C0054,2025-05-06,SP,Orgânico/SEO,Básico,,,False,
+C0055,2023-04-06,MG,Orgânico/SEO,Básico,,,False,
+C0056,2025-06-15,SP,Orgânico/SEO,Básico,,,False,
+C0057,2024-11-18,PR,Orgânico/SEO,Básico,,,False,
+C0058,2025-06-02,RS,Orgânico/SEO,Básico,,,False,
+C0059,2024-12-11,SP,Orgânico/SEO,Básico,,,False,
+C0060,2025-06-30,PE,Orgânico/SEO,Básico,,,False,
+C0061,2023-10-20,BA,Orgânico/SEO,Básico,,,False,
+C0062,2023-07-29,MG,Orgânico/SEO,Básico,,,False,
+C0063,2023-08-05,GO,Orgânico/SEO,Básico,,,False,
+C0064,2023-09-28,PE,Orgânico/SEO,Básico,,,False,
+C0065,2023-08-23,RS,Orgânico/SEO,Básico,,,False,
+C0066,2024-03-26,SP,Orgânico/SEO,Básico,,,False,
+C0067,2023-08-08,SP,Orgânico/SEO,Básico,,,False,
+C0068,2023-07-01,RJ,Orgânico/SEO,Básico,,,False,
+C0069,2024-06-12,MG,Orgânico/SEO,Básico,,,False,
+C0070,2025-02-23,RJ,Orgânico/SEO,Básico,,,False,
+C0071,2023-06-09,SP,Orgânico/SEO,Básico,,,False,
+C0072,2024-05-31,MG,Orgânico/SEO,Básico,,,False,
+C0073,2024-10-19,RJ,Orgânico/SEO,Básico,,,False,
+C0074,2024-12-02,MG,Orgânico/SEO,Básico,,,False,
+C0075,2023-05-11,SP,Orgânico/SEO,Básico,,,False,
+C0076,2024-12-29,SP,Orgânico/SEO,Básico,,,False,
+C0077,2023-02-26,RJ,Orgânico/SEO,Básico,,,False,
+C0078,2023-09-14,SC,Orgânico/SEO,Básico,,,False,
+C0079,2023-12-01,SC,Orgânico/SEO,Básico,,,False,
+C0080,2025-04-21,SP,Orgânico/SEO,Básico,,,False,
+C0081,2023-08-02,MG,Orgânico/SEO,Básico,,,False,
+C0082,2025-02-13,SP,Orgânico/SEO,Básico,,,False,
+C0083,2025-08-28,SP,Orgânico/SEO,Básico,,,False,
+C0084,2025-07-31,MG,Orgânico/SEO,Básico,,,False,
+C0085,2023-11-15,MG,Orgânico/SEO,Básico,,,False,
+C0086,2023-05-02,RJ,Orgânico/SEO,Básico,,,False,
+C0087,2023-08-30,PR,Orgânico/SEO,Básico,,,False,
+C0088,2025-01-31,BA,Orgânico/SEO,Básico,,,False,
+C0089,2023-08-06,SP,Orgânico/SEO,Básico,,,False,
+C0090,2024-10-06,MG,Orgânico/SEO,Básico,,,False,
+C0091,2024-01-22,SP,Orgânico/SEO,Básico,,,False,
+C0092,2025-01-29,MG,Orgânico/SEO,Básico,,,False,
+C0093,2024-08-29,GO,Orgânico/SEO,Básico,,,False,
+C0094,2024-08-10,SP,Orgânico/SEO,Básico,,,False,
+C0095,2025-02-12,RJ,Orgânico/SEO,Básico,,,False,
+C0096,2025-07-27,RS,Orgânico/SEO,Básico,,,False,
+C0097,2024-01-13,GO,Orgânico/SEO,Básico,,,False,
+C0098,2024-06-17,SP,Orgânico/SEO,Básico,,,False,
+C0099,2024-09-17,SP,Orgânico/SEO,Básico,,,False,
+C0100,2025-03-23,MG,Orgânico/SEO,Básico,,,False,
+C0101,2024-05-03,SP,Orgânico/SEO,Básico,,,False,
+C0102,2024-01-22,SP,Orgânico/SEO,Básico,,,False,
+C0103,2025-04-15,RS,Orgânico/SEO,Básico,,,False,
+C0104,2025-07-25,SP,Orgânico/SEO,Básico,,,False,
+C0105,2024-07-25,BA,Orgânico/SEO,Básico,,,False,
+C0106,2023-05-10,SP,Orgânico/SEO,Básico,,,False,
+C0107,2023-11-03,RJ,Orgânico/SEO,Básico,,,False,
+C0108,2024-04-15,SP,Orgânico/SEO,Básico,,,False,
+C0109,2024-11-30,RS,Orgânico/SEO,Básico,,,False,
+C0110,2024-10-29,DF,Orgânico/SEO,Básico,,,False,
+C0111,2025-03-21,SC,Orgânico/SEO,Básico,,,False,
+C0112,2023-03-01,PE,Orgânico/SEO,Básico,,,False,
+C0113,2024-04-18,BA,Orgânico/SEO,Básico,,,False,
+C0114,2024-11-28,SP,Orgânico/SEO,Básico,,,False,
+C0115,2025-08-26,PE,Orgânico/SEO,Básico,,,False,
+C0116,2023-06-16,SP,Orgânico/SEO,Básico,,,False,
+C0117,2025-05-16,MG,Orgânico/SEO,Básico,,,False,
+C0118,2023-02-08,RJ,Orgânico/SEO,Básico,,,False,
+C0119,2023-08-07,SP,Orgânico/SEO,Básico,,,False,
+C0120,2025-04-15,RS,Orgânico/SEO,Básico,,,False,
+C0121,2025-02-17,SP,Orgânico/SEO,Básico,,,False,
+C0122,2025-08-13,SP,Orgânico/SEO,Básico,,,False,
+C0123,2024-08-24,PR,Orgânico/SEO,Básico,,,False,
+C0124,2024-09-08,SP,Orgânico/SEO,Básico,,,False,
+C0125,2024-06-23,SP,Orgânico/SEO,Básico,,,False,
+C0126,2024-06-01,RS,Orgânico/SEO,Básico,,,False,
+C0127,2024-06-03,SP,Orgânico/SEO,Básico,,,False,
+C0128,2023-11-05,SP,Orgânico/SEO,Básico,,,False,
+C0129,2025-04-21,SC,Orgânico/SEO,Básico,,,False,
+C0130,2024-01-05,MG,Orgânico/SEO,Básico,,,False,
+C0131,2024-09-03,SP,Orgânico/SEO,Básico,,,False,
+C0132,2024-10-28,MG,Orgânico/SEO,Básico,,,False,
+C0133,2024-06-25,MG,Orgânico/SEO,Básico,,,False,
+C0134,2024-09-03,RS,Orgânico/SEO,Básico,,,False,
+C0135,2023-03-19,BA,Orgânico/SEO,Básico,,,False,
+C0136,2023-11-28,BA,Orgânico/SEO,Básico,,,False,
+C0137,2024-04-01,SP,Orgânico/SEO,Básico,,,False,
+C0138,2024-02-10,SP,Orgânico/SEO,Básico,,,False,
+C0139,2025-06-12,RJ,Orgânico/SEO,Básico,,,False,
+C0140,2025-06-02,SP,Orgânico/SEO,Básico,,,False,
+C0141,2024-12-08,BA,Orgânico/SEO,Básico,,,False,
+C0142,2024-01-01,RJ,Orgânico/SEO,Básico,,,False,
+C0143,2023-03-21,SP,Orgânico/SEO,Básico,,,False,
+C0144,2025-01-18,SC,Orgânico/SEO,Básico,,,False,
+C0145,2025-05-20,SC,Orgânico/SEO,Básico,,,False,
+C0146,2024-05-11,SP,Orgânico/SEO,Básico,,,False,
+C0147,2025-03-27,SP,Orgânico/SEO,Básico,,,False,
+C0148,2025-07-04,RJ,Orgânico/SEO,Básico,,,False,
+C0149,2024-07-04,SP,Orgânico/SEO,Básico,,,False,
+C0150,2023-08-19,SP,Orgânico/SEO,Básico,,,False,
+C0151,2023-02-22,SP,Orgânico/SEO,Básico,,,False,
+C0152,2025-01-20,RJ,Orgânico/SEO,Básico,,,False,
+C0153,2024-07-19,GO,Orgânico/SEO,Básico,,,False,
+C0154,2023-06-27,SP,Orgânico/SEO,Básico,,,False,
+C0155,2023-03-24,RJ,Orgânico/SEO,Básico,,,False,
+C0156,2025-08-10,PR,Orgânico/SEO,Básico,,,False,
+C0157,2023-12-02,SP,Orgânico/SEO,Básico,,,False,
+C0158,2023-12-08,SP,Orgânico/SEO,Básico,,,False,
+C0159,2024-09-20,SP,Orgânico/SEO,Básico,,,False,
+C0160,2024-01-13,SC,Orgânico/SEO,Básico,,,False,
+C0161,2025-06-17,SP,Orgânico/SEO,Básico,,,False,
+C0162,2024-11-08,SP,Orgânico/SEO,Básico,,,False,
+C0163,2024-01-06,SP,Orgânico/SEO,Básico,,,False,
+C0164,2023-10-12,DF,Orgânico/SEO,Básico,,,False,
+C0165,2025-04-28,SP,Orgânico/SEO,Básico,,,False,
+C0166,2024-08-16,SP,Orgânico/SEO,Básico,,,False,
+C0167,2025-06-22,RJ,Orgânico/SEO,Básico,,,False,
+C0168,2023-12-25,RS,Orgânico/SEO,Básico,,,False,
+C0169,2023-02-20,BA,Orgânico/SEO,Básico,,,False,
+C0170,2025-06-04,MG,Orgânico/SEO,Básico,,,False,
+C0171,2023-09-16,RS,Orgânico/SEO,Básico,,,False,
+C0172,2025-04-14,PR,Orgânico/SEO,Básico,,,False,
+C0173,2024-12-06,SP,Orgânico/SEO,Básico,,,False,
+C0174,2023-09-09,SP,Orgânico/SEO,Básico,,,False,
+C0175,2025-01-20,SP,Orgânico/SEO,Básico,,,False,
+C0176,2023-04-19,SP,Orgânico/SEO,Básico,,,False,
+C0177,2024-02-08,SC,Orgânico/SEO,Básico,,,False,
+C0178,2024-01-05,MG,Orgânico/SEO,Básico,,,False,
+C0179,2024-10-16,MG,Orgânico/SEO,Básico,,,False,
+C0180,2024-06-22,MG,Orgânico/SEO,Básico,,,False,
+C0181,2024-09-04,RJ,Orgânico/SEO,Básico,,,False,
+C0182,2024-04-28,RJ,Orgânico/SEO,Básico,,,False,
+C0183,2025-01-03,BA,Orgânico/SEO,Básico,,,False,
+C0184,2023-07-03,RJ,Orgânico/SEO,Básico,,,False,
+C0185,2024-12-14,SP,Orgânico/SEO,Básico,,,False,
+C0186,2023-03-20,DF,Orgânico/SEO,Básico,,,False,
+C0187,2023-04-23,PE,Orgânico/SEO,Básico,,,False,
+C0188,2024-12-19,SP,Orgânico/SEO,Básico,,,False,
+C0189,2023-07-01,SP,Orgânico/SEO,Básico,,,False,
+C0190,2025-02-01,SP,Orgânico/SEO,Básico,,,False,
+C0191,2023-06-07,PR,Orgânico/SEO,Básico,,,False,
+C0192,2023-06-20,GO,Orgânico/SEO,Básico,,,False,
+C0193,2025-07-05,SP,Orgânico/SEO,Básico,,,False,
+C0194,2023-07-19,RJ,Orgânico/SEO,Básico,,,False,
+C0195,2025-06-17,SP,Orgânico/SEO,Básico,,,False,
+C0196,2023-12-28,SP,Orgânico/SEO,Básico,,,False,
+C0197,2025-02-27,RJ,Orgânico/SEO,Básico,,,False,
+C0198,2025-07-12,MG,Orgânico/SEO,Básico,,,False,
+C0199,2023-05-22,RJ,Orgânico/SEO,Básico,,,False,
+C0200,2023-12-11,RS,Orgânico/SEO,Básico,,,False,
+C0201,2024-07-30,RS,Orgânico/SEO,Básico,,,False,
+C0202,2025-05-03,RJ,Orgânico/SEO,Básico,,,False,
+C0203,2023-07-28,PE,Orgânico/SEO,Básico,,,False,
+C0204,2023-07-28,SC,Orgânico/SEO,Básico,,,False,
+C0205,2024-01-16,SP,Orgânico/SEO,Básico,,,False,
+C0206,2023-08-14,SP,Orgânico/SEO,Básico,,,False,
+C0207,2023-10-12,RJ,Orgânico/SEO,Básico,,,False,
+C0208,2023-06-04,MG,Orgânico/SEO,Básico,,,False,
+C0209,2025-03-29,GO,Orgânico/SEO,Básico,,,False,
+C0210,2025-02-26,MG,Orgânico/SEO,Básico,,,False,
+C0211,2023-06-18,SP,Orgânico/SEO,Básico,,,False,
+C0212,2024-06-24,SP,Orgânico/SEO,Básico,,,False,
+C0213,2024-10-06,SC,Orgânico/SEO,Básico,,,False,
+C0214,2024-09-19,RJ,Orgânico/SEO,Básico,,,False,
+C0215,2025-08-23,SP,Orgânico/SEO,Básico,,,False,
+C0216,2024-10-02,SP,Orgânico/SEO,Básico,,,False,
+C0217,2024-11-14,SP,Orgânico/SEO,Básico,,,False,
+C0218,2023-03-04,RJ,Orgânico/SEO,Básico,,,False,
+C0219,2023-04-17,SP,Orgânico/SEO,Básico,,,False,
+C0220,2024-09-10,RJ,Orgânico/SEO,Básico,,,False,
+C0221,2025-05-22,GO,Indicação,Básico,2025-11-03,Falta de uso / acúmulo de produtos,True,165.0
+C0222,2025-01-13,RJ,Indicação,Básico,2025-07-28,Problemas na entrega,True,196.0
+C0223,2025-04-01,SP,Indicação,Básico,2025-05-28,Falta de uso / acúmulo de produtos,True,57.0
+C0224,2025-10-28,RJ,Indicação,Básico,2025-12-20,Preço / custo-benefício,True,53.0
+C0225,2025-08-01,SP,Indicação,Básico,2025-10-16,Outros,True,76.0
+C0226,2025-06-10,DF,Indicação,Básico,2025-09-15,Preço / custo-benefício,True,97.0
+C0227,2025-03-14,SC,Indicação,Básico,2025-10-20,Falta de uso / acúmulo de produtos,True,220.0
+C0228,2025-09-15,RJ,Indicação,Básico,2025-10-29,Problemas na entrega,True,44.0
+C0229,2025-06-16,SP,Indicação,Básico,2025-07-25,Outros,True,39.0
+C0230,2025-05-29,SP,Indicação,Básico,2025-07-09,Preço / custo-benefício,True,41.0
+C0231,2025-04-16,MG,Indicação,Básico,2025-06-13,Preço / custo-benefício,True,58.0
+C0232,2025-08-02,SC,Indicação,Básico,2025-08-30,Preço / custo-benefício,True,28.0
+C0233,2025-05-29,SC,Indicação,Básico,2025-07-18,Problemas na entrega,True,50.0
+C0234,2025-07-29,SP,Indicação,Básico,2025-09-11,Preço / custo-benefício,True,44.0
+C0235,2025-06-06,BA,Indicação,Básico,2025-08-14,Falta de uso / acúmulo de produtos,True,69.0
+C0236,2025-09-30,SP,Indicação,Básico,2025-11-04,Falta de uso / acúmulo de produtos,True,35.0
+C0237,2024-05-23,SP,Indicação,Básico,2025-06-19,Problemas na entrega,True,392.0
+C0238,2024-07-31,SP,Indicação,Básico,2025-04-13,Problemas na entrega,True,256.0
+C0239,2024-11-12,RJ,Indicação,Básico,2025-08-04,Não informado,True,265.0
+C0240,2025-10-01,MG,Indicação,Básico,2025-11-22,Preço / custo-benefício,True,52.0
+C0241,2024-11-24,PE,Indicação,Básico,2025-01-10,Preço / custo-benefício,True,47.0
+C0242,2025-05-31,PR,Indicação,Básico,2025-09-30,Preço / custo-benefício,True,122.0
+C0243,2025-04-03,SP,Indicação,Básico,2025-05-20,Falta de uso / acúmulo de produtos,True,47.0
+C0244,2024-09-06,BA,Indicação,Básico,2025-05-07,Não informado,True,243.0
+C0245,2025-07-30,SP,Indicação,Básico,2025-11-08,Falta de uso / acúmulo de produtos,True,101.0
+C0246,2025-06-12,SP,Indicação,Básico,,,False,
+C0247,2024-02-15,BA,Indicação,Básico,,,False,
+C0248,2024-10-03,SP,Indicação,Básico,,,False,
+C0249,2023-08-19,RS,Indicação,Básico,,,False,
+C0250,2024-04-09,PR,Indicação,Básico,,,False,
+C0251,2025-01-14,MG,Indicação,Básico,,,False,
+C0252,2024-10-19,RJ,Indicação,Básico,,,False,
+C0253,2023-05-20,SP,Indicação,Básico,,,False,
+C0254,2025-05-16,MG,Indicação,Básico,,,False,
+C0255,2025-06-30,SP,Indicação,Básico,,,False,
+C0256,2024-04-29,GO,Indicação,Básico,,,False,
+C0257,2023-12-21,RJ,Indicação,Básico,,,False,
+C0258,2024-06-19,SC,Indicação,Básico,,,False,
+C0259,2025-03-03,SP,Indicação,Básico,,,False,
+C0260,2024-04-05,RJ,Indicação,Básico,,,False,
+C0261,2023-03-01,MG,Indicação,Básico,,,False,
+C0262,2023-04-10,PR,Indicação,Básico,,,False,
+C0263,2025-03-12,DF,Indicação,Básico,,,False,
+C0264,2025-02-17,SP,Indicação,Básico,,,False,
+C0265,2025-02-03,SC,Indicação,Básico,,,False,
+C0266,2023-06-01,MG,Indicação,Básico,,,False,
+C0267,2023-07-13,SP,Indicação,Básico,,,False,
+C0268,2024-02-10,SP,Indicação,Básico,,,False,
+C0269,2023-09-08,SP,Indicação,Básico,,,False,
+C0270,2024-02-03,MG,Indicação,Básico,,,False,
+C0271,2024-07-15,PR,Indicação,Básico,,,False,
+C0272,2023-10-25,RS,Indicação,Básico,,,False,
+C0273,2023-05-29,SP,Indicação,Básico,,,False,
+C0274,2024-02-18,RJ,Indicação,Básico,,,False,
+C0275,2024-12-18,SP,Indicação,Básico,,,False,
+C0276,2024-09-10,RJ,Indicação,Básico,,,False,
+C0277,2023-12-03,BA,Indicação,Básico,,,False,
+C0278,2023-11-23,MG,Indicação,Básico,,,False,
+C0279,2024-08-08,MG,Indicação,Básico,,,False,
+C0280,2023-07-14,MG,Indicação,Básico,,,False,
+C0281,2025-04-02,SP,Indicação,Básico,,,False,
+C0282,2025-05-06,MG,Indicação,Básico,,,False,
+C0283,2023-02-25,SP,Indicação,Básico,,,False,
+C0284,2025-08-11,RS,Indicação,Básico,,,False,
+C0285,2023-02-23,RJ,Indicação,Básico,,,False,
+C0286,2024-04-11,SP,Indicação,Básico,,,False,
+C0287,2024-10-26,SP,Indicação,Básico,,,False,
+C0288,2023-12-08,SP,Indicação,Básico,,,False,
+C0289,2023-08-13,SP,Indicação,Básico,,,False,
+C0290,2023-03-18,MG,Indicação,Básico,,,False,
+C0291,2024-12-23,RJ,Indicação,Básico,,,False,
+C0292,2023-03-08,RJ,Indicação,Básico,,,False,
+C0293,2024-05-06,SP,Indicação,Básico,,,False,
+C0294,2024-02-09,SP,Indicação,Básico,,,False,
+C0295,2025-08-08,RS,Indicação,Básico,,,False,
+C0296,2025-07-03,SP,Indicação,Básico,,,False,
+C0297,2025-03-18,DF,Indicação,Básico,,,False,
+C0298,2024-12-26,RS,Indicação,Básico,,,False,
+C0299,2024-06-30,DF,Indicação,Básico,,,False,
+C0300,2023-12-29,MG,Indicação,Básico,,,False,
+C0301,2023-07-09,PR,Indicação,Básico,,,False,
+C0302,2025-08-08,RJ,Indicação,Básico,,,False,
+C0303,2024-02-01,MG,Indicação,Básico,,,False,
+C0304,2024-03-14,SC,Indicação,Básico,,,False,
+C0305,2023-06-15,RJ,Indicação,Básico,,,False,
+C0306,2023-10-21,SP,Indicação,Básico,,,False,
+C0307,2024-09-25,SP,Indicação,Básico,,,False,
+C0308,2024-03-12,RJ,Indicação,Básico,,,False,
+C0309,2024-08-10,SP,Indicação,Básico,,,False,
+C0310,2023-08-20,SC,Indicação,Básico,,,False,
+C0311,2023-04-19,DF,Indicação,Básico,,,False,
+C0312,2025-05-22,SP,Indicação,Básico,,,False,
+C0313,2024-03-17,SP,Indicação,Básico,,,False,
+C0314,2024-01-10,RS,Indicação,Básico,,,False,
+C0315,2023-10-30,SP,Indicação,Básico,,,False,
+C0316,2024-10-18,MG,Indicação,Básico,,,False,
+C0317,2024-07-19,SC,Indicação,Básico,,,False,
+C0318,2024-02-05,MG,Indicação,Básico,,,False,
+C0319,2025-07-04,SP,Indicação,Básico,,,False,
+C0320,2025-06-06,RS,Indicação,Básico,,,False,
+C0321,2023-08-08,BA,Indicação,Básico,,,False,
+C0322,2024-10-03,SP,Indicação,Básico,,,False,
+C0323,2025-08-08,SP,Indicação,Básico,,,False,
+C0324,2024-05-09,RJ,Indicação,Básico,,,False,
+C0325,2023-03-01,RJ,Indicação,Básico,,,False,
+C0326,2023-06-06,PR,Indicação,Básico,,,False,
+C0327,2024-10-27,DF,Indicação,Básico,,,False,
+C0328,2025-06-06,RJ,Indicação,Básico,,,False,
+C0329,2023-06-02,SP,Indicação,Básico,,,False,
+C0330,2024-07-04,GO,Indicação,Básico,,,False,
+C0331,2024-05-18,SP,Indicação,Básico,,,False,
+C0332,2023-10-29,SC,Indicação,Básico,,,False,
+C0333,2024-09-23,MG,Indicação,Básico,,,False,
+C0334,2025-05-15,SP,Indicação,Básico,,,False,
+C0335,2023-09-16,RJ,Indicação,Básico,,,False,
+C0336,2023-03-24,SP,Indicação,Básico,,,False,
+C0337,2024-01-08,SP,Indicação,Básico,,,False,
+C0338,2023-11-26,MG,Indicação,Básico,,,False,
+C0339,2024-12-22,RJ,Indicação,Básico,,,False,
+C0340,2024-06-24,MG,Indicação,Básico,,,False,
+C0341,2023-02-18,RJ,Indicação,Básico,,,False,
+C0342,2023-12-20,SP,Indicação,Básico,,,False,
+C0343,2024-12-30,SP,Indicação,Básico,,,False,
+C0344,2024-04-28,SP,Indicação,Básico,,,False,
+C0345,2024-07-19,SP,Indicação,Básico,,,False,
+C0346,2023-10-10,PR,Indicação,Básico,,,False,
+C0347,2023-12-01,SP,Indicação,Básico,,,False,
+C0348,2023-06-04,SC,Indicação,Básico,,,False,
+C0349,2023-04-19,RS,Indicação,Básico,,,False,
+C0350,2023-03-08,MG,Indicação,Básico,,,False,
+C0351,2025-02-04,PR,Instagram Ads,Básico,2025-07-10,Problemas na entrega,True,156.0
+C0352,2025-08-09,SP,Instagram Ads,Básico,2025-10-05,Outros,True,57.0
+C0353,2025-08-03,SP,Instagram Ads,Básico,2025-09-27,Outros,True,55.0
+C0354,2025-03-08,SP,Instagram Ads,Básico,2025-10-19,Falta de uso / acúmulo de produtos,True,225.0
+C0355,2025-05-14,RS,Instagram Ads,Básico,2025-11-06,Preço / custo-benefício,True,176.0
+C0356,2025-02-18,PR,Instagram Ads,Básico,2025-05-05,Preço / custo-benefício,True,76.0
+C0357,2025-08-17,MG,Instagram Ads,Básico,2025-12-04,Falta de uso / acúmulo de produtos,True,109.0
+C0358,2025-02-17,PR,Instagram Ads,Básico,2025-04-13,Falta de uso / acúmulo de produtos,True,55.0
+C0359,2025-07-06,BA,Instagram Ads,Básico,2025-09-05,Falta de uso / acúmulo de produtos,True,61.0
+C0360,2025-01-21,SP,Instagram Ads,Básico,2025-05-07,Falta de uso / acúmulo de produtos,True,106.0
+C0361,2025-05-18,RJ,Instagram Ads,Básico,2025-09-05,Preço / custo-benefício,True,110.0
+C0362,2025-08-16,RS,Instagram Ads,Básico,2025-10-15,Preço / custo-benefício,True,60.0
+C0363,2023-12-18,PE,Instagram Ads,Básico,2025-03-25,Preço / custo-benefício,True,463.0
+C0364,2025-07-09,DF,Instagram Ads,Básico,2025-08-17,Falta de uso / acúmulo de produtos,True,39.0
+C0365,2024-11-29,MG,Instagram Ads,Básico,2025-03-26,Não informado,True,117.0
+C0366,2025-02-24,SP,Instagram Ads,Básico,2025-04-04,Não informado,True,39.0
+C0367,2025-03-13,SP,Instagram Ads,Básico,2025-08-01,Não informado,True,141.0
+C0368,2025-02-03,PR,Instagram Ads,Básico,2025-04-04,Problemas na entrega,True,60.0
+C0369,2025-07-14,SP,Instagram Ads,Básico,2025-12-23,Preço / custo-benefício,True,162.0
+C0370,2025-02-18,MG,Instagram Ads,Básico,2025-04-14,Não informado,True,55.0
+C0371,2025-01-25,MG,Instagram Ads,Básico,2025-04-20,Não informado,True,85.0
+C0372,2024-02-20,RJ,Instagram Ads,Básico,2025-01-13,Não informado,True,328.0
+C0373,2025-01-13,RJ,Instagram Ads,Básico,2025-07-24,Preço / custo-benefício,True,192.0
+C0374,2025-06-15,MG,Instagram Ads,Básico,2025-12-17,Falta de uso / acúmulo de produtos,True,185.0
+C0375,2024-11-19,SP,Instagram Ads,Básico,2025-03-17,Preço / custo-benefício,True,118.0
+C0376,2025-05-20,RJ,Instagram Ads,Básico,2025-07-10,Problemas na entrega,True,51.0
+C0377,2025-08-23,SP,Instagram Ads,Básico,2025-11-07,Preço / custo-benefício,True,76.0
+C0378,2025-04-30,RJ,Instagram Ads,Básico,2025-09-04,Problemas na entrega,True,127.0
+C0379,2025-05-29,SC,Instagram Ads,Básico,2025-08-11,Não informado,True,74.0
+C0380,2024-10-16,RS,Instagram Ads,Básico,2025-09-13,Outros,True,332.0
+C0381,2024-03-11,RS,Instagram Ads,Básico,2025-02-22,Falta de uso / acúmulo de produtos,True,348.0
+C0382,2024-11-07,RJ,Instagram Ads,Básico,2025-01-09,Problemas na entrega,True,63.0
+C0383,2025-03-29,PR,Instagram Ads,Básico,2025-06-04,Preço / custo-benefício,True,67.0
+C0384,2025-07-03,SP,Instagram Ads,Básico,2025-07-29,Falta de uso / acúmulo de produtos,True,26.0
+C0385,2024-11-11,PR,Instagram Ads,Básico,2025-07-05,Falta de uso / acúmulo de produtos,True,236.0
+C0386,2025-04-24,RJ,Instagram Ads,Básico,2025-07-10,Preço / custo-benefício,True,77.0
+C0387,2025-04-19,SP,Instagram Ads,Básico,2025-12-04,Preço / custo-benefício,True,229.0
+C0388,2025-02-26,MG,Instagram Ads,Básico,2025-08-20,Outros,True,175.0
+C0389,2025-02-26,SP,Instagram Ads,Básico,2025-08-13,Preço / custo-benefício,True,168.0
+C0390,2025-03-21,SP,Instagram Ads,Básico,2025-05-28,Falta de uso / acúmulo de produtos,True,68.0
+C0391,2024-07-10,PR,Instagram Ads,Básico,2025-08-27,Falta de uso / acúmulo de produtos,True,413.0
+C0392,2025-05-07,SP,Instagram Ads,Básico,2025-07-22,Preço / custo-benefício,True,76.0
+C0393,2025-08-25,SP,Instagram Ads,Básico,2025-11-28,Falta de uso / acúmulo de produtos,True,95.0
+C0394,2025-10-20,RJ,Instagram Ads,Básico,2025-11-26,Problemas na entrega,True,37.0
+C0395,2025-01-07,BA,Instagram Ads,Básico,2025-03-07,Falta de uso / acúmulo de produtos,True,59.0
+C0396,2024-11-02,PE,Instagram Ads,Básico,2025-09-16,Outros,True,318.0
+C0397,2025-07-14,SP,Instagram Ads,Básico,2025-09-15,Falta de uso / acúmulo de produtos,True,63.0
+C0398,2025-04-09,MG,Instagram Ads,Básico,2025-10-04,Não informado,True,178.0
+C0399,2025-03-28,SP,Instagram Ads,Básico,2025-05-10,Falta de uso / acúmulo de produtos,True,43.0
+C0400,2025-04-20,SP,Instagram Ads,Básico,2025-07-14,Falta de uso / acúmulo de produtos,True,85.0
+C0401,2025-06-16,SP,Instagram Ads,Básico,2025-09-09,Não informado,True,85.0
+C0402,2025-05-06,BA,Instagram Ads,Básico,2025-10-23,Preço / custo-benefício,True,170.0
+C0403,2025-05-23,RJ,Instagram Ads,Básico,2025-10-15,Outros,True,145.0
+C0404,2025-06-17,RJ,Instagram Ads,Básico,2025-08-03,Problemas na entrega,True,47.0
+C0405,2025-03-18,SP,Instagram Ads,Básico,2025-04-22,Não informado,True,35.0
+C0406,2025-03-23,RJ,Instagram Ads,Básico,2025-10-11,Preço / custo-benefício,True,202.0
+C0407,2025-02-13,SP,Instagram Ads,Básico,2025-05-23,Preço / custo-benefício,True,99.0
+C0408,2025-05-05,SP,Instagram Ads,Básico,2025-08-13,Preço / custo-benefício,True,100.0
+C0409,2025-02-13,SP,Instagram Ads,Básico,2025-04-26,Problemas na entrega,True,72.0
+C0410,2025-08-09,RJ,Instagram Ads,Básico,2025-10-20,Preço / custo-benefício,True,72.0
+C0411,2025-05-18,SC,Instagram Ads,Básico,2025-11-29,Falta de uso / acúmulo de produtos,True,195.0
+C0412,2025-01-01,MG,Instagram Ads,Básico,2025-06-02,Preço / custo-benefício,True,152.0
+C0413,2025-10-28,RJ,Instagram Ads,Básico,2025-12-19,Problemas na entrega,True,52.0
+C0414,2025-03-05,RS,Instagram Ads,Básico,2025-08-18,Preço / custo-benefício,True,166.0
+C0415,2024-09-22,MG,Instagram Ads,Básico,2025-01-04,Falta de uso / acúmulo de produtos,True,104.0
+C0416,2025-05-17,GO,Instagram Ads,Básico,2025-10-09,Não informado,True,145.0
+C0417,2024-09-13,RJ,Instagram Ads,Básico,2025-04-13,Problemas na entrega,True,212.0
+C0418,2025-04-09,SP,Instagram Ads,Básico,2025-06-21,Preço / custo-benefício,True,73.0
+C0419,2025-05-09,SP,Instagram Ads,Básico,2025-07-24,Não informado,True,76.0
+C0420,2025-06-25,MG,Instagram Ads,Básico,2025-11-24,Problemas na entrega,True,152.0
+C0421,2025-11-06,SP,Instagram Ads,Básico,2025-12-23,Falta de uso / acúmulo de produtos,True,47.0
+C0422,2025-06-17,RJ,Instagram Ads,Básico,2025-11-28,Não informado,True,164.0
+C0423,2025-08-13,PR,Instagram Ads,Básico,2025-09-08,Preço / custo-benefício,True,26.0
+C0424,2024-11-24,RS,Instagram Ads,Básico,2025-01-09,Problemas na entrega,True,46.0
+C0425,2025-03-07,PR,Instagram Ads,Básico,2025-05-31,Preço / custo-benefício,True,85.0
+C0426,2025-05-10,SP,Instagram Ads,Básico,2025-09-10,Outros,True,123.0
+C0427,2024-09-12,SP,Instagram Ads,Básico,2025-03-27,Preço / custo-benefício,True,196.0
+C0428,2025-06-29,RS,Instagram Ads,Básico,2025-11-03,Falta de uso / acúmulo de produtos,True,127.0
+C0429,2025-01-25,SP,Instagram Ads,Básico,2025-07-01,Falta de uso / acúmulo de produtos,True,157.0
+C0430,2025-02-20,RS,Instagram Ads,Básico,2025-07-06,Preço / custo-benefício,True,136.0
+C0431,2025-06-12,SP,Instagram Ads,Básico,2025-08-12,Não informado,True,61.0
+C0432,2025-05-18,PR,Instagram Ads,Básico,2025-12-03,Outros,True,199.0
+C0433,2024-12-17,RJ,Instagram Ads,Básico,2025-08-11,Falta de uso / acúmulo de produtos,True,237.0
+C0434,2025-10-08,RJ,Instagram Ads,Básico,2025-11-28,Problemas na entrega,True,51.0
+C0435,2024-11-08,DF,Instagram Ads,Básico,2025-01-24,Falta de uso / acúmulo de produtos,True,77.0
+C0436,2025-10-10,SP,Instagram Ads,Básico,2025-12-08,Preço / custo-benefício,True,59.0
+C0437,2025-07-06,GO,Instagram Ads,Básico,2025-08-02,Falta de uso / acúmulo de produtos,True,27.0
+C0438,2025-05-19,RJ,Instagram Ads,Básico,2025-08-24,Não informado,True,97.0
+C0439,2025-02-27,SP,Instagram Ads,Básico,2025-03-25,Outros,True,26.0
+C0440,2025-01-13,RS,Instagram Ads,Básico,2025-03-07,Preço / custo-benefício,True,53.0
+C0441,2024-03-10,PR,Instagram Ads,Básico,2025-03-24,Não informado,True,379.0
+C0442,2024-11-28,SP,Instagram Ads,Básico,2025-07-20,Preço / custo-benefício,True,234.0
+C0443,2025-08-19,SP,Instagram Ads,Básico,2025-09-22,Não informado,True,34.0
+C0444,2024-08-22,PR,Instagram Ads,Básico,2025-04-11,Preço / custo-benefício,True,232.0
+C0445,2025-10-03,DF,Instagram Ads,Básico,2025-12-10,Não informado,True,68.0
+C0446,2025-05-03,SP,Instagram Ads,Básico,2025-07-12,Não informado,True,70.0
+C0447,2025-02-05,SP,Instagram Ads,Básico,2025-04-02,Falta de uso / acúmulo de produtos,True,56.0
+C0448,2025-03-28,MG,Instagram Ads,Básico,2025-06-05,Falta de uso / acúmulo de produtos,True,69.0
+C0449,2025-01-28,RJ,Instagram Ads,Básico,2025-05-31,Preço / custo-benefício,True,123.0
+C0450,2024-08-15,SP,Instagram Ads,Básico,2025-01-01,Outros,True,139.0
+C0451,2025-01-06,RJ,Instagram Ads,Básico,2025-02-15,Problemas na entrega,True,40.0
+C0452,2025-03-07,SP,Instagram Ads,Básico,2025-05-14,Preço / custo-benefício,True,68.0
+C0453,2025-04-28,SC,Instagram Ads,Básico,2025-09-30,Falta de uso / acúmulo de produtos,True,155.0
+C0454,2024-08-09,DF,Instagram Ads,Básico,2025-01-16,Preço / custo-benefício,True,160.0
+C0455,2024-12-31,RJ,Instagram Ads,Básico,2025-03-14,Problemas na entrega,True,73.0
+C0456,2025-02-11,SC,Instagram Ads,Básico,2025-03-30,Falta de uso / acúmulo de produtos,True,47.0
+C0457,2025-01-25,PR,Instagram Ads,Básico,2025-08-19,Preço / custo-benefício,True,206.0
+C0458,2025-06-15,SP,Instagram Ads,Básico,2025-10-09,Problemas na entrega,True,116.0
+C0459,2024-12-16,MG,Instagram Ads,Básico,2025-04-27,Preço / custo-benefício,True,132.0
+C0460,2025-09-21,RS,Instagram Ads,Básico,2025-12-23,Falta de uso / acúmulo de produtos,True,93.0
+C0461,2025-03-26,SP,Instagram Ads,Básico,2025-05-17,Outros,True,52.0
+C0462,2025-02-03,RJ,Instagram Ads,Básico,2025-11-29,Falta de uso / acúmulo de produtos,True,299.0
+C0463,2025-06-08,RJ,Instagram Ads,Básico,2025-08-02,Problemas na entrega,True,55.0
+C0464,2025-08-06,SP,Instagram Ads,Básico,2025-10-30,Outros,True,85.0
+C0465,2025-09-23,RJ,Instagram Ads,Básico,2025-11-09,Preço / custo-benefício,True,47.0
+C0466,2024-12-01,SP,Instagram Ads,Básico,2025-04-03,Falta de uso / acúmulo de produtos,True,123.0
+C0467,2024-09-28,PR,Instagram Ads,Básico,2025-02-24,Preço / custo-benefício,True,149.0
+C0468,2024-12-25,RJ,Instagram Ads,Básico,2025-03-05,Preço / custo-benefício,True,70.0
+C0469,2025-09-22,SP,Instagram Ads,Básico,2025-11-12,Não informado,True,51.0
+C0470,2024-12-28,PR,Instagram Ads,Básico,2025-03-19,Falta de uso / acúmulo de produtos,True,81.0
+C0471,2024-07-25,DF,Instagram Ads,Básico,2025-04-27,Preço / custo-benefício,True,276.0
+C0472,2025-05-23,PR,Instagram Ads,Básico,2025-07-15,Preço / custo-benefício,True,53.0
+C0473,2024-12-16,RJ,Instagram Ads,Básico,2025-03-11,Problemas na entrega,True,85.0
+C0474,2025-10-13,RJ,Instagram Ads,Básico,2025-12-19,Preço / custo-benefício,True,67.0
+C0475,2025-07-12,MG,Instagram Ads,Básico,2025-09-14,Preço / custo-benefício,True,64.0
+C0476,2025-01-07,PE,Instagram Ads,Básico,2025-08-24,Outros,True,229.0
+C0477,2025-06-21,PE,Instagram Ads,Básico,2025-09-16,Preço / custo-benefício,True,87.0
+C0478,2025-09-13,RS,Instagram Ads,Básico,2025-11-09,Não informado,True,57.0
+C0479,2025-07-05,DF,Instagram Ads,Básico,2025-08-22,Preço / custo-benefício,True,48.0
+C0480,2025-07-20,SC,Instagram Ads,Básico,2025-09-09,Outros,True,51.0
+C0481,2025-04-24,RJ,Instagram Ads,Básico,2025-07-19,Problemas na entrega,True,86.0
+C0482,2025-05-14,RJ,Instagram Ads,Básico,2025-09-06,Outros,True,115.0
+C0483,2025-05-07,DF,Instagram Ads,Básico,2025-10-14,Preço / custo-benefício,True,160.0
+C0484,2025-06-11,SP,Instagram Ads,Básico,2025-12-01,Preço / custo-benefício,True,173.0
+C0485,2025-04-08,MG,Instagram Ads,Básico,2025-11-29,Falta de uso / acúmulo de produtos,True,235.0
+C0486,2025-03-29,BA,Instagram Ads,Básico,2025-09-19,Preço / custo-benefício,True,174.0
+C0487,2025-01-25,SP,Instagram Ads,Básico,2025-03-24,Preço / custo-benefício,True,58.0
+C0488,2025-03-18,RS,Instagram Ads,Básico,2025-07-24,Não informado,True,128.0
+C0489,2024-11-28,MG,Instagram Ads,Básico,2025-01-08,Não informado,True,41.0
+C0490,2025-07-27,MG,Instagram Ads,Básico,2025-12-27,Falta de uso / acúmulo de produtos,True,153.0
+C0491,2025-07-20,SP,Instagram Ads,Básico,2025-08-27,Falta de uso / acúmulo de produtos,True,38.0
+C0492,2025-04-04,DF,Instagram Ads,Básico,2025-05-24,Não informado,True,50.0
+C0493,2024-07-21,SP,Instagram Ads,Básico,2025-07-22,Não informado,True,366.0
+C0494,2025-02-11,PE,Instagram Ads,Básico,2025-10-31,Preço / custo-benefício,True,262.0
+C0495,2025-02-15,GO,Instagram Ads,Básico,2025-06-30,Preço / custo-benefício,True,135.0
+C0496,2024-12-23,SP,Instagram Ads,Básico,2025-04-27,Outros,True,125.0
+C0497,2024-07-17,SP,Instagram Ads,Básico,2025-02-08,Falta de uso / acúmulo de produtos,True,206.0
+C0498,2025-05-19,RJ,Instagram Ads,Básico,2025-06-17,Preço / custo-benefício,True,29.0
+C0499,2024-03-28,BA,Instagram Ads,Básico,2025-02-01,Problemas na entrega,True,310.0
+C0500,2024-11-12,RS,Instagram Ads,Básico,2025-05-12,Não informado,True,181.0
+C0501,2025-07-17,SP,Instagram Ads,Básico,2025-10-05,Não informado,True,80.0
+C0502,2024-10-25,DF,Instagram Ads,Básico,2025-02-18,Não informado,True,116.0
+C0503,2025-01-07,RJ,Instagram Ads,Básico,2025-04-26,Problemas na entrega,True,109.0
+C0504,2024-10-12,SP,Instagram Ads,Básico,2025-02-09,Outros,True,120.0
+C0505,2025-05-12,SP,Instagram Ads,Básico,2025-10-01,Outros,True,142.0
+C0506,2024-11-07,BA,Instagram Ads,Básico,2025-05-14,Falta de uso / acúmulo de produtos,True,188.0
+C0507,2024-12-29,MG,Instagram Ads,Básico,2025-02-15,Falta de uso / acúmulo de produtos,True,48.0
+C0508,2025-10-28,MG,Instagram Ads,Básico,2025-12-23,Falta de uso / acúmulo de produtos,True,56.0
+C0509,2025-01-05,RJ,Instagram Ads,Básico,2025-07-04,Falta de uso / acúmulo de produtos,True,180.0
+C0510,2025-08-03,SP,Instagram Ads,Básico,2025-11-29,Não informado,True,118.0
+C0511,2024-09-16,BA,Instagram Ads,Básico,,,False,
+C0512,2023-06-30,RJ,Instagram Ads,Básico,,,False,
+C0513,2024-07-30,SP,Instagram Ads,Básico,,,False,
+C0514,2025-07-25,SP,Instagram Ads,Básico,,,False,
+C0515,2024-11-24,SP,Instagram Ads,Básico,,,False,
+C0516,2024-07-31,SP,Instagram Ads,Básico,,,False,
+C0517,2023-05-23,BA,Instagram Ads,Básico,,,False,
+C0518,2024-05-10,MG,Instagram Ads,Básico,,,False,
+C0519,2025-05-27,MG,Instagram Ads,Básico,,,False,
+C0520,2024-02-01,SP,Instagram Ads,Básico,,,False,
+C0521,2025-03-26,SP,Instagram Ads,Básico,,,False,
+C0522,2024-12-04,GO,Instagram Ads,Básico,,,False,
+C0523,2023-10-12,RJ,Instagram Ads,Básico,,,False,
+C0524,2023-06-15,SP,Instagram Ads,Básico,,,False,
+C0525,2023-02-17,RJ,Instagram Ads,Básico,,,False,
+C0526,2023-10-21,PR,Instagram Ads,Básico,,,False,
+C0527,2023-12-14,SP,Instagram Ads,Básico,,,False,
+C0528,2024-10-16,GO,Instagram Ads,Básico,,,False,
+C0529,2024-07-28,RJ,Instagram Ads,Básico,,,False,
+C0530,2024-05-01,SP,Instagram Ads,Básico,,,False,
+C0531,2024-12-18,SP,Instagram Ads,Básico,,,False,
+C0532,2025-02-01,DF,Instagram Ads,Básico,,,False,
+C0533,2024-12-09,DF,Instagram Ads,Básico,,,False,
+C0534,2025-06-02,PE,Instagram Ads,Básico,,,False,
+C0535,2024-01-08,RS,Instagram Ads,Básico,,,False,
+C0536,2025-03-24,RJ,Instagram Ads,Básico,,,False,
+C0537,2024-03-06,SP,Instagram Ads,Básico,,,False,
+C0538,2023-07-25,SC,Instagram Ads,Básico,,,False,
+C0539,2023-06-19,SP,Instagram Ads,Básico,,,False,
+C0540,2023-04-28,RJ,Instagram Ads,Básico,,,False,
+C0541,2025-07-27,SP,Instagram Ads,Básico,,,False,
+C0542,2023-07-11,SP,Instagram Ads,Básico,,,False,
+C0543,2025-04-04,PE,Instagram Ads,Básico,,,False,
+C0544,2025-02-14,PR,Instagram Ads,Básico,,,False,
+C0545,2024-03-24,RJ,Instagram Ads,Básico,,,False,
+C0546,2025-06-18,RJ,Instagram Ads,Básico,,,False,
+C0547,2025-06-12,SP,Instagram Ads,Básico,,,False,
+C0548,2025-06-29,SP,Instagram Ads,Básico,,,False,
+C0549,2024-05-18,GO,Instagram Ads,Básico,,,False,
+C0550,2023-11-11,SP,Instagram Ads,Básico,,,False,
+C0551,2023-03-14,SP,Instagram Ads,Básico,,,False,
+C0552,2025-04-09,SP,Instagram Ads,Básico,,,False,
+C0553,2025-05-10,DF,Instagram Ads,Básico,,,False,
+C0554,2024-06-24,MG,Instagram Ads,Básico,,,False,
+C0555,2023-04-09,SP,Instagram Ads,Básico,,,False,
+C0556,2025-03-23,RJ,Instagram Ads,Básico,,,False,
+C0557,2023-11-11,RJ,Instagram Ads,Básico,,,False,
+C0558,2024-07-05,MG,Instagram Ads,Básico,,,False,
+C0559,2024-10-19,BA,Instagram Ads,Básico,,,False,
+C0560,2023-06-19,SP,Instagram Ads,Básico,,,False,
+C0561,2023-04-01,RJ,Instagram Ads,Básico,,,False,
+C0562,2023-04-17,SP,Instagram Ads,Básico,,,False,
+C0563,2025-07-31,SC,Instagram Ads,Básico,,,False,
+C0564,2025-07-29,RJ,Instagram Ads,Básico,,,False,
+C0565,2024-03-12,PR,Instagram Ads,Básico,,,False,
+C0566,2024-03-11,SP,Instagram Ads,Básico,,,False,
+C0567,2024-02-22,MG,Instagram Ads,Básico,,,False,
+C0568,2023-12-30,MG,Instagram Ads,Básico,,,False,
+C0569,2024-07-01,RJ,Instagram Ads,Básico,,,False,
+C0570,2024-01-05,SP,Instagram Ads,Básico,,,False,
+C0571,2024-09-08,MG,Instagram Ads,Básico,,,False,
+C0572,2024-01-26,MG,Instagram Ads,Básico,,,False,
+C0573,2024-09-21,SP,Instagram Ads,Básico,,,False,
+C0574,2025-07-17,RJ,Instagram Ads,Básico,,,False,
+C0575,2023-08-15,SP,Instagram Ads,Básico,,,False,
+C0576,2023-04-01,RS,Instagram Ads,Básico,,,False,
+C0577,2024-06-15,SC,Instagram Ads,Básico,,,False,
+C0578,2023-05-25,SP,Instagram Ads,Básico,,,False,
+C0579,2023-09-08,SP,Instagram Ads,Básico,,,False,
+C0580,2025-02-20,RJ,Instagram Ads,Básico,,,False,
+C0581,2024-03-03,MG,Instagram Ads,Básico,,,False,
+C0582,2024-07-06,BA,Instagram Ads,Básico,,,False,
+C0583,2025-02-07,MG,Instagram Ads,Básico,,,False,
+C0584,2023-06-03,MG,Instagram Ads,Básico,,,False,
+C0585,2024-04-30,SP,Instagram Ads,Básico,,,False,
+C0586,2023-03-05,RS,Instagram Ads,Básico,,,False,
+C0587,2024-05-20,SP,Instagram Ads,Básico,,,False,
+C0588,2023-09-02,SP,Instagram Ads,Básico,,,False,
+C0589,2025-06-15,PR,Instagram Ads,Básico,,,False,
+C0590,2023-10-06,RJ,Instagram Ads,Básico,,,False,
+C0591,2023-08-10,MG,Instagram Ads,Básico,,,False,
+C0592,2023-02-14,MG,Instagram Ads,Básico,,,False,
+C0593,2023-06-07,SC,Instagram Ads,Básico,,,False,
+C0594,2023-08-25,GO,Instagram Ads,Básico,,,False,
+C0595,2023-09-05,SP,Instagram Ads,Básico,,,False,
+C0596,2025-01-02,SP,Instagram Ads,Básico,,,False,
+C0597,2025-05-24,MG,Instagram Ads,Básico,,,False,
+C0598,2025-04-23,MG,Instagram Ads,Básico,,,False,
+C0599,2025-07-28,SP,Instagram Ads,Básico,,,False,
+C0600,2025-06-03,MG,Instagram Ads,Básico,,,False,
+C0601,2024-04-08,PR,Instagram Ads,Básico,,,False,
+C0602,2024-02-06,SP,Instagram Ads,Básico,,,False,
+C0603,2024-10-09,MG,Instagram Ads,Básico,,,False,
+C0604,2023-12-01,RJ,Instagram Ads,Básico,,,False,
+C0605,2024-08-27,SC,Instagram Ads,Básico,,,False,
+C0606,2025-09-07,PR,Instagram Ads,Básico,,,False,
+C0607,2023-08-08,SP,Instagram Ads,Básico,,,False,
+C0608,2025-01-31,RJ,Instagram Ads,Básico,,,False,
+C0609,2025-07-08,SP,Instagram Ads,Básico,,,False,
+C0610,2024-06-25,PE,Instagram Ads,Básico,,,False,
+C0611,2024-01-05,SP,Instagram Ads,Básico,,,False,
+C0612,2023-10-01,BA,Instagram Ads,Básico,,,False,
+C0613,2023-07-10,RS,Instagram Ads,Básico,,,False,
+C0614,2023-12-03,GO,Instagram Ads,Básico,,,False,
+C0615,2025-01-10,BA,Instagram Ads,Básico,,,False,
+C0616,2024-06-04,SP,Instagram Ads,Básico,,,False,
+C0617,2023-08-30,SP,Instagram Ads,Básico,,,False,
+C0618,2024-06-29,BA,Instagram Ads,Básico,,,False,
+C0619,2025-03-10,SC,Instagram Ads,Básico,,,False,
+C0620,2023-02-13,SP,Instagram Ads,Básico,,,False,
+C0621,2023-02-20,RJ,Instagram Ads,Básico,,,False,
+C0622,2025-07-31,PR,Instagram Ads,Básico,,,False,
+C0623,2025-01-11,SP,Instagram Ads,Básico,,,False,
+C0624,2024-07-31,RJ,Instagram Ads,Básico,,,False,
+C0625,2025-06-10,SC,Instagram Ads,Básico,,,False,
+C0626,2024-08-13,SP,Instagram Ads,Básico,,,False,
+C0627,2024-06-09,SP,Instagram Ads,Básico,,,False,
+C0628,2023-08-20,MG,Instagram Ads,Básico,,,False,
+C0629,2025-03-12,RJ,Instagram Ads,Básico,,,False,
+C0630,2025-01-27,SP,Instagram Ads,Básico,,,False,
+C0631,2023-11-08,RS,Instagram Ads,Básico,,,False,
+C0632,2025-01-01,SP,Instagram Ads,Básico,,,False,
+C0633,2024-12-22,SP,Instagram Ads,Básico,,,False,
+C0634,2023-05-02,MG,Instagram Ads,Básico,,,False,
+C0635,2023-07-03,SP,Instagram Ads,Básico,,,False,
+C0636,2024-08-19,SP,Instagram Ads,Básico,,,False,
+C0637,2024-09-15,SP,Instagram Ads,Básico,,,False,
+C0638,2024-10-18,SC,Instagram Ads,Básico,,,False,
+C0639,2024-01-21,SP,Instagram Ads,Básico,,,False,
+C0640,2025-04-04,MG,Instagram Ads,Básico,,,False,
+C0641,2024-03-30,MG,Instagram Ads,Básico,,,False,
+C0642,2023-08-15,MG,Instagram Ads,Básico,,,False,
+C0643,2023-05-21,MG,Instagram Ads,Básico,,,False,
+C0644,2025-05-14,RS,Instagram Ads,Básico,,,False,
+C0645,2024-12-03,SP,Instagram Ads,Básico,,,False,
+C0646,2024-04-14,MG,Instagram Ads,Básico,,,False,
+C0647,2023-08-18,MG,Instagram Ads,Básico,,,False,
+C0648,2023-05-03,MG,Instagram Ads,Básico,,,False,
+C0649,2023-06-26,SP,Instagram Ads,Básico,,,False,
+C0650,2023-05-12,SP,Instagram Ads,Básico,,,False,
+C0651,2024-06-17,SP,Instagram Ads,Básico,,,False,
+C0652,2023-08-07,SP,Instagram Ads,Básico,,,False,
+C0653,2023-06-02,SP,Instagram Ads,Básico,,,False,
+C0654,2023-10-27,SP,Instagram Ads,Básico,,,False,
+C0655,2024-11-26,RJ,Instagram Ads,Básico,,,False,
+C0656,2024-05-17,PE,Instagram Ads,Básico,,,False,
+C0657,2023-06-27,MG,Instagram Ads,Básico,,,False,
+C0658,2025-01-12,MG,Instagram Ads,Básico,,,False,
+C0659,2024-05-11,RJ,Instagram Ads,Básico,,,False,
+C0660,2023-07-28,SP,Instagram Ads,Básico,,,False,
+C0661,2024-11-18,SP,Instagram Ads,Básico,,,False,
+C0662,2025-09-01,SP,Instagram Ads,Básico,,,False,
+C0663,2024-06-28,SP,Instagram Ads,Básico,,,False,
+C0664,2023-07-04,SP,Instagram Ads,Básico,,,False,
+C0665,2023-11-22,SP,Instagram Ads,Básico,,,False,
+C0666,2024-08-23,SP,Instagram Ads,Básico,,,False,
+C0667,2025-09-07,RS,Instagram Ads,Básico,,,False,
+C0668,2025-07-02,MG,Instagram Ads,Básico,,,False,
+C0669,2025-07-06,RS,Instagram Ads,Básico,,,False,
+C0670,2025-04-01,RJ,Instagram Ads,Básico,,,False,
+C0671,2024-07-31,PR,Instagram Ads,Básico,,,False,
+C0672,2024-10-08,RJ,Instagram Ads,Básico,,,False,
+C0673,2024-12-29,RJ,Instagram Ads,Básico,,,False,
+C0674,2024-12-11,BA,Instagram Ads,Básico,,,False,
+C0675,2024-09-29,BA,Instagram Ads,Básico,,,False,
+C0676,2023-06-08,PE,Instagram Ads,Básico,,,False,
+C0677,2025-05-16,MG,Instagram Ads,Básico,,,False,
+C0678,2023-02-10,MG,Instagram Ads,Básico,,,False,
+C0679,2024-03-11,RS,Instagram Ads,Básico,,,False,
+C0680,2024-03-19,SP,Instagram Ads,Básico,,,False,
+C0681,2025-09-04,PR,Instagram Ads,Básico,,,False,
+C0682,2023-04-27,SP,Instagram Ads,Básico,,,False,
+C0683,2024-04-28,RS,Instagram Ads,Básico,,,False,
+C0684,2024-01-06,RJ,Instagram Ads,Básico,,,False,
+C0685,2023-05-04,PR,Instagram Ads,Básico,,,False,
+C0686,2023-09-01,SP,Instagram Ads,Básico,,,False,
+C0687,2024-03-07,MG,Instagram Ads,Básico,,,False,
+C0688,2025-06-20,SP,Instagram Ads,Básico,,,False,
+C0689,2024-02-04,MG,Instagram Ads,Básico,,,False,
+C0690,2025-05-17,RJ,Instagram Ads,Básico,,,False,
+C0691,2024-12-29,RS,Instagram Ads,Básico,,,False,
+C0692,2025-03-19,MG,Instagram Ads,Básico,,,False,
+C0693,2025-04-22,MG,Instagram Ads,Básico,,,False,
+C0694,2024-12-10,SP,Instagram Ads,Básico,,,False,
+C0695,2024-12-28,SP,Instagram Ads,Básico,,,False,
+C0696,2023-06-27,SP,Instagram Ads,Básico,,,False,
+C0697,2024-12-13,SP,Instagram Ads,Básico,,,False,
+C0698,2023-03-18,RJ,Instagram Ads,Básico,,,False,
+C0699,2025-01-01,RJ,Instagram Ads,Básico,,,False,
+C0700,2024-10-14,RJ,Instagram Ads,Básico,,,False,
+C0701,2025-01-20,MG,Instagram Ads,Básico,,,False,
+C0702,2024-10-03,PR,Instagram Ads,Básico,,,False,
+C0703,2024-01-17,SP,Instagram Ads,Básico,,,False,
+C0704,2024-01-17,RS,Instagram Ads,Básico,,,False,
+C0705,2024-08-20,RS,Instagram Ads,Básico,,,False,
+C0706,2024-04-25,SP,Instagram Ads,Básico,,,False,
+C0707,2023-12-21,RS,Instagram Ads,Básico,,,False,
+C0708,2024-05-10,DF,Instagram Ads,Básico,,,False,
+C0709,2024-06-24,MG,Instagram Ads,Básico,,,False,
+C0710,2023-09-16,MG,Instagram Ads,Básico,,,False,
+C0711,2024-09-29,SP,Instagram Ads,Básico,,,False,
+C0712,2023-11-26,RJ,Instagram Ads,Básico,,,False,
+C0713,2023-10-13,PR,Instagram Ads,Básico,,,False,
+C0714,2024-03-04,MG,Instagram Ads,Básico,,,False,
+C0715,2023-05-10,SP,Instagram Ads,Básico,,,False,
+C0716,2024-08-27,SP,Instagram Ads,Básico,,,False,
+C0717,2024-12-28,BA,Instagram Ads,Básico,,,False,
+C0718,2025-07-28,SP,Instagram Ads,Básico,,,False,
+C0719,2023-10-28,PR,Instagram Ads,Básico,,,False,
+C0720,2024-06-26,SP,Instagram Ads,Básico,,,False,
+C0721,2024-05-24,SP,Instagram Ads,Básico,,,False,
+C0722,2024-12-26,SP,Instagram Ads,Básico,,,False,
+C0723,2024-09-16,RJ,Instagram Ads,Básico,,,False,
+C0724,2025-03-08,RJ,Instagram Ads,Básico,,,False,
+C0725,2025-04-19,MG,Instagram Ads,Básico,,,False,
+C0726,2023-05-19,RS,Instagram Ads,Básico,,,False,
+C0727,2024-01-04,MG,Instagram Ads,Básico,,,False,
+C0728,2024-10-13,MG,Instagram Ads,Básico,,,False,
+C0729,2024-07-01,SP,Instagram Ads,Básico,,,False,
+C0730,2024-05-04,SP,Instagram Ads,Básico,,,False,
+C0731,2023-07-15,PR,Instagram Ads,Básico,,,False,
+C0732,2024-07-28,SP,Instagram Ads,Básico,,,False,
+C0733,2025-01-04,SP,Instagram Ads,Básico,,,False,
+C0734,2023-03-09,RS,Instagram Ads,Básico,,,False,
+C0735,2024-08-15,SP,Instagram Ads,Básico,,,False,
+C0736,2025-06-10,SP,Instagram Ads,Básico,,,False,
+C0737,2024-07-30,SC,Instagram Ads,Básico,,,False,
+C0738,2025-07-25,RJ,Instagram Ads,Básico,,,False,
+C0739,2024-01-01,RJ,Instagram Ads,Básico,,,False,
+C0740,2023-02-04,SP,Instagram Ads,Básico,,,False,
+C0741,2024-11-09,SP,Instagram Ads,Básico,,,False,
+C0742,2023-08-22,MG,Instagram Ads,Básico,,,False,
+C0743,2023-02-10,MG,Instagram Ads,Básico,,,False,
+C0744,2023-07-22,SP,Instagram Ads,Básico,,,False,
+C0745,2025-07-07,RJ,Instagram Ads,Básico,,,False,
+C0746,2025-02-12,RJ,Instagram Ads,Básico,,,False,
+C0747,2023-10-20,SP,Instagram Ads,Básico,,,False,
+C0748,2024-08-22,RJ,Instagram Ads,Básico,,,False,
+C0749,2023-12-20,SP,Instagram Ads,Básico,,,False,
+C0750,2023-07-19,RJ,Instagram Ads,Básico,,,False,
+C0751,2025-04-15,DF,Google Ads,Básico,2025-05-08,Não informado,True,23.0
+C0752,2025-08-11,SP,Google Ads,Básico,2025-10-11,Falta de uso / acúmulo de produtos,True,61.0
+C0753,2024-11-05,PE,Google Ads,Básico,2025-01-09,Problemas na entrega,True,65.0
+C0754,2025-06-04,SP,Google Ads,Básico,2025-07-20,Preço / custo-benefício,True,46.0
+C0755,2025-05-27,SP,Google Ads,Básico,2025-12-01,Falta de uso / acúmulo de produtos,True,188.0
+C0756,2024-12-29,PR,Google Ads,Básico,2025-09-16,Falta de uso / acúmulo de produtos,True,261.0
+C0757,2025-01-27,SP,Google Ads,Básico,2025-04-18,Preço / custo-benefício,True,81.0
+C0758,2025-07-07,SP,Google Ads,Básico,2025-09-20,Preço / custo-benefício,True,75.0
+C0759,2025-01-08,RJ,Google Ads,Básico,2025-02-19,Problemas na entrega,True,42.0
+C0760,2025-02-13,SC,Google Ads,Básico,2025-11-20,Outros,True,280.0
+C0761,2025-07-01,DF,Google Ads,Básico,2025-10-18,Preço / custo-benefício,True,109.0
+C0762,2025-03-24,SP,Google Ads,Básico,2025-05-16,Preço / custo-benefício,True,53.0
+C0763,2025-08-05,PE,Google Ads,Básico,2025-09-04,Preço / custo-benefício,True,30.0
+C0764,2025-07-24,PR,Google Ads,Básico,2025-10-02,Falta de uso / acúmulo de produtos,True,70.0
+C0765,2024-08-17,BA,Google Ads,Básico,2025-01-12,Falta de uso / acúmulo de produtos,True,148.0
+C0766,2025-06-27,RJ,Google Ads,Básico,2025-11-18,Preço / custo-benefício,True,144.0
+C0767,2025-04-15,SP,Google Ads,Básico,2025-06-07,Preço / custo-benefício,True,53.0
+C0768,2025-07-31,DF,Google Ads,Básico,2025-09-03,Preço / custo-benefício,True,34.0
+C0769,2023-12-26,SP,Google Ads,Básico,2025-02-03,Falta de uso / acúmulo de produtos,True,405.0
+C0770,2024-12-11,RJ,Google Ads,Básico,2025-01-30,Problemas na entrega,True,50.0
+C0771,2024-11-27,RJ,Google Ads,Básico,2025-05-29,Não informado,True,183.0
+C0772,2024-12-11,SP,Google Ads,Básico,2025-09-18,Não informado,True,281.0
+C0773,2025-05-31,GO,Google Ads,Básico,2025-09-30,Problemas na entrega,True,122.0
+C0774,2025-05-17,SP,Google Ads,Básico,2025-08-10,Preço / custo-benefício,True,85.0
+C0775,2025-02-21,RJ,Google Ads,Básico,2025-06-16,Problemas na entrega,True,115.0
+C0776,2025-05-30,SP,Google Ads,Básico,2025-08-25,Falta de uso / acúmulo de produtos,True,87.0
+C0777,2025-07-11,MG,Google Ads,Básico,2025-10-30,Problemas na entrega,True,111.0
+C0778,2025-05-16,MG,Google Ads,Básico,2025-07-13,Falta de uso / acúmulo de produtos,True,58.0
+C0779,2025-09-07,MG,Google Ads,Básico,2025-11-10,Falta de uso / acúmulo de produtos,True,64.0
+C0780,2025-01-27,GO,Google Ads,Básico,2025-03-26,Falta de uso / acúmulo de produtos,True,58.0
+C0781,2025-01-20,PR,Google Ads,Básico,2025-05-27,Problemas na entrega,True,127.0
+C0782,2025-05-08,RJ,Google Ads,Básico,2025-10-25,Outros,True,170.0
+C0783,2025-05-14,SP,Google Ads,Básico,2025-07-25,Preço / custo-benefício,True,72.0
+C0784,2025-03-31,SP,Google Ads,Básico,2025-04-27,Preço / custo-benefício,True,27.0
+C0785,2025-05-09,RS,Google Ads,Básico,2025-06-26,Não informado,True,48.0
+C0786,2025-03-25,SP,Google Ads,Básico,2025-05-20,Não informado,True,56.0
+C0787,2025-05-17,RJ,Google Ads,Básico,2025-07-16,Problemas na entrega,True,60.0
+C0788,2025-04-20,MG,Google Ads,Básico,2025-09-02,Não informado,True,135.0
+C0789,2025-03-04,SP,Google Ads,Básico,2025-07-05,Preço / custo-benefício,True,123.0
+C0790,2025-08-27,RJ,Google Ads,Básico,2025-11-20,Problemas na entrega,True,85.0
+C0791,2025-04-13,BA,Google Ads,Básico,2025-07-02,Outros,True,80.0
+C0792,2025-07-09,RJ,Google Ads,Básico,2025-09-05,Não informado,True,58.0
+C0793,2024-08-08,SC,Google Ads,Básico,2025-08-28,Outros,True,385.0
+C0794,2025-10-25,RJ,Google Ads,Básico,2025-11-17,Problemas na entrega,True,23.0
+C0795,2025-04-21,SP,Google Ads,Básico,2025-06-07,Preço / custo-benefício,True,47.0
+C0796,2025-01-31,MG,Google Ads,Básico,2025-12-25,Falta de uso / acúmulo de produtos,True,328.0
+C0797,2025-06-29,SP,Google Ads,Básico,2025-08-28,Preço / custo-benefício,True,60.0
+C0798,2024-10-29,RJ,Google Ads,Básico,2025-07-19,Problemas na entrega,True,263.0
+C0799,2024-12-31,RJ,Google Ads,Básico,2025-02-13,Problemas na entrega,True,44.0
+C0800,2025-03-21,SP,Google Ads,Básico,2025-11-27,Preço / custo-benefício,True,251.0
+C0801,2025-05-30,MG,Google Ads,Básico,2025-07-26,Problemas na entrega,True,57.0
+C0802,2025-01-05,RJ,Google Ads,Básico,2025-05-23,Falta de uso / acúmulo de produtos,True,138.0
+C0803,2024-10-17,RJ,Google Ads,Básico,2025-03-11,Problemas na entrega,True,145.0
+C0804,2025-03-19,PR,Google Ads,Básico,2025-10-18,Falta de uso / acúmulo de produtos,True,213.0
+C0805,2025-01-31,SP,Google Ads,Básico,2025-04-17,Outros,True,76.0
+C0806,2025-05-28,RJ,Google Ads,Básico,2025-09-15,Preço / custo-benefício,True,110.0
+C0807,2025-01-20,MG,Google Ads,Básico,2025-03-31,Falta de uso / acúmulo de produtos,True,70.0
+C0808,2025-03-27,SP,Google Ads,Básico,2025-07-28,Não informado,True,123.0
+C0809,2024-12-25,PR,Google Ads,Básico,2025-03-16,Não informado,True,81.0
+C0810,2024-09-23,SP,Google Ads,Básico,2025-08-19,Preço / custo-benefício,True,330.0
+C0811,2024-12-11,GO,Google Ads,Básico,2025-03-19,Problemas na entrega,True,98.0
+C0812,2025-01-09,RJ,Google Ads,Básico,2025-03-20,Preço / custo-benefício,True,70.0
+C0813,2024-10-02,SP,Google Ads,Básico,2025-05-27,Falta de uso / acúmulo de produtos,True,237.0
+C0814,2025-01-28,RJ,Google Ads,Básico,2025-09-02,Não informado,True,217.0
+C0815,2025-09-11,RJ,Google Ads,Básico,2025-11-19,Preço / custo-benefício,True,69.0
+C0816,2025-08-26,SP,Google Ads,Básico,2025-10-13,Preço / custo-benefício,True,48.0
+C0817,2025-08-18,MG,Google Ads,Básico,2025-09-26,Preço / custo-benefício,True,39.0
+C0818,2025-05-31,GO,Google Ads,Básico,2025-07-27,Outros,True,57.0
+C0819,2024-11-13,RJ,Google Ads,Básico,2025-06-12,Problemas na entrega,True,211.0
+C0820,2025-01-23,SP,Google Ads,Básico,2025-07-03,Outros,True,161.0
+C0821,2025-08-27,SP,Google Ads,Básico,,,False,
+C0822,2025-03-15,SP,Google Ads,Básico,,,False,
+C0823,2024-01-12,RJ,Google Ads,Básico,,,False,
+C0824,2024-01-02,RJ,Google Ads,Básico,,,False,
+C0825,2025-03-16,RJ,Google Ads,Básico,,,False,
+C0826,2024-04-13,MG,Google Ads,Básico,,,False,
+C0827,2024-01-25,RJ,Google Ads,Básico,,,False,
+C0828,2024-02-03,SP,Google Ads,Básico,,,False,
+C0829,2024-03-31,MG,Google Ads,Básico,,,False,
+C0830,2024-06-10,RS,Google Ads,Básico,,,False,
+C0831,2023-03-11,SC,Google Ads,Básico,,,False,
+C0832,2024-05-02,RS,Google Ads,Básico,,,False,
+C0833,2024-03-24,SP,Google Ads,Básico,,,False,
+C0834,2023-10-19,SP,Google Ads,Básico,,,False,
+C0835,2024-01-04,SP,Google Ads,Básico,,,False,
+C0836,2024-03-10,SP,Google Ads,Básico,,,False,
+C0837,2024-01-14,MG,Google Ads,Básico,,,False,
+C0838,2025-06-12,RJ,Google Ads,Básico,,,False,
+C0839,2024-06-17,SP,Google Ads,Básico,,,False,
+C0840,2024-05-23,RS,Google Ads,Básico,,,False,
+C0841,2023-10-08,BA,Google Ads,Básico,,,False,
+C0842,2025-06-20,MG,Google Ads,Básico,,,False,
+C0843,2023-02-23,PR,Google Ads,Básico,,,False,
+C0844,2024-07-07,RJ,Google Ads,Básico,,,False,
+C0845,2023-07-11,RS,Google Ads,Básico,,,False,
+C0846,2025-01-31,RJ,Google Ads,Básico,,,False,
+C0847,2024-01-26,DF,Google Ads,Básico,,,False,
+C0848,2023-11-06,RJ,Google Ads,Básico,,,False,
+C0849,2023-03-28,SC,Google Ads,Básico,,,False,
+C0850,2025-02-20,SP,Google Ads,Básico,,,False,
+C0851,2024-02-12,SP,Google Ads,Básico,,,False,
+C0852,2023-10-10,RJ,Google Ads,Básico,,,False,
+C0853,2025-04-13,RJ,Google Ads,Básico,,,False,
+C0854,2023-02-19,SP,Google Ads,Básico,,,False,
+C0855,2024-04-21,DF,Google Ads,Básico,,,False,
+C0856,2023-07-03,RJ,Google Ads,Básico,,,False,
+C0857,2023-06-01,MG,Google Ads,Básico,,,False,
+C0858,2023-02-21,MG,Google Ads,Básico,,,False,
+C0859,2023-07-28,SP,Google Ads,Básico,,,False,
+C0860,2025-07-19,RJ,Google Ads,Básico,,,False,
+C0861,2024-03-30,PE,Google Ads,Básico,,,False,
+C0862,2025-09-07,RJ,Google Ads,Básico,,,False,
+C0863,2023-10-12,SP,Google Ads,Básico,,,False,
+C0864,2025-01-25,PR,Google Ads,Básico,,,False,
+C0865,2023-04-27,SP,Google Ads,Básico,,,False,
+C0866,2023-05-14,SC,Google Ads,Básico,,,False,
+C0867,2023-02-16,SP,Google Ads,Básico,,,False,
+C0868,2025-06-03,SP,Google Ads,Básico,,,False,
+C0869,2024-10-31,RJ,Google Ads,Básico,,,False,
+C0870,2025-01-07,RJ,Google Ads,Básico,,,False,
+C0871,2025-06-30,GO,Google Ads,Básico,,,False,
+C0872,2023-12-13,MG,Google Ads,Básico,,,False,
+C0873,2024-12-18,MG,Google Ads,Básico,,,False,
+C0874,2024-05-23,SP,Google Ads,Básico,,,False,
+C0875,2024-06-30,GO,Google Ads,Básico,,,False,
+C0876,2024-10-21,SP,Google Ads,Básico,,,False,
+C0877,2024-04-22,SP,Google Ads,Básico,,,False,
+C0878,2023-02-23,MG,Google Ads,Básico,,,False,
+C0879,2023-04-13,SC,Google Ads,Básico,,,False,
+C0880,2024-05-22,SP,Google Ads,Básico,,,False,
+C0881,2024-07-26,MG,Google Ads,Básico,,,False,
+C0882,2024-12-27,SP,Google Ads,Básico,,,False,
+C0883,2024-07-28,RJ,Google Ads,Básico,,,False,
+C0884,2023-07-29,PR,Google Ads,Básico,,,False,
+C0885,2024-01-15,SP,Google Ads,Básico,,,False,
+C0886,2024-03-28,SP,Google Ads,Básico,,,False,
+C0887,2025-08-23,SP,Google Ads,Básico,,,False,
+C0888,2024-06-20,SP,Google Ads,Básico,,,False,
+C0889,2024-09-26,MG,Google Ads,Básico,,,False,
+C0890,2024-12-30,BA,Google Ads,Básico,,,False,
+C0891,2024-01-11,SC,Google Ads,Básico,,,False,
+C0892,2025-08-05,RJ,Google Ads,Básico,,,False,
+C0893,2024-11-03,MG,Google Ads,Básico,,,False,
+C0894,2025-04-16,SP,Google Ads,Básico,,,False,
+C0895,2025-01-12,SP,Google Ads,Básico,,,False,
+C0896,2024-09-13,BA,Google Ads,Básico,,,False,
+C0897,2023-03-02,SP,Google Ads,Básico,,,False,
+C0898,2024-08-08,SP,Google Ads,Básico,,,False,
+C0899,2023-06-04,SP,Google Ads,Básico,,,False,
+C0900,2024-08-27,SC,Google Ads,Básico,,,False,
+C0901,2024-11-28,SP,Google Ads,Básico,,,False,
+C0902,2024-07-02,SP,Google Ads,Básico,,,False,
+C0903,2023-11-21,SP,Google Ads,Básico,,,False,
+C0904,2023-03-29,RJ,Google Ads,Básico,,,False,
+C0905,2024-10-30,SP,Google Ads,Básico,,,False,
+C0906,2024-11-25,RJ,Google Ads,Básico,,,False,
+C0907,2024-04-30,GO,Google Ads,Básico,,,False,
+C0908,2024-12-12,MG,Google Ads,Básico,,,False,
+C0909,2025-02-10,PR,Google Ads,Básico,,,False,
+C0910,2024-06-01,SP,Google Ads,Básico,,,False,
+C0911,2023-03-18,SP,Google Ads,Básico,,,False,
+C0912,2025-05-07,DF,Google Ads,Básico,,,False,
+C0913,2024-04-19,PR,Google Ads,Básico,,,False,
+C0914,2024-10-31,MG,Google Ads,Básico,,,False,
+C0915,2025-06-15,SP,Google Ads,Básico,,,False,
+C0916,2024-01-11,SP,Google Ads,Básico,,,False,
+C0917,2024-09-13,RS,Google Ads,Básico,,,False,
+C0918,2023-02-19,PR,Google Ads,Básico,,,False,
+C0919,2025-05-21,PE,Google Ads,Básico,,,False,
+C0920,2023-03-29,RS,Google Ads,Básico,,,False,
+C0921,2024-06-29,SP,Google Ads,Básico,,,False,
+C0922,2024-01-01,BA,Google Ads,Básico,,,False,
+C0923,2023-03-06,SP,Google Ads,Básico,,,False,
+C0924,2024-04-15,SP,Google Ads,Básico,,,False,
+C0925,2025-07-08,RS,Google Ads,Básico,,,False,
+C0926,2023-07-09,SP,Google Ads,Básico,,,False,
+C0927,2023-11-05,RS,Google Ads,Básico,,,False,
+C0928,2023-07-30,BA,Google Ads,Básico,,,False,
+C0929,2023-05-30,SP,Google Ads,Básico,,,False,
+C0930,2023-09-07,SC,Google Ads,Básico,,,False,
+C0931,2024-07-28,RJ,Google Ads,Básico,,,False,
+C0932,2025-02-11,BA,Google Ads,Básico,,,False,
+C0933,2024-11-17,SC,Google Ads,Básico,,,False,
+C0934,2025-02-02,MG,Google Ads,Básico,,,False,
+C0935,2024-12-11,RJ,Google Ads,Básico,,,False,
+C0936,2024-01-30,SP,Google Ads,Básico,,,False,
+C0937,2025-06-05,SP,Google Ads,Básico,,,False,
+C0938,2023-07-14,SP,Google Ads,Básico,,,False,
+C0939,2024-11-26,SP,Google Ads,Básico,,,False,
+C0940,2023-05-17,RS,Google Ads,Básico,,,False,
+C0941,2025-01-28,SP,Google Ads,Básico,,,False,
+C0942,2023-04-24,RJ,Google Ads,Básico,,,False,
+C0943,2023-08-25,MG,Google Ads,Básico,,,False,
+C0944,2024-02-07,SP,Google Ads,Básico,,,False,
+C0945,2024-11-21,SP,Google Ads,Básico,,,False,
+C0946,2023-03-16,RJ,Google Ads,Básico,,,False,
+C0947,2023-10-03,PR,Google Ads,Básico,,,False,
+C0948,2023-12-14,SP,Google Ads,Básico,,,False,
+C0949,2024-12-26,PR,Google Ads,Básico,,,False,
+C0950,2025-08-02,SP,Google Ads,Básico,,,False,
+C0951,2024-09-06,SP,Google Ads,Básico,,,False,
+C0952,2024-05-28,PE,Google Ads,Básico,,,False,
+C0953,2023-12-17,DF,Google Ads,Básico,,,False,
+C0954,2025-03-23,SP,Google Ads,Básico,,,False,
+C0955,2023-05-13,RJ,Google Ads,Básico,,,False,
+C0956,2023-06-03,SC,Google Ads,Básico,,,False,
+C0957,2023-08-11,SC,Google Ads,Básico,,,False,
+C0958,2023-10-13,SP,Google Ads,Básico,,,False,
+C0959,2024-04-14,SP,Google Ads,Básico,,,False,
+C0960,2025-07-19,PR,Google Ads,Básico,,,False,
+C0961,2025-01-27,SP,Não informado,Básico,2025-07-05,Preço / custo-benefício,True,159.0
+C0962,2025-03-28,RJ,Não informado,Básico,2025-06-10,Não informado,True,74.0
+C0963,2025-02-21,RS,Não informado,Básico,2025-05-02,Preço / custo-benefício,True,70.0
+C0964,2025-06-20,BA,Não informado,Básico,2025-10-03,Preço / custo-benefício,True,105.0
+C0965,2025-08-03,SP,Não informado,Básico,2025-10-18,Não informado,True,76.0
+C0966,2025-04-13,SP,Não informado,Básico,2025-08-24,Preço / custo-benefício,True,133.0
+C0967,2025-08-17,RJ,Não informado,Básico,2025-10-27,Preço / custo-benefício,True,71.0
+C0968,2024-10-02,SP,Não informado,Básico,2025-02-18,Falta de uso / acúmulo de produtos,True,139.0
+C0969,2024-12-28,SP,Não informado,Básico,2025-01-31,Preço / custo-benefício,True,34.0
+C0970,2025-06-20,SP,Não informado,Básico,2025-08-07,Preço / custo-benefício,True,48.0
+C0971,2025-04-19,RS,Não informado,Básico,2025-06-24,Não informado,True,66.0
+C0972,2024-11-25,RJ,Não informado,Básico,2025-08-05,Outros,True,253.0
+C0973,2024-10-10,MG,Não informado,Básico,,,False,
+C0974,2024-01-31,SP,Não informado,Básico,,,False,
+C0975,2023-08-20,SP,Não informado,Básico,,,False,
+C0976,2024-10-08,SP,Não informado,Básico,,,False,
+C0977,2023-09-29,RS,Não informado,Básico,,,False,
+C0978,2025-08-16,RS,Não informado,Básico,,,False,
+C0979,2024-04-29,SP,Não informado,Básico,,,False,
+C0980,2024-07-08,RS,Não informado,Básico,,,False,
+C0981,2025-06-08,SP,Não informado,Básico,,,False,
+C0982,2023-11-18,MG,Não informado,Básico,,,False,
+C0983,2024-04-24,SP,Não informado,Básico,,,False,
+C0984,2024-06-20,RS,Não informado,Básico,,,False,
+C0985,2023-10-16,SP,Não informado,Básico,,,False,
+C0986,2023-03-24,SP,Não informado,Básico,,,False,
+C0987,2023-10-28,BA,Não informado,Básico,,,False,
+C0988,2023-05-18,RJ,Não informado,Básico,,,False,
+C0989,2024-11-03,SP,Não informado,Básico,,,False,
+C0990,2023-02-07,SP,Não informado,Básico,,,False,
+C0991,2023-11-28,MG,Não informado,Básico,,,False,
+C0992,2025-05-20,SP,Não informado,Básico,,,False,
+C0993,2024-07-25,SP,Não informado,Básico,,,False,
+C0994,2024-10-30,MG,Não informado,Básico,,,False,
+C0995,2024-10-28,BA,Não informado,Básico,,,False,
+C0996,2023-11-11,SC,Não informado,Básico,,,False,
+C0997,2024-09-23,DF,Não informado,Básico,,,False,
+C0998,2023-08-30,DF,Não informado,Básico,,,False,
+C0999,2024-09-26,SP,Não informado,Básico,,,False,
+C1000,2024-11-10,SP,Não informado,Básico,,,False,
+C1001,2025-01-08,RJ,Orgânico/SEO,Intermediário,2025-02-11,Problemas na entrega,True,34.0
+C1002,2024-12-19,DF,Orgânico/SEO,Intermediário,2025-01-30,Preço / custo-benefício,True,42.0
+C1003,2024-11-29,SP,Orgânico/SEO,Intermediário,2025-02-03,Não informado,True,66.0
+C1004,2025-07-17,PR,Orgânico/SEO,Intermediário,2025-09-03,Problemas na entrega,True,48.0
+C1005,2025-06-17,SP,Orgânico/SEO,Intermediário,2025-07-17,Não informado,True,30.0
+C1006,2025-04-19,RS,Orgânico/SEO,Intermediário,2025-09-06,Preço / custo-benefício,True,140.0
+C1007,2024-08-21,SP,Orgânico/SEO,Intermediário,2025-05-01,Problemas na entrega,True,253.0
+C1008,2025-02-05,DF,Orgânico/SEO,Intermediário,2025-10-19,Problemas na entrega,True,256.0
+C1009,2025-02-03,MG,Orgânico/SEO,Intermediário,2025-07-29,Não informado,True,176.0
+C1010,2025-01-10,GO,Orgânico/SEO,Intermediário,2025-02-11,Preço / custo-benefício,True,32.0
+C1011,2025-09-14,RJ,Orgânico/SEO,Intermediário,2025-11-24,Preço / custo-benefício,True,71.0
+C1012,2025-06-04,MG,Orgânico/SEO,Intermediário,2025-07-28,Preço / custo-benefício,True,54.0
+C1013,2024-10-25,RS,Orgânico/SEO,Intermediário,2025-01-08,Falta de uso / acúmulo de produtos,True,75.0
+C1014,2025-06-29,MG,Orgânico/SEO,Intermediário,2025-08-19,Falta de uso / acúmulo de produtos,True,51.0
+C1015,2024-12-08,PR,Orgânico/SEO,Intermediário,2025-09-28,Preço / custo-benefício,True,294.0
+C1016,2025-05-01,PE,Orgânico/SEO,Intermediário,2025-05-25,Problemas na entrega,True,24.0
+C1017,2025-09-27,SP,Orgânico/SEO,Intermediário,2025-11-20,Outros,True,54.0
+C1018,2025-05-16,SP,Orgânico/SEO,Intermediário,2025-07-16,Não informado,True,61.0
+C1019,2025-01-05,SP,Orgânico/SEO,Intermediário,2025-06-25,Falta de uso / acúmulo de produtos,True,171.0
+C1020,2025-03-23,MG,Orgânico/SEO,Intermediário,2025-06-03,Falta de uso / acúmulo de produtos,True,72.0
+C1021,2024-10-02,MG,Orgânico/SEO,Intermediário,2025-07-19,Preço / custo-benefício,True,290.0
+C1022,2025-08-27,SP,Orgânico/SEO,Intermediário,2025-12-02,Falta de uso / acúmulo de produtos,True,97.0
+C1023,2025-01-14,RJ,Orgânico/SEO,Intermediário,2025-06-16,Falta de uso / acúmulo de produtos,True,153.0
+C1024,2025-04-29,PR,Orgânico/SEO,Intermediário,2025-06-02,Preço / custo-benefício,True,34.0
+C1025,2024-12-22,PE,Orgânico/SEO,Intermediário,2025-06-17,Preço / custo-benefício,True,177.0
+C1026,2025-06-27,RJ,Orgânico/SEO,Intermediário,2025-10-09,Problemas na entrega,True,104.0
+C1027,2025-02-26,RJ,Orgânico/SEO,Intermediário,2025-06-12,Problemas na entrega,True,106.0
+C1028,2025-04-06,BA,Orgânico/SEO,Intermediário,2025-09-09,Não informado,True,156.0
+C1029,2025-06-25,RJ,Orgânico/SEO,Intermediário,2025-09-02,Não informado,True,69.0
+C1030,2025-06-22,RJ,Orgânico/SEO,Intermediário,2025-08-03,Preço / custo-benefício,True,42.0
+C1031,2025-07-30,MG,Orgânico/SEO,Intermediário,2025-10-15,Problemas na entrega,True,77.0
+C1032,2025-06-09,RJ,Orgânico/SEO,Intermediário,2025-10-08,Outros,True,121.0
+C1033,2025-04-24,MG,Orgânico/SEO,Intermediário,2025-06-26,Não informado,True,63.0
+C1034,2025-03-18,MG,Orgânico/SEO,Intermediário,2025-06-03,Outros,True,77.0
+C1035,2025-06-18,SP,Orgânico/SEO,Intermediário,2025-08-23,Preço / custo-benefício,True,66.0
+C1036,2025-06-18,SC,Orgânico/SEO,Intermediário,2025-09-06,Não informado,True,80.0
+C1037,2025-02-26,RJ,Orgânico/SEO,Intermediário,2025-10-18,Problemas na entrega,True,234.0
+C1038,2025-02-02,RJ,Orgânico/SEO,Intermediário,2025-04-04,Problemas na entrega,True,61.0
+C1039,2025-02-03,SP,Orgânico/SEO,Intermediário,2025-03-18,Outros,True,43.0
+C1040,2025-04-03,RJ,Orgânico/SEO,Intermediário,2025-07-10,Falta de uso / acúmulo de produtos,True,98.0
+C1041,2025-05-10,SP,Orgânico/SEO,Intermediário,2025-07-21,Falta de uso / acúmulo de produtos,True,72.0
+C1042,2025-02-16,RJ,Orgânico/SEO,Intermediário,2025-06-01,Falta de uso / acúmulo de produtos,True,105.0
+C1043,2025-08-30,SP,Orgânico/SEO,Intermediário,2025-10-28,Preço / custo-benefício,True,59.0
+C1044,2025-04-23,MG,Orgânico/SEO,Intermediário,2025-08-03,Preço / custo-benefício,True,102.0
+C1045,2025-06-04,MG,Orgânico/SEO,Intermediário,2025-07-30,Falta de uso / acúmulo de produtos,True,56.0
+C1046,2025-07-10,SP,Orgânico/SEO,Intermediário,2025-10-24,Outros,True,106.0
+C1047,2025-02-10,SP,Orgânico/SEO,Intermediário,2025-05-06,Não informado,True,85.0
+C1048,2025-04-18,SC,Orgânico/SEO,Intermediário,2025-06-04,Preço / custo-benefício,True,47.0
+C1049,2025-06-27,RS,Orgânico/SEO,Intermediário,,,False,
+C1050,2025-08-05,SP,Orgânico/SEO,Intermediário,,,False,
+C1051,2023-05-22,SP,Orgânico/SEO,Intermediário,,,False,
+C1052,2024-01-25,MG,Orgânico/SEO,Intermediário,,,False,
+C1053,2024-09-04,PE,Orgânico/SEO,Intermediário,,,False,
+C1054,2024-02-14,RJ,Orgânico/SEO,Intermediário,,,False,
+C1055,2024-11-07,BA,Orgânico/SEO,Intermediário,,,False,
+C1056,2025-06-07,MG,Orgânico/SEO,Intermediário,,,False,
+C1057,2023-12-19,SP,Orgânico/SEO,Intermediário,,,False,
+C1058,2025-07-13,MG,Orgânico/SEO,Intermediário,,,False,
+C1059,2025-07-02,BA,Orgânico/SEO,Intermediário,,,False,
+C1060,2025-07-31,DF,Orgânico/SEO,Intermediário,,,False,
+C1061,2023-07-06,SP,Orgânico/SEO,Intermediário,,,False,
+C1062,2024-01-19,SC,Orgânico/SEO,Intermediário,,,False,
+C1063,2023-08-20,MG,Orgânico/SEO,Intermediário,,,False,
+C1064,2023-08-17,MG,Orgânico/SEO,Intermediário,,,False,
+C1065,2023-06-17,RS,Orgânico/SEO,Intermediário,,,False,
+C1066,2024-05-30,RJ,Orgânico/SEO,Intermediário,,,False,
+C1067,2023-07-18,MG,Orgânico/SEO,Intermediário,,,False,
+C1068,2024-01-22,DF,Orgânico/SEO,Intermediário,,,False,
+C1069,2025-09-30,MG,Orgânico/SEO,Intermediário,,,False,
+C1070,2025-07-04,RJ,Orgânico/SEO,Intermediário,,,False,
+C1071,2025-08-21,RJ,Orgânico/SEO,Intermediário,,,False,
+C1072,2023-06-02,SP,Orgânico/SEO,Intermediário,,,False,
+C1073,2024-12-15,RJ,Orgânico/SEO,Intermediário,,,False,
+C1074,2024-11-21,MG,Orgânico/SEO,Intermediário,,,False,
+C1075,2023-08-28,SP,Orgânico/SEO,Intermediário,,,False,
+C1076,2025-07-24,BA,Orgânico/SEO,Intermediário,,,False,
+C1077,2024-04-28,SP,Orgânico/SEO,Intermediário,,,False,
+C1078,2025-09-26,SP,Orgânico/SEO,Intermediário,,,False,
+C1079,2023-08-11,RJ,Orgânico/SEO,Intermediário,,,False,
+C1080,2024-12-06,SC,Orgânico/SEO,Intermediário,,,False,
+C1081,2023-08-26,SP,Orgânico/SEO,Intermediário,,,False,
+C1082,2025-09-01,PR,Orgânico/SEO,Intermediário,,,False,
+C1083,2024-10-28,SP,Orgânico/SEO,Intermediário,,,False,
+C1084,2023-07-08,PR,Orgânico/SEO,Intermediário,,,False,
+C1085,2023-11-10,SP,Orgânico/SEO,Intermediário,,,False,
+C1086,2024-03-19,SP,Orgânico/SEO,Intermediário,,,False,
+C1087,2023-05-12,RJ,Orgânico/SEO,Intermediário,,,False,
+C1088,2023-05-08,RJ,Orgânico/SEO,Intermediário,,,False,
+C1089,2025-08-10,SP,Orgânico/SEO,Intermediário,,,False,
+C1090,2025-09-30,PE,Orgânico/SEO,Intermediário,,,False,
+C1091,2024-08-25,PR,Orgânico/SEO,Intermediário,,,False,
+C1092,2025-07-21,SP,Orgânico/SEO,Intermediário,,,False,
+C1093,2024-12-10,SP,Orgânico/SEO,Intermediário,,,False,
+C1094,2023-05-26,SP,Orgânico/SEO,Intermediário,,,False,
+C1095,2025-02-02,SP,Orgânico/SEO,Intermediário,,,False,
+C1096,2023-05-17,SP,Orgânico/SEO,Intermediário,,,False,
+C1097,2025-05-04,RJ,Orgânico/SEO,Intermediário,,,False,
+C1098,2024-03-26,MG,Orgânico/SEO,Intermediário,,,False,
+C1099,2023-09-05,RJ,Orgânico/SEO,Intermediário,,,False,
+C1100,2023-12-19,SP,Orgânico/SEO,Intermediário,,,False,
+C1101,2025-01-05,SP,Orgânico/SEO,Intermediário,,,False,
+C1102,2025-06-01,RJ,Orgânico/SEO,Intermediário,,,False,
+C1103,2024-09-25,MG,Orgânico/SEO,Intermediário,,,False,
+C1104,2023-09-22,MG,Orgânico/SEO,Intermediário,,,False,
+C1105,2025-07-19,SP,Orgânico/SEO,Intermediário,,,False,
+C1106,2025-04-11,GO,Orgânico/SEO,Intermediário,,,False,
+C1107,2024-05-03,RJ,Orgânico/SEO,Intermediário,,,False,
+C1108,2024-09-11,MG,Orgânico/SEO,Intermediário,,,False,
+C1109,2025-09-14,BA,Orgânico/SEO,Intermediário,,,False,
+C1110,2024-04-04,MG,Orgânico/SEO,Intermediário,,,False,
+C1111,2023-05-24,SP,Orgânico/SEO,Intermediário,,,False,
+C1112,2023-09-09,SP,Orgânico/SEO,Intermediário,,,False,
+C1113,2024-10-22,SP,Orgânico/SEO,Intermediário,,,False,
+C1114,2025-10-14,SP,Orgânico/SEO,Intermediário,,,False,
+C1115,2025-02-24,BA,Orgânico/SEO,Intermediário,,,False,
+C1116,2024-11-07,MG,Orgânico/SEO,Intermediário,,,False,
+C1117,2024-02-15,SP,Orgânico/SEO,Intermediário,,,False,
+C1118,2024-05-30,BA,Orgânico/SEO,Intermediário,,,False,
+C1119,2023-06-04,PR,Orgânico/SEO,Intermediário,,,False,
+C1120,2024-03-30,RS,Orgânico/SEO,Intermediário,,,False,
+C1121,2024-11-12,SP,Orgânico/SEO,Intermediário,,,False,
+C1122,2025-07-24,SP,Orgânico/SEO,Intermediário,,,False,
+C1123,2025-08-08,SP,Orgânico/SEO,Intermediário,,,False,
+C1124,2025-05-09,MG,Orgânico/SEO,Intermediário,,,False,
+C1125,2023-05-20,SP,Orgânico/SEO,Intermediário,,,False,
+C1126,2025-04-30,PE,Orgânico/SEO,Intermediário,,,False,
+C1127,2023-11-13,SP,Orgânico/SEO,Intermediário,,,False,
+C1128,2024-11-05,RS,Orgânico/SEO,Intermediário,,,False,
+C1129,2025-08-29,GO,Orgânico/SEO,Intermediário,,,False,
+C1130,2025-07-08,SP,Orgânico/SEO,Intermediário,,,False,
+C1131,2024-12-18,SP,Orgânico/SEO,Intermediário,,,False,
+C1132,2024-01-25,SP,Orgânico/SEO,Intermediário,,,False,
+C1133,2024-08-11,MG,Orgânico/SEO,Intermediário,,,False,
+C1134,2025-01-23,MG,Orgânico/SEO,Intermediário,,,False,
+C1135,2024-08-05,RJ,Orgânico/SEO,Intermediário,,,False,
+C1136,2024-04-29,SP,Orgânico/SEO,Intermediário,,,False,
+C1137,2024-04-27,SP,Orgânico/SEO,Intermediário,,,False,
+C1138,2024-10-21,SP,Orgânico/SEO,Intermediário,,,False,
+C1139,2023-06-02,RJ,Orgânico/SEO,Intermediário,,,False,
+C1140,2025-10-15,SP,Orgânico/SEO,Intermediário,,,False,
+C1141,2023-07-31,RJ,Orgânico/SEO,Intermediário,,,False,
+C1142,2025-10-03,PR,Orgânico/SEO,Intermediário,,,False,
+C1143,2023-06-01,RJ,Orgânico/SEO,Intermediário,,,False,
+C1144,2024-08-04,PE,Orgânico/SEO,Intermediário,,,False,
+C1145,2024-05-10,SP,Orgânico/SEO,Intermediário,,,False,
+C1146,2024-09-28,RS,Orgânico/SEO,Intermediário,,,False,
+C1147,2024-05-25,MG,Orgânico/SEO,Intermediário,,,False,
+C1148,2025-07-16,GO,Orgânico/SEO,Intermediário,,,False,
+C1149,2023-05-15,PR,Orgânico/SEO,Intermediário,,,False,
+C1150,2025-10-04,SC,Orgânico/SEO,Intermediário,,,False,
+C1151,2025-01-10,SP,Orgânico/SEO,Intermediário,,,False,
+C1152,2025-03-31,GO,Orgânico/SEO,Intermediário,,,False,
+C1153,2023-09-03,SP,Orgânico/SEO,Intermediário,,,False,
+C1154,2023-06-28,MG,Orgânico/SEO,Intermediário,,,False,
+C1155,2024-04-22,RJ,Orgânico/SEO,Intermediário,,,False,
+C1156,2024-02-15,DF,Orgânico/SEO,Intermediário,,,False,
+C1157,2025-04-04,SC,Orgânico/SEO,Intermediário,,,False,
+C1158,2025-07-15,SP,Orgânico/SEO,Intermediário,,,False,
+C1159,2024-05-19,PR,Orgânico/SEO,Intermediário,,,False,
+C1160,2025-03-22,RS,Orgânico/SEO,Intermediário,,,False,
+C1161,2023-06-23,RJ,Orgânico/SEO,Intermediário,,,False,
+C1162,2025-02-27,SP,Orgânico/SEO,Intermediário,,,False,
+C1163,2023-07-29,BA,Orgânico/SEO,Intermediário,,,False,
+C1164,2024-12-22,MG,Orgânico/SEO,Intermediário,,,False,
+C1165,2024-04-08,MG,Orgânico/SEO,Intermediário,,,False,
+C1166,2024-05-08,MG,Orgânico/SEO,Intermediário,,,False,
+C1167,2024-01-04,MG,Orgânico/SEO,Intermediário,,,False,
+C1168,2024-04-27,PE,Orgânico/SEO,Intermediário,,,False,
+C1169,2025-06-25,SP,Orgânico/SEO,Intermediário,,,False,
+C1170,2025-04-28,GO,Orgânico/SEO,Intermediário,,,False,
+C1171,2024-03-02,SP,Orgânico/SEO,Intermediário,,,False,
+C1172,2024-01-20,SP,Orgânico/SEO,Intermediário,,,False,
+C1173,2024-08-01,MG,Orgânico/SEO,Intermediário,,,False,
+C1174,2025-01-06,MG,Orgânico/SEO,Intermediário,,,False,
+C1175,2023-10-12,RJ,Orgânico/SEO,Intermediário,,,False,
+C1176,2025-02-12,BA,Orgânico/SEO,Intermediário,,,False,
+C1177,2025-08-31,SP,Orgânico/SEO,Intermediário,,,False,
+C1178,2025-05-30,MG,Orgânico/SEO,Intermediário,,,False,
+C1179,2024-09-05,RJ,Orgânico/SEO,Intermediário,,,False,
+C1180,2024-02-12,SP,Orgânico/SEO,Intermediário,,,False,
+C1181,2024-02-16,PR,Orgânico/SEO,Intermediário,,,False,
+C1182,2025-02-26,SC,Orgânico/SEO,Intermediário,,,False,
+C1183,2024-06-13,MG,Orgânico/SEO,Intermediário,,,False,
+C1184,2023-08-04,SP,Orgânico/SEO,Intermediário,,,False,
+C1185,2024-12-30,GO,Orgânico/SEO,Intermediário,,,False,
+C1186,2023-09-02,RJ,Orgânico/SEO,Intermediário,,,False,
+C1187,2025-10-05,SP,Orgânico/SEO,Intermediário,,,False,
+C1188,2024-05-10,RS,Orgânico/SEO,Intermediário,,,False,
+C1189,2024-03-03,RS,Orgânico/SEO,Intermediário,,,False,
+C1190,2023-06-19,SP,Orgânico/SEO,Intermediário,,,False,
+C1191,2023-09-28,RS,Orgânico/SEO,Intermediário,,,False,
+C1192,2025-08-30,RJ,Orgânico/SEO,Intermediário,,,False,
+C1193,2024-08-26,SP,Orgânico/SEO,Intermediário,,,False,
+C1194,2025-07-20,SP,Orgânico/SEO,Intermediário,,,False,
+C1195,2025-09-07,RS,Orgânico/SEO,Intermediário,,,False,
+C1196,2023-06-14,MG,Orgânico/SEO,Intermediário,,,False,
+C1197,2024-04-07,MG,Orgânico/SEO,Intermediário,,,False,
+C1198,2025-05-24,SP,Orgânico/SEO,Intermediário,,,False,
+C1199,2024-07-20,RJ,Orgânico/SEO,Intermediário,,,False,
+C1200,2024-07-31,SP,Orgânico/SEO,Intermediário,,,False,
+C1201,2024-09-25,PR,Orgânico/SEO,Intermediário,,,False,
+C1202,2025-01-21,PR,Orgânico/SEO,Intermediário,,,False,
+C1203,2025-08-22,SP,Orgânico/SEO,Intermediário,,,False,
+C1204,2025-07-07,RS,Orgânico/SEO,Intermediário,,,False,
+C1205,2024-11-13,RJ,Orgânico/SEO,Intermediário,,,False,
+C1206,2024-10-01,DF,Orgânico/SEO,Intermediário,,,False,
+C1207,2024-03-20,SP,Orgânico/SEO,Intermediário,,,False,
+C1208,2023-08-13,PR,Orgânico/SEO,Intermediário,,,False,
+C1209,2025-01-28,SP,Orgânico/SEO,Intermediário,,,False,
+C1210,2023-05-03,RS,Orgânico/SEO,Intermediário,,,False,
+C1211,2025-01-18,SC,Orgânico/SEO,Intermediário,,,False,
+C1212,2024-07-21,RS,Orgânico/SEO,Intermediário,,,False,
+C1213,2025-04-07,MG,Orgânico/SEO,Intermediário,,,False,
+C1214,2025-09-01,SP,Orgânico/SEO,Intermediário,,,False,
+C1215,2024-09-09,SC,Orgânico/SEO,Intermediário,,,False,
+C1216,2024-09-27,RS,Orgânico/SEO,Intermediário,,,False,
+C1217,2024-07-12,PE,Orgânico/SEO,Intermediário,,,False,
+C1218,2024-03-31,SP,Orgânico/SEO,Intermediário,,,False,
+C1219,2023-07-19,RJ,Orgânico/SEO,Intermediário,,,False,
+C1220,2023-05-28,RJ,Orgânico/SEO,Intermediário,,,False,
+C1221,2025-02-09,RJ,Orgânico/SEO,Intermediário,,,False,
+C1222,2025-08-01,DF,Orgânico/SEO,Intermediário,,,False,
+C1223,2023-06-18,MG,Orgânico/SEO,Intermediário,,,False,
+C1224,2024-02-19,GO,Orgânico/SEO,Intermediário,,,False,
+C1225,2024-10-29,RJ,Orgânico/SEO,Intermediário,,,False,
+C1226,2025-01-24,MG,Orgânico/SEO,Intermediário,,,False,
+C1227,2025-02-20,SP,Orgânico/SEO,Intermediário,,,False,
+C1228,2025-01-14,RS,Orgânico/SEO,Intermediário,,,False,
+C1229,2023-07-15,RJ,Orgânico/SEO,Intermediário,,,False,
+C1230,2023-12-15,SC,Orgânico/SEO,Intermediário,,,False,
+C1231,2024-06-26,DF,Orgânico/SEO,Intermediário,,,False,
+C1232,2023-06-27,SP,Orgânico/SEO,Intermediário,,,False,
+C1233,2024-03-04,SP,Orgânico/SEO,Intermediário,,,False,
+C1234,2024-04-11,RS,Orgânico/SEO,Intermediário,,,False,
+C1235,2025-09-27,SP,Orgânico/SEO,Intermediário,,,False,
+C1236,2024-02-10,SC,Orgânico/SEO,Intermediário,,,False,
+C1237,2025-09-21,SP,Orgânico/SEO,Intermediário,,,False,
+C1238,2025-01-20,SP,Orgânico/SEO,Intermediário,,,False,
+C1239,2025-01-13,SP,Orgânico/SEO,Intermediário,,,False,
+C1240,2025-05-07,SP,Orgânico/SEO,Intermediário,,,False,
+C1241,2025-05-28,SP,Orgânico/SEO,Intermediário,,,False,
+C1242,2023-11-17,MG,Orgânico/SEO,Intermediário,,,False,
+C1243,2024-05-13,MG,Orgânico/SEO,Intermediário,,,False,
+C1244,2024-08-18,SP,Orgânico/SEO,Intermediário,,,False,
+C1245,2025-09-26,MG,Orgânico/SEO,Intermediário,,,False,
+C1246,2023-06-06,DF,Orgânico/SEO,Intermediário,,,False,
+C1247,2024-07-03,SP,Orgânico/SEO,Intermediário,,,False,
+C1248,2023-11-09,SP,Orgânico/SEO,Intermediário,,,False,
+C1249,2023-11-03,RJ,Orgânico/SEO,Intermediário,,,False,
+C1250,2025-03-16,BA,Orgânico/SEO,Intermediário,,,False,
+C1251,2023-10-29,DF,Orgânico/SEO,Intermediário,,,False,
+C1252,2025-04-14,SP,Orgânico/SEO,Intermediário,,,False,
+C1253,2025-10-11,PE,Orgânico/SEO,Intermediário,,,False,
+C1254,2025-03-29,MG,Orgânico/SEO,Intermediário,,,False,
+C1255,2023-09-30,SP,Orgânico/SEO,Intermediário,,,False,
+C1256,2023-09-06,RJ,Orgânico/SEO,Intermediário,,,False,
+C1257,2024-05-28,SP,Orgânico/SEO,Intermediário,,,False,
+C1258,2024-09-07,SP,Orgânico/SEO,Intermediário,,,False,
+C1259,2025-03-31,BA,Orgânico/SEO,Intermediário,,,False,
+C1260,2024-05-15,RJ,Orgânico/SEO,Intermediário,,,False,
+C1261,2023-09-28,GO,Orgânico/SEO,Intermediário,,,False,
+C1262,2025-10-09,BA,Orgânico/SEO,Intermediário,,,False,
+C1263,2025-07-23,PR,Orgânico/SEO,Intermediário,,,False,
+C1264,2024-12-09,RS,Orgânico/SEO,Intermediário,,,False,
+C1265,2025-01-15,PE,Orgânico/SEO,Intermediário,,,False,
+C1266,2025-08-19,SP,Orgânico/SEO,Intermediário,,,False,
+C1267,2024-07-01,GO,Orgânico/SEO,Intermediário,,,False,
+C1268,2023-09-08,RS,Orgânico/SEO,Intermediário,,,False,
+C1269,2024-10-27,GO,Orgânico/SEO,Intermediário,,,False,
+C1270,2024-06-09,PR,Orgânico/SEO,Intermediário,,,False,
+C1271,2025-04-19,SP,Orgânico/SEO,Intermediário,,,False,
+C1272,2025-03-25,SP,Orgânico/SEO,Intermediário,,,False,
+C1273,2024-06-28,PR,Orgânico/SEO,Intermediário,,,False,
+C1274,2024-03-27,SP,Orgânico/SEO,Intermediário,,,False,
+C1275,2024-05-14,RS,Orgânico/SEO,Intermediário,,,False,
+C1276,2024-11-20,SP,Orgânico/SEO,Intermediário,,,False,
+C1277,2024-11-24,SP,Orgânico/SEO,Intermediário,,,False,
+C1278,2024-08-03,SP,Orgânico/SEO,Intermediário,,,False,
+C1279,2024-08-21,SP,Orgânico/SEO,Intermediário,,,False,
+C1280,2025-10-09,RJ,Orgânico/SEO,Intermediário,,,False,
+C1281,2023-12-15,PR,Orgânico/SEO,Intermediário,,,False,
+C1282,2023-10-04,MG,Orgânico/SEO,Intermediário,,,False,
+C1283,2025-04-19,MG,Orgânico/SEO,Intermediário,,,False,
+C1284,2025-08-19,MG,Orgânico/SEO,Intermediário,,,False,
+C1285,2024-10-29,BA,Orgânico/SEO,Intermediário,,,False,
+C1286,2024-04-26,SP,Orgânico/SEO,Intermediário,,,False,
+C1287,2024-03-09,SP,Orgânico/SEO,Intermediário,,,False,
+C1288,2024-06-25,RJ,Orgânico/SEO,Intermediário,,,False,
+C1289,2023-06-17,DF,Orgânico/SEO,Intermediário,,,False,
+C1290,2024-08-18,SP,Orgânico/SEO,Intermediário,,,False,
+C1291,2023-12-29,MG,Orgânico/SEO,Intermediário,,,False,
+C1292,2023-12-25,RJ,Orgânico/SEO,Intermediário,,,False,
+C1293,2024-09-16,SP,Orgânico/SEO,Intermediário,,,False,
+C1294,2025-09-14,SP,Orgânico/SEO,Intermediário,,,False,
+C1295,2023-11-02,SP,Orgânico/SEO,Intermediário,,,False,
+C1296,2025-07-29,SP,Orgânico/SEO,Intermediário,,,False,
+C1297,2024-08-10,SC,Orgânico/SEO,Intermediário,,,False,
+C1298,2025-09-22,SP,Orgânico/SEO,Intermediário,,,False,
+C1299,2024-04-08,RJ,Orgânico/SEO,Intermediário,,,False,
+C1300,2025-10-14,SP,Orgânico/SEO,Intermediário,,,False,
+C1301,2024-12-14,SP,Orgânico/SEO,Intermediário,,,False,
+C1302,2024-12-23,RJ,Orgânico/SEO,Intermediário,,,False,
+C1303,2024-09-18,SP,Orgânico/SEO,Intermediário,,,False,
+C1304,2024-06-10,GO,Orgânico/SEO,Intermediário,,,False,
+C1305,2024-08-15,RJ,Orgânico/SEO,Intermediário,,,False,
+C1306,2025-06-04,SP,Orgânico/SEO,Intermediário,,,False,
+C1307,2025-04-13,PR,Orgânico/SEO,Intermediário,,,False,
+C1308,2023-05-22,MG,Orgânico/SEO,Intermediário,,,False,
+C1309,2025-01-15,SP,Orgânico/SEO,Intermediário,,,False,
+C1310,2025-05-20,SP,Orgânico/SEO,Intermediário,,,False,
+C1311,2025-06-14,RS,Indicação,Intermediário,2025-08-04,Outros,True,51.0
+C1312,2024-12-07,SP,Indicação,Intermediário,2025-04-24,Falta de uso / acúmulo de produtos,True,138.0
+C1313,2024-09-26,SP,Indicação,Intermediário,2025-04-20,Problemas na entrega,True,206.0
+C1314,2024-10-25,GO,Indicação,Intermediário,2025-03-01,Problemas na entrega,True,127.0
+C1315,2025-07-29,SP,Indicação,Intermediário,2025-09-30,Não informado,True,63.0
+C1316,2025-06-10,RS,Indicação,Intermediário,2025-12-10,Falta de uso / acúmulo de produtos,True,183.0
+C1317,2024-11-03,RJ,Indicação,Intermediário,2025-01-16,Outros,True,74.0
+C1318,2025-06-09,SP,Indicação,Intermediário,2025-08-12,Preço / custo-benefício,True,64.0
+C1319,2024-11-15,RJ,Indicação,Intermediário,2025-01-18,Problemas na entrega,True,64.0
+C1320,2025-10-10,SP,Indicação,Intermediário,2025-11-22,Outros,True,43.0
+C1321,2025-06-29,DF,Indicação,Intermediário,2025-10-20,Preço / custo-benefício,True,113.0
+C1322,2024-11-21,RS,Indicação,Intermediário,2025-07-19,Não informado,True,240.0
+C1323,2025-01-02,PE,Indicação,Intermediário,2025-05-20,Problemas na entrega,True,138.0
+C1324,2025-09-26,SP,Indicação,Intermediário,2025-12-09,Falta de uso / acúmulo de produtos,True,74.0
+C1325,2025-01-18,PR,Indicação,Intermediário,2025-03-13,Falta de uso / acúmulo de produtos,True,54.0
+C1326,2024-10-04,PE,Indicação,Intermediário,2025-02-07,Não informado,True,126.0
+C1327,2025-10-14,MG,Indicação,Intermediário,2025-12-20,Não informado,True,67.0
+C1328,2025-10-10,SP,Indicação,Intermediário,2025-11-22,Falta de uso / acúmulo de produtos,True,43.0
+C1329,2025-10-14,SP,Indicação,Intermediário,2025-12-22,Não informado,True,69.0
+C1330,2025-06-12,RJ,Indicação,Intermediário,2025-10-05,Problemas na entrega,True,115.0
+C1331,2025-06-24,MG,Indicação,Intermediário,2025-09-11,Preço / custo-benefício,True,79.0
+C1332,2024-03-31,RS,Indicação,Intermediário,2025-02-17,Outros,True,323.0
+C1333,2025-05-06,RS,Indicação,Intermediário,2025-07-07,Não informado,True,62.0
+C1334,2025-02-24,MG,Indicação,Intermediário,2025-04-12,Problemas na entrega,True,47.0
+C1335,2025-10-23,RJ,Indicação,Intermediário,2025-12-30,Problemas na entrega,True,68.0
+C1336,2024-07-30,SP,Indicação,Intermediário,2025-06-18,Falta de uso / acúmulo de produtos,True,323.0
+C1337,2025-06-10,DF,Indicação,Intermediário,2025-07-22,Problemas na entrega,True,42.0
+C1338,2024-10-08,MG,Indicação,Intermediário,2025-03-01,Não informado,True,144.0
+C1339,2024-10-02,RJ,Indicação,Intermediário,2025-04-11,Problemas na entrega,True,191.0
+C1340,2025-02-05,SP,Indicação,Intermediário,2025-06-18,Outros,True,133.0
+C1341,2024-09-16,BA,Indicação,Intermediário,2025-02-07,Outros,True,144.0
+C1342,2025-02-28,MG,Indicação,Intermediário,,,False,
+C1343,2024-07-21,GO,Indicação,Intermediário,,,False,
+C1344,2024-02-26,SP,Indicação,Intermediário,,,False,
+C1345,2024-12-26,RJ,Indicação,Intermediário,,,False,
+C1346,2024-12-18,SP,Indicação,Intermediário,,,False,
+C1347,2024-04-01,PR,Indicação,Intermediário,,,False,
+C1348,2024-04-30,MG,Indicação,Intermediário,,,False,
+C1349,2024-03-27,SP,Indicação,Intermediário,,,False,
+C1350,2023-06-10,SP,Indicação,Intermediário,,,False,
+C1351,2023-05-29,SP,Indicação,Intermediário,,,False,
+C1352,2023-07-14,SP,Indicação,Intermediário,,,False,
+C1353,2024-05-16,RJ,Indicação,Intermediário,,,False,
+C1354,2024-08-02,SP,Indicação,Intermediário,,,False,
+C1355,2024-05-02,SP,Indicação,Intermediário,,,False,
+C1356,2025-09-06,PR,Indicação,Intermediário,,,False,
+C1357,2023-11-19,RS,Indicação,Intermediário,,,False,
+C1358,2024-04-18,SP,Indicação,Intermediário,,,False,
+C1359,2023-12-09,SP,Indicação,Intermediário,,,False,
+C1360,2024-01-25,RS,Indicação,Intermediário,,,False,
+C1361,2024-10-07,SC,Indicação,Intermediário,,,False,
+C1362,2024-02-03,SP,Indicação,Intermediário,,,False,
+C1363,2024-02-10,MG,Indicação,Intermediário,,,False,
+C1364,2024-12-24,SP,Indicação,Intermediário,,,False,
+C1365,2025-05-17,RJ,Indicação,Intermediário,,,False,
+C1366,2023-11-08,SP,Indicação,Intermediário,,,False,
+C1367,2023-08-09,RJ,Indicação,Intermediário,,,False,
+C1368,2023-12-02,SC,Indicação,Intermediário,,,False,
+C1369,2024-10-01,RJ,Indicação,Intermediário,,,False,
+C1370,2025-09-10,RS,Indicação,Intermediário,,,False,
+C1371,2023-09-22,SP,Indicação,Intermediário,,,False,
+C1372,2023-06-08,RJ,Indicação,Intermediário,,,False,
+C1373,2024-08-18,SP,Indicação,Intermediário,,,False,
+C1374,2025-10-08,PR,Indicação,Intermediário,,,False,
+C1375,2024-09-09,RJ,Indicação,Intermediário,,,False,
+C1376,2025-08-10,RS,Indicação,Intermediário,,,False,
+C1377,2024-11-29,MG,Indicação,Intermediário,,,False,
+C1378,2023-05-29,MG,Indicação,Intermediário,,,False,
+C1379,2024-05-19,DF,Indicação,Intermediário,,,False,
+C1380,2025-03-24,PR,Indicação,Intermediário,,,False,
+C1381,2024-08-01,SP,Indicação,Intermediário,,,False,
+C1382,2023-10-23,GO,Indicação,Intermediário,,,False,
+C1383,2023-10-10,SC,Indicação,Intermediário,,,False,
+C1384,2024-12-18,SC,Indicação,Intermediário,,,False,
+C1385,2024-06-20,SP,Indicação,Intermediário,,,False,
+C1386,2024-09-28,RS,Indicação,Intermediário,,,False,
+C1387,2024-03-31,SP,Indicação,Intermediário,,,False,
+C1388,2024-03-01,SP,Indicação,Intermediário,,,False,
+C1389,2024-12-20,DF,Indicação,Intermediário,,,False,
+C1390,2023-05-07,RJ,Indicação,Intermediário,,,False,
+C1391,2024-05-26,RS,Indicação,Intermediário,,,False,
+C1392,2024-03-29,RJ,Indicação,Intermediário,,,False,
+C1393,2025-04-01,MG,Indicação,Intermediário,,,False,
+C1394,2025-02-14,RJ,Indicação,Intermediário,,,False,
+C1395,2024-05-18,SP,Indicação,Intermediário,,,False,
+C1396,2023-12-23,SP,Indicação,Intermediário,,,False,
+C1397,2023-11-29,MG,Indicação,Intermediário,,,False,
+C1398,2023-11-07,RS,Indicação,Intermediário,,,False,
+C1399,2024-01-02,PR,Indicação,Intermediário,,,False,
+C1400,2025-03-15,SC,Indicação,Intermediário,,,False,
+C1401,2023-06-10,SP,Indicação,Intermediário,,,False,
+C1402,2023-05-24,RS,Indicação,Intermediário,,,False,
+C1403,2024-08-28,SP,Indicação,Intermediário,,,False,
+C1404,2023-11-18,RJ,Indicação,Intermediário,,,False,
+C1405,2025-05-17,DF,Indicação,Intermediário,,,False,
+C1406,2025-03-07,MG,Indicação,Intermediário,,,False,
+C1407,2025-03-23,PR,Indicação,Intermediário,,,False,
+C1408,2024-06-15,RJ,Indicação,Intermediário,,,False,
+C1409,2024-05-29,MG,Indicação,Intermediário,,,False,
+C1410,2024-05-18,SP,Indicação,Intermediário,,,False,
+C1411,2023-10-24,RJ,Indicação,Intermediário,,,False,
+C1412,2024-09-22,GO,Indicação,Intermediário,,,False,
+C1413,2025-06-16,PR,Indicação,Intermediário,,,False,
+C1414,2023-12-17,SP,Indicação,Intermediário,,,False,
+C1415,2023-06-21,SP,Indicação,Intermediário,,,False,
+C1416,2024-09-20,PR,Indicação,Intermediário,,,False,
+C1417,2024-04-24,MG,Indicação,Intermediário,,,False,
+C1418,2025-04-17,PE,Indicação,Intermediário,,,False,
+C1419,2025-06-09,SP,Indicação,Intermediário,,,False,
+C1420,2025-09-02,SP,Indicação,Intermediário,,,False,
+C1421,2024-04-18,PR,Indicação,Intermediário,,,False,
+C1422,2025-07-20,PR,Indicação,Intermediário,,,False,
+C1423,2023-08-15,SP,Indicação,Intermediário,,,False,
+C1424,2024-03-31,SP,Indicação,Intermediário,,,False,
+C1425,2023-12-26,MG,Indicação,Intermediário,,,False,
+C1426,2025-08-08,PR,Indicação,Intermediário,,,False,
+C1427,2024-10-22,SP,Indicação,Intermediário,,,False,
+C1428,2024-03-25,MG,Indicação,Intermediário,,,False,
+C1429,2023-09-14,SP,Indicação,Intermediário,,,False,
+C1430,2025-04-04,SP,Indicação,Intermediário,,,False,
+C1431,2024-12-10,RS,Indicação,Intermediário,,,False,
+C1432,2025-06-06,RJ,Indicação,Intermediário,,,False,
+C1433,2024-05-29,MG,Indicação,Intermediário,,,False,
+C1434,2023-09-12,SC,Indicação,Intermediário,,,False,
+C1435,2024-02-25,GO,Indicação,Intermediário,,,False,
+C1436,2024-11-09,SP,Indicação,Intermediário,,,False,
+C1437,2023-12-03,RS,Indicação,Intermediário,,,False,
+C1438,2023-07-03,PE,Indicação,Intermediário,,,False,
+C1439,2025-05-10,SP,Indicação,Intermediário,,,False,
+C1440,2024-08-20,SP,Indicação,Intermediário,,,False,
+C1441,2024-04-22,MG,Indicação,Intermediário,,,False,
+C1442,2024-09-09,SP,Indicação,Intermediário,,,False,
+C1443,2025-02-23,BA,Indicação,Intermediário,,,False,
+C1444,2023-05-02,PR,Indicação,Intermediário,,,False,
+C1445,2024-05-31,SP,Indicação,Intermediário,,,False,
+C1446,2023-12-15,PR,Indicação,Intermediário,,,False,
+C1447,2023-07-22,RJ,Indicação,Intermediário,,,False,
+C1448,2023-06-02,DF,Indicação,Intermediário,,,False,
+C1449,2024-05-31,PR,Indicação,Intermediário,,,False,
+C1450,2024-09-01,MG,Indicação,Intermediário,,,False,
+C1451,2024-07-30,PR,Indicação,Intermediário,,,False,
+C1452,2025-04-04,SP,Indicação,Intermediário,,,False,
+C1453,2024-06-16,RJ,Indicação,Intermediário,,,False,
+C1454,2024-10-12,PR,Indicação,Intermediário,,,False,
+C1455,2025-05-04,RJ,Indicação,Intermediário,,,False,
+C1456,2024-12-12,SP,Indicação,Intermediário,,,False,
+C1457,2025-07-28,RJ,Indicação,Intermediário,,,False,
+C1458,2023-11-16,SC,Indicação,Intermediário,,,False,
+C1459,2025-04-08,PR,Indicação,Intermediário,,,False,
+C1460,2025-01-17,MG,Indicação,Intermediário,,,False,
+C1461,2024-10-06,SC,Indicação,Intermediário,,,False,
+C1462,2023-05-04,RS,Indicação,Intermediário,,,False,
+C1463,2024-08-30,SP,Indicação,Intermediário,,,False,
+C1464,2025-06-11,SP,Indicação,Intermediário,,,False,
+C1465,2024-12-01,MG,Indicação,Intermediário,,,False,
+C1466,2023-05-05,SP,Indicação,Intermediário,,,False,
+C1467,2024-01-15,RJ,Indicação,Intermediário,,,False,
+C1468,2024-09-24,MG,Indicação,Intermediário,,,False,
+C1469,2025-04-30,SP,Indicação,Intermediário,,,False,
+C1470,2024-06-04,SP,Indicação,Intermediário,,,False,
+C1471,2025-06-10,SP,Indicação,Intermediário,,,False,
+C1472,2025-04-16,PR,Indicação,Intermediário,,,False,
+C1473,2023-12-27,SP,Indicação,Intermediário,,,False,
+C1474,2023-10-23,SP,Indicação,Intermediário,,,False,
+C1475,2025-07-21,BA,Indicação,Intermediário,,,False,
+C1476,2024-10-12,SP,Indicação,Intermediário,,,False,
+C1477,2025-06-02,SP,Indicação,Intermediário,,,False,
+C1478,2025-08-07,MG,Indicação,Intermediário,,,False,
+C1479,2024-05-17,SP,Indicação,Intermediário,,,False,
+C1480,2023-06-11,SP,Indicação,Intermediário,,,False,
+C1481,2025-07-27,SP,Indicação,Intermediário,,,False,
+C1482,2024-10-07,SP,Indicação,Intermediário,,,False,
+C1483,2023-08-17,MG,Indicação,Intermediário,,,False,
+C1484,2024-08-19,SP,Indicação,Intermediário,,,False,
+C1485,2023-05-26,RJ,Indicação,Intermediário,,,False,
+C1486,2024-01-16,MG,Indicação,Intermediário,,,False,
+C1487,2024-03-09,PR,Indicação,Intermediário,,,False,
+C1488,2024-06-12,DF,Indicação,Intermediário,,,False,
+C1489,2024-09-20,MG,Indicação,Intermediário,,,False,
+C1490,2025-05-25,SP,Indicação,Intermediário,,,False,
+C1491,2024-03-12,PR,Indicação,Intermediário,,,False,
+C1492,2025-02-20,MG,Indicação,Intermediário,,,False,
+C1493,2025-08-25,SP,Indicação,Intermediário,,,False,
+C1494,2025-03-04,MG,Indicação,Intermediário,,,False,
+C1495,2023-12-16,SP,Indicação,Intermediário,,,False,
+C1496,2024-12-30,RJ,Indicação,Intermediário,,,False,
+C1497,2024-01-09,RS,Indicação,Intermediário,,,False,
+C1498,2024-07-04,SP,Indicação,Intermediário,,,False,
+C1499,2024-11-22,SP,Indicação,Intermediário,,,False,
+C1500,2024-01-19,SP,Indicação,Intermediário,,,False,
+C1501,2023-05-04,SP,Indicação,Intermediário,,,False,
+C1502,2025-05-23,PR,Indicação,Intermediário,,,False,
+C1503,2025-02-13,PR,Indicação,Intermediário,,,False,
+C1504,2023-08-19,SP,Indicação,Intermediário,,,False,
+C1505,2024-04-04,SC,Indicação,Intermediário,,,False,
+C1506,2023-12-22,SP,Indicação,Intermediário,,,False,
+C1507,2025-09-26,RJ,Indicação,Intermediário,,,False,
+C1508,2025-08-25,MG,Indicação,Intermediário,,,False,
+C1509,2025-01-12,RJ,Indicação,Intermediário,,,False,
+C1510,2024-05-31,GO,Indicação,Intermediário,,,False,
+C1511,2023-06-16,SP,Indicação,Intermediário,,,False,
+C1512,2023-12-09,MG,Indicação,Intermediário,,,False,
+C1513,2023-07-23,SP,Indicação,Intermediário,,,False,
+C1514,2025-04-10,MG,Indicação,Intermediário,,,False,
+C1515,2023-07-19,SP,Indicação,Intermediário,,,False,
+C1516,2024-12-30,PR,Indicação,Intermediário,,,False,
+C1517,2025-09-04,MG,Indicação,Intermediário,,,False,
+C1518,2024-02-02,PR,Indicação,Intermediário,,,False,
+C1519,2025-01-05,SP,Indicação,Intermediário,,,False,
+C1520,2025-06-30,RJ,Indicação,Intermediário,,,False,
+C1521,2024-05-19,SP,Indicação,Intermediário,,,False,
+C1522,2024-06-07,SC,Indicação,Intermediário,,,False,
+C1523,2023-10-28,SP,Indicação,Intermediário,,,False,
+C1524,2024-05-19,SP,Indicação,Intermediário,,,False,
+C1525,2025-06-25,PR,Indicação,Intermediário,,,False,
+C1526,2024-12-15,MG,Instagram Ads,Intermediário,2025-04-25,Outros,True,131.0
+C1527,2024-09-26,SP,Instagram Ads,Intermediário,2025-02-26,Não informado,True,153.0
+C1528,2025-03-26,RJ,Instagram Ads,Intermediário,2025-05-15,Preço / custo-benefício,True,50.0
+C1529,2025-04-04,BA,Instagram Ads,Intermediário,2025-06-16,Preço / custo-benefício,True,73.0
+C1530,2025-05-15,MG,Instagram Ads,Intermediário,2025-08-22,Problemas na entrega,True,99.0
+C1531,2025-05-18,SP,Instagram Ads,Intermediário,2025-09-02,Outros,True,107.0
+C1532,2025-06-03,MG,Instagram Ads,Intermediário,2025-08-17,Preço / custo-benefício,True,75.0
+C1533,2025-07-26,RJ,Instagram Ads,Intermediário,2025-08-22,Problemas na entrega,True,27.0
+C1534,2025-03-17,SP,Instagram Ads,Intermediário,2025-07-04,Problemas na entrega,True,109.0
+C1535,2024-10-25,GO,Instagram Ads,Intermediário,2025-04-11,Falta de uso / acúmulo de produtos,True,168.0
+C1536,2025-06-29,MG,Instagram Ads,Intermediário,2025-08-30,Preço / custo-benefício,True,62.0
+C1537,2024-10-14,SP,Instagram Ads,Intermediário,2025-06-01,Problemas na entrega,True,230.0
+C1538,2025-07-13,MG,Instagram Ads,Intermediário,2025-09-30,Problemas na entrega,True,79.0
+C1539,2024-11-11,PR,Instagram Ads,Intermediário,2025-02-04,Preço / custo-benefício,True,85.0
+C1540,2025-08-10,SP,Instagram Ads,Intermediário,2025-09-15,Problemas na entrega,True,36.0
+C1541,2025-09-07,RJ,Instagram Ads,Intermediário,2025-10-13,Outros,True,36.0
+C1542,2025-08-25,PR,Instagram Ads,Intermediário,2025-12-23,Preço / custo-benefício,True,120.0
+C1543,2025-05-17,SP,Instagram Ads,Intermediário,2025-07-30,Preço / custo-benefício,True,74.0
+C1544,2025-01-10,SP,Instagram Ads,Intermediário,2025-05-25,Problemas na entrega,True,135.0
+C1545,2025-08-02,BA,Instagram Ads,Intermediário,2025-09-19,Falta de uso / acúmulo de produtos,True,48.0
+C1546,2025-07-30,RJ,Instagram Ads,Intermediário,2025-09-15,Preço / custo-benefício,True,47.0
+C1547,2023-09-21,BA,Instagram Ads,Intermediário,2025-02-10,Preço / custo-benefício,True,508.0
+C1548,2025-01-27,SP,Instagram Ads,Intermediário,2025-04-07,Preço / custo-benefício,True,70.0
+C1549,2024-11-29,GO,Instagram Ads,Intermediário,2025-03-05,Preço / custo-benefício,True,96.0
+C1550,2025-10-04,RJ,Instagram Ads,Intermediário,2025-12-19,Outros,True,76.0
+C1551,2024-12-27,SC,Instagram Ads,Intermediário,2025-09-01,Não informado,True,248.0
+C1552,2025-08-22,SP,Instagram Ads,Intermediário,2025-12-13,Outros,True,113.0
+C1553,2024-10-29,SP,Instagram Ads,Intermediário,2025-08-12,Preço / custo-benefício,True,287.0
+C1554,2025-02-21,SP,Instagram Ads,Intermediário,2025-09-26,Falta de uso / acúmulo de produtos,True,217.0
+C1555,2025-05-08,SP,Instagram Ads,Intermediário,2025-07-10,Não informado,True,63.0
+C1556,2025-09-09,SP,Instagram Ads,Intermediário,2025-11-09,Outros,True,61.0
+C1557,2025-08-30,GO,Instagram Ads,Intermediário,2025-10-24,Problemas na entrega,True,55.0
+C1558,2025-10-29,SP,Instagram Ads,Intermediário,2025-12-21,Problemas na entrega,True,53.0
+C1559,2025-09-06,RJ,Instagram Ads,Intermediário,2025-10-12,Falta de uso / acúmulo de produtos,True,36.0
+C1560,2025-05-16,MG,Instagram Ads,Intermediário,2025-09-18,Preço / custo-benefício,True,125.0
+C1561,2025-08-05,SP,Instagram Ads,Intermediário,2025-10-21,Não informado,True,77.0
+C1562,2025-08-28,RJ,Instagram Ads,Intermediário,2025-10-26,Outros,True,59.0
+C1563,2025-04-09,RS,Instagram Ads,Intermediário,2025-06-27,Problemas na entrega,True,79.0
+C1564,2025-07-11,SP,Instagram Ads,Intermediário,2025-09-03,Preço / custo-benefício,True,54.0
+C1565,2025-05-06,RJ,Instagram Ads,Intermediário,2025-08-09,Falta de uso / acúmulo de produtos,True,95.0
+C1566,2025-06-19,MG,Instagram Ads,Intermediário,2025-10-06,Falta de uso / acúmulo de produtos,True,109.0
+C1567,2025-01-31,RJ,Instagram Ads,Intermediário,2025-07-25,Falta de uso / acúmulo de produtos,True,175.0
+C1568,2024-12-15,RS,Instagram Ads,Intermediário,2025-08-18,Problemas na entrega,True,246.0
+C1569,2024-10-25,RJ,Instagram Ads,Intermediário,2025-03-11,Falta de uso / acúmulo de produtos,True,137.0
+C1570,2024-11-01,RS,Instagram Ads,Intermediário,2025-05-17,Não informado,True,197.0
+C1571,2025-03-19,GO,Instagram Ads,Intermediário,2025-05-29,Problemas na entrega,True,71.0
+C1572,2025-05-12,BA,Instagram Ads,Intermediário,2025-12-22,Preço / custo-benefício,True,224.0
+C1573,2025-08-04,SP,Instagram Ads,Intermediário,2025-10-08,Problemas na entrega,True,65.0
+C1574,2025-04-17,SP,Instagram Ads,Intermediário,2025-08-09,Falta de uso / acúmulo de produtos,True,114.0
+C1575,2025-01-27,RJ,Instagram Ads,Intermediário,2025-09-21,Problemas na entrega,True,237.0
+C1576,2025-07-24,SC,Instagram Ads,Intermediário,2025-10-01,Falta de uso / acúmulo de produtos,True,69.0
+C1577,2024-06-22,RJ,Instagram Ads,Intermediário,2025-08-29,Preço / custo-benefício,True,433.0
+C1578,2025-01-07,MG,Instagram Ads,Intermediário,2025-02-25,Outros,True,49.0
+C1579,2025-05-02,RJ,Instagram Ads,Intermediário,2025-10-09,Não informado,True,160.0
+C1580,2025-01-25,SP,Instagram Ads,Intermediário,2025-07-16,Falta de uso / acúmulo de produtos,True,172.0
+C1581,2025-06-03,SP,Instagram Ads,Intermediário,2025-08-18,Não informado,True,76.0
+C1582,2025-05-23,PR,Instagram Ads,Intermediário,2025-06-24,Problemas na entrega,True,32.0
+C1583,2025-08-06,MG,Instagram Ads,Intermediário,2025-10-24,Preço / custo-benefício,True,79.0
+C1584,2025-10-09,PE,Instagram Ads,Intermediário,2025-10-31,Outros,True,22.0
+C1585,2025-08-10,RJ,Instagram Ads,Intermediário,2025-11-22,Problemas na entrega,True,104.0
+C1586,2025-03-03,SP,Instagram Ads,Intermediário,2025-08-23,Preço / custo-benefício,True,173.0
+C1587,2025-01-25,RJ,Instagram Ads,Intermediário,2025-03-30,Preço / custo-benefício,True,64.0
+C1588,2025-04-02,MG,Instagram Ads,Intermediário,2025-09-13,Problemas na entrega,True,164.0
+C1589,2025-04-20,RS,Instagram Ads,Intermediário,2025-07-23,Falta de uso / acúmulo de produtos,True,94.0
+C1590,2025-04-27,SP,Instagram Ads,Intermediário,2025-05-31,Não informado,True,34.0
+C1591,2024-12-18,MG,Instagram Ads,Intermediário,2025-06-17,Preço / custo-benefício,True,181.0
+C1592,2025-10-25,SP,Instagram Ads,Intermediário,2025-12-10,Preço / custo-benefício,True,46.0
+C1593,2025-02-01,SP,Instagram Ads,Intermediário,2025-03-12,Não informado,True,39.0
+C1594,2025-05-21,BA,Instagram Ads,Intermediário,2025-08-14,Falta de uso / acúmulo de produtos,True,85.0
+C1595,2024-12-14,SP,Instagram Ads,Intermediário,2025-02-12,Falta de uso / acúmulo de produtos,True,60.0
+C1596,2025-06-30,SP,Instagram Ads,Intermediário,2025-08-08,Preço / custo-benefício,True,39.0
+C1597,2025-01-10,SP,Instagram Ads,Intermediário,2025-03-17,Falta de uso / acúmulo de produtos,True,66.0
+C1598,2025-06-03,SP,Instagram Ads,Intermediário,2025-08-26,Não informado,True,84.0
+C1599,2025-03-30,SP,Instagram Ads,Intermediário,2025-10-18,Outros,True,202.0
+C1600,2025-04-10,SP,Instagram Ads,Intermediário,2025-06-22,Não informado,True,73.0
+C1601,2025-08-21,GO,Instagram Ads,Intermediário,2025-12-08,Problemas na entrega,True,109.0
+C1602,2025-02-14,SP,Instagram Ads,Intermediário,2025-08-26,Outros,True,193.0
+C1603,2025-09-25,RJ,Instagram Ads,Intermediário,2025-11-01,Preço / custo-benefício,True,37.0
+C1604,2023-12-20,PR,Instagram Ads,Intermediário,2025-04-23,Problemas na entrega,True,490.0
+C1605,2025-04-17,RS,Instagram Ads,Intermediário,2025-10-25,Falta de uso / acúmulo de produtos,True,191.0
+C1606,2025-02-01,DF,Instagram Ads,Intermediário,2025-12-02,Preço / custo-benefício,True,304.0
+C1607,2025-01-25,SP,Instagram Ads,Intermediário,2025-05-30,Preço / custo-benefício,True,125.0
+C1608,2025-08-16,SP,Instagram Ads,Intermediário,2025-10-31,Não informado,True,76.0
+C1609,2025-01-05,MG,Instagram Ads,Intermediário,2025-09-10,Falta de uso / acúmulo de produtos,True,248.0
+C1610,2025-01-24,SC,Instagram Ads,Intermediário,2025-08-25,Outros,True,213.0
+C1611,2024-09-14,SP,Instagram Ads,Intermediário,2025-01-02,Preço / custo-benefício,True,110.0
+C1612,2023-11-11,RJ,Instagram Ads,Intermediário,2025-02-27,Problemas na entrega,True,474.0
+C1613,2025-04-10,MG,Instagram Ads,Intermediário,2025-05-04,Outros,True,24.0
+C1614,2025-07-11,RJ,Instagram Ads,Intermediário,2025-11-08,Preço / custo-benefício,True,120.0
+C1615,2025-06-07,BA,Instagram Ads,Intermediário,2025-10-17,Preço / custo-benefício,True,132.0
+C1616,2025-07-05,RS,Instagram Ads,Intermediário,2025-11-27,Não informado,True,145.0
+C1617,2025-01-16,SP,Instagram Ads,Intermediário,2025-06-23,Não informado,True,158.0
+C1618,2025-09-21,SP,Instagram Ads,Intermediário,2025-11-16,Preço / custo-benefício,True,56.0
+C1619,2025-08-13,SP,Instagram Ads,Intermediário,2025-10-24,Outros,True,72.0
+C1620,2024-12-18,PE,Instagram Ads,Intermediário,,,False,
+C1621,2023-10-29,PR,Instagram Ads,Intermediário,,,False,
+C1622,2024-08-16,RJ,Instagram Ads,Intermediário,,,False,
+C1623,2025-01-26,RS,Instagram Ads,Intermediário,,,False,
+C1624,2023-07-09,RJ,Instagram Ads,Intermediário,,,False,
+C1625,2025-03-17,PR,Instagram Ads,Intermediário,,,False,
+C1626,2023-10-29,SP,Instagram Ads,Intermediário,,,False,
+C1627,2024-01-21,RJ,Instagram Ads,Intermediário,,,False,
+C1628,2024-05-09,RJ,Instagram Ads,Intermediário,,,False,
+C1629,2024-07-28,GO,Instagram Ads,Intermediário,,,False,
+C1630,2025-08-02,BA,Instagram Ads,Intermediário,,,False,
+C1631,2023-11-17,RJ,Instagram Ads,Intermediário,,,False,
+C1632,2023-12-17,SP,Instagram Ads,Intermediário,,,False,
+C1633,2024-04-06,SP,Instagram Ads,Intermediário,,,False,
+C1634,2025-06-10,SP,Instagram Ads,Intermediário,,,False,
+C1635,2025-09-15,PR,Instagram Ads,Intermediário,,,False,
+C1636,2024-06-13,SP,Instagram Ads,Intermediário,,,False,
+C1637,2025-01-13,RJ,Instagram Ads,Intermediário,,,False,
+C1638,2025-08-03,PR,Instagram Ads,Intermediário,,,False,
+C1639,2025-05-31,RJ,Instagram Ads,Intermediário,,,False,
+C1640,2025-01-03,RJ,Instagram Ads,Intermediário,,,False,
+C1641,2024-08-29,MG,Instagram Ads,Intermediário,,,False,
+C1642,2025-10-02,RJ,Instagram Ads,Intermediário,,,False,
+C1643,2023-12-02,RS,Instagram Ads,Intermediário,,,False,
+C1644,2024-03-22,RS,Instagram Ads,Intermediário,,,False,
+C1645,2025-01-31,SP,Instagram Ads,Intermediário,,,False,
+C1646,2023-05-19,SP,Instagram Ads,Intermediário,,,False,
+C1647,2024-07-24,RS,Instagram Ads,Intermediário,,,False,
+C1648,2025-06-07,SP,Instagram Ads,Intermediário,,,False,
+C1649,2023-10-07,RS,Instagram Ads,Intermediário,,,False,
+C1650,2025-04-22,RS,Instagram Ads,Intermediário,,,False,
+C1651,2024-05-06,BA,Instagram Ads,Intermediário,,,False,
+C1652,2025-06-13,SP,Instagram Ads,Intermediário,,,False,
+C1653,2024-11-22,RJ,Instagram Ads,Intermediário,,,False,
+C1654,2023-09-19,SP,Instagram Ads,Intermediário,,,False,
+C1655,2025-02-20,SP,Instagram Ads,Intermediário,,,False,
+C1656,2023-06-20,MG,Instagram Ads,Intermediário,,,False,
+C1657,2023-12-05,SP,Instagram Ads,Intermediário,,,False,
+C1658,2025-07-08,SP,Instagram Ads,Intermediário,,,False,
+C1659,2025-06-27,SP,Instagram Ads,Intermediário,,,False,
+C1660,2023-06-11,SP,Instagram Ads,Intermediário,,,False,
+C1661,2024-04-06,SP,Instagram Ads,Intermediário,,,False,
+C1662,2023-07-24,BA,Instagram Ads,Intermediário,,,False,
+C1663,2023-12-31,PE,Instagram Ads,Intermediário,,,False,
+C1664,2025-09-17,BA,Instagram Ads,Intermediário,,,False,
+C1665,2023-10-23,BA,Instagram Ads,Intermediário,,,False,
+C1666,2024-11-28,RJ,Instagram Ads,Intermediário,,,False,
+C1667,2025-04-23,MG,Instagram Ads,Intermediário,,,False,
+C1668,2025-07-01,RJ,Instagram Ads,Intermediário,,,False,
+C1669,2024-03-14,MG,Instagram Ads,Intermediário,,,False,
+C1670,2025-01-17,SP,Instagram Ads,Intermediário,,,False,
+C1671,2024-07-09,PR,Instagram Ads,Intermediário,,,False,
+C1672,2023-08-05,SP,Instagram Ads,Intermediário,,,False,
+C1673,2023-11-17,SC,Instagram Ads,Intermediário,,,False,
+C1674,2025-03-04,SP,Instagram Ads,Intermediário,,,False,
+C1675,2025-01-07,SP,Instagram Ads,Intermediário,,,False,
+C1676,2024-08-11,PR,Instagram Ads,Intermediário,,,False,
+C1677,2025-04-02,SP,Instagram Ads,Intermediário,,,False,
+C1678,2025-01-12,RJ,Instagram Ads,Intermediário,,,False,
+C1679,2024-03-01,SP,Instagram Ads,Intermediário,,,False,
+C1680,2024-01-20,RJ,Instagram Ads,Intermediário,,,False,
+C1681,2025-08-28,RS,Instagram Ads,Intermediário,,,False,
+C1682,2025-09-21,SP,Instagram Ads,Intermediário,,,False,
+C1683,2023-05-28,RJ,Instagram Ads,Intermediário,,,False,
+C1684,2025-04-11,RJ,Instagram Ads,Intermediário,,,False,
+C1685,2023-08-28,SP,Instagram Ads,Intermediário,,,False,
+C1686,2025-06-14,SP,Instagram Ads,Intermediário,,,False,
+C1687,2024-10-11,SP,Instagram Ads,Intermediário,,,False,
+C1688,2025-01-08,RJ,Instagram Ads,Intermediário,,,False,
+C1689,2025-01-21,SP,Instagram Ads,Intermediário,,,False,
+C1690,2024-10-26,SP,Instagram Ads,Intermediário,,,False,
+C1691,2023-12-12,SP,Instagram Ads,Intermediário,,,False,
+C1692,2025-04-26,SP,Instagram Ads,Intermediário,,,False,
+C1693,2024-09-10,SP,Instagram Ads,Intermediário,,,False,
+C1694,2024-09-02,SP,Instagram Ads,Intermediário,,,False,
+C1695,2024-02-11,SP,Instagram Ads,Intermediário,,,False,
+C1696,2023-05-10,MG,Instagram Ads,Intermediário,,,False,
+C1697,2024-09-10,DF,Instagram Ads,Intermediário,,,False,
+C1698,2024-03-06,MG,Instagram Ads,Intermediário,,,False,
+C1699,2024-12-14,MG,Instagram Ads,Intermediário,,,False,
+C1700,2024-03-24,MG,Instagram Ads,Intermediário,,,False,
+C1701,2025-09-22,BA,Instagram Ads,Intermediário,,,False,
+C1702,2025-01-02,BA,Instagram Ads,Intermediário,,,False,
+C1703,2024-06-14,GO,Instagram Ads,Intermediário,,,False,
+C1704,2025-01-27,PR,Instagram Ads,Intermediário,,,False,
+C1705,2024-12-04,RJ,Instagram Ads,Intermediário,,,False,
+C1706,2024-11-09,RJ,Instagram Ads,Intermediário,,,False,
+C1707,2024-10-02,SP,Instagram Ads,Intermediário,,,False,
+C1708,2025-08-16,MG,Instagram Ads,Intermediário,,,False,
+C1709,2024-02-10,MG,Instagram Ads,Intermediário,,,False,
+C1710,2024-05-24,DF,Instagram Ads,Intermediário,,,False,
+C1711,2023-12-14,SP,Instagram Ads,Intermediário,,,False,
+C1712,2024-09-24,SP,Instagram Ads,Intermediário,,,False,
+C1713,2025-10-06,RJ,Instagram Ads,Intermediário,,,False,
+C1714,2024-10-29,SP,Instagram Ads,Intermediário,,,False,
+C1715,2023-11-03,RS,Instagram Ads,Intermediário,,,False,
+C1716,2025-08-07,PR,Instagram Ads,Intermediário,,,False,
+C1717,2025-04-11,SP,Instagram Ads,Intermediário,,,False,
+C1718,2024-05-31,SP,Instagram Ads,Intermediário,,,False,
+C1719,2023-09-09,PR,Instagram Ads,Intermediário,,,False,
+C1720,2024-04-27,SP,Instagram Ads,Intermediário,,,False,
+C1721,2025-04-23,SP,Instagram Ads,Intermediário,,,False,
+C1722,2024-10-01,SP,Instagram Ads,Intermediário,,,False,
+C1723,2023-10-15,DF,Instagram Ads,Intermediário,,,False,
+C1724,2023-09-20,GO,Instagram Ads,Intermediário,,,False,
+C1725,2025-09-17,PR,Instagram Ads,Intermediário,,,False,
+C1726,2024-06-06,RS,Instagram Ads,Intermediário,,,False,
+C1727,2025-01-07,SP,Instagram Ads,Intermediário,,,False,
+C1728,2024-03-20,RS,Instagram Ads,Intermediário,,,False,
+C1729,2023-07-21,RJ,Instagram Ads,Intermediário,,,False,
+C1730,2024-05-05,SP,Instagram Ads,Intermediário,,,False,
+C1731,2025-01-13,SP,Instagram Ads,Intermediário,,,False,
+C1732,2024-02-25,MG,Instagram Ads,Intermediário,,,False,
+C1733,2024-10-25,SP,Instagram Ads,Intermediário,,,False,
+C1734,2024-05-29,SP,Instagram Ads,Intermediário,,,False,
+C1735,2024-02-28,SP,Instagram Ads,Intermediário,,,False,
+C1736,2023-12-16,SP,Instagram Ads,Intermediário,,,False,
+C1737,2023-12-21,SP,Instagram Ads,Intermediário,,,False,
+C1738,2023-12-17,SC,Instagram Ads,Intermediário,,,False,
+C1739,2025-02-05,PR,Instagram Ads,Intermediário,,,False,
+C1740,2024-02-28,RJ,Instagram Ads,Intermediário,,,False,
+C1741,2025-02-26,SP,Instagram Ads,Intermediário,,,False,
+C1742,2024-02-04,RJ,Instagram Ads,Intermediário,,,False,
+C1743,2024-02-19,MG,Instagram Ads,Intermediário,,,False,
+C1744,2025-08-09,RS,Instagram Ads,Intermediário,,,False,
+C1745,2025-06-27,SP,Instagram Ads,Intermediário,,,False,
+C1746,2024-04-25,SP,Instagram Ads,Intermediário,,,False,
+C1747,2023-12-28,RJ,Instagram Ads,Intermediário,,,False,
+C1748,2025-02-03,GO,Instagram Ads,Intermediário,,,False,
+C1749,2023-07-02,PE,Instagram Ads,Intermediário,,,False,
+C1750,2024-06-14,GO,Instagram Ads,Intermediário,,,False,
+C1751,2024-10-21,PE,Instagram Ads,Intermediário,,,False,
+C1752,2024-12-29,RS,Instagram Ads,Intermediário,,,False,
+C1753,2023-08-05,RJ,Instagram Ads,Intermediário,,,False,
+C1754,2023-05-03,SP,Instagram Ads,Intermediário,,,False,
+C1755,2024-01-04,SP,Instagram Ads,Intermediário,,,False,
+C1756,2023-08-16,SP,Instagram Ads,Intermediário,,,False,
+C1757,2024-07-30,SC,Instagram Ads,Intermediário,,,False,
+C1758,2025-08-05,RJ,Instagram Ads,Intermediário,,,False,
+C1759,2024-01-13,SP,Instagram Ads,Intermediário,,,False,
+C1760,2024-06-12,SP,Instagram Ads,Intermediário,,,False,
+C1761,2023-11-10,RJ,Instagram Ads,Intermediário,,,False,
+C1762,2023-06-09,SP,Instagram Ads,Intermediário,,,False,
+C1763,2025-01-22,SP,Instagram Ads,Intermediário,,,False,
+C1764,2023-12-17,RS,Instagram Ads,Intermediário,,,False,
+C1765,2024-09-04,RJ,Instagram Ads,Intermediário,,,False,
+C1766,2025-01-04,PR,Instagram Ads,Intermediário,,,False,
+C1767,2025-05-25,PE,Instagram Ads,Intermediário,,,False,
+C1768,2023-10-15,SP,Instagram Ads,Intermediário,,,False,
+C1769,2024-10-05,MG,Instagram Ads,Intermediário,,,False,
+C1770,2025-07-28,PR,Instagram Ads,Intermediário,,,False,
+C1771,2024-07-09,RJ,Instagram Ads,Intermediário,,,False,
+C1772,2023-06-06,SP,Instagram Ads,Intermediário,,,False,
+C1773,2023-12-22,RJ,Instagram Ads,Intermediário,,,False,
+C1774,2025-04-15,SP,Instagram Ads,Intermediário,,,False,
+C1775,2025-04-12,RS,Instagram Ads,Intermediário,,,False,
+C1776,2024-02-08,RJ,Instagram Ads,Intermediário,,,False,
+C1777,2023-10-25,MG,Instagram Ads,Intermediário,,,False,
+C1778,2024-01-18,SP,Instagram Ads,Intermediário,,,False,
+C1779,2023-12-05,SP,Instagram Ads,Intermediário,,,False,
+C1780,2025-02-25,MG,Instagram Ads,Intermediário,,,False,
+C1781,2025-05-27,DF,Instagram Ads,Intermediário,,,False,
+C1782,2023-06-11,SP,Instagram Ads,Intermediário,,,False,
+C1783,2025-02-26,SP,Instagram Ads,Intermediário,,,False,
+C1784,2025-03-08,PR,Instagram Ads,Intermediário,,,False,
+C1785,2024-11-02,DF,Instagram Ads,Intermediário,,,False,
+C1786,2025-06-23,RS,Instagram Ads,Intermediário,,,False,
+C1787,2023-06-05,SC,Instagram Ads,Intermediário,,,False,
+C1788,2025-01-19,SP,Instagram Ads,Intermediário,,,False,
+C1789,2023-08-23,SP,Instagram Ads,Intermediário,,,False,
+C1790,2025-07-16,MG,Instagram Ads,Intermediário,,,False,
+C1791,2024-07-23,SC,Instagram Ads,Intermediário,,,False,
+C1792,2023-07-21,SP,Instagram Ads,Intermediário,,,False,
+C1793,2025-03-02,SP,Instagram Ads,Intermediário,,,False,
+C1794,2025-03-05,SP,Instagram Ads,Intermediário,,,False,
+C1795,2024-06-21,SP,Instagram Ads,Intermediário,,,False,
+C1796,2024-02-04,RJ,Instagram Ads,Intermediário,,,False,
+C1797,2023-05-16,PR,Instagram Ads,Intermediário,,,False,
+C1798,2025-07-26,RJ,Instagram Ads,Intermediário,,,False,
+C1799,2023-10-13,RJ,Instagram Ads,Intermediário,,,False,
+C1800,2025-05-28,SP,Instagram Ads,Intermediário,,,False,
+C1801,2024-10-11,SP,Instagram Ads,Intermediário,,,False,
+C1802,2025-01-06,RJ,Instagram Ads,Intermediário,,,False,
+C1803,2025-01-14,SP,Instagram Ads,Intermediário,,,False,
+C1804,2025-06-11,PR,Instagram Ads,Intermediário,,,False,
+C1805,2023-05-31,SC,Instagram Ads,Intermediário,,,False,
+C1806,2025-10-09,MG,Instagram Ads,Intermediário,,,False,
+C1807,2023-06-08,RS,Instagram Ads,Intermediário,,,False,
+C1808,2025-10-16,DF,Instagram Ads,Intermediário,,,False,
+C1809,2023-12-22,RJ,Instagram Ads,Intermediário,,,False,
+C1810,2025-05-31,SP,Instagram Ads,Intermediário,,,False,
+C1811,2023-07-15,DF,Instagram Ads,Intermediário,,,False,
+C1812,2024-06-18,RS,Instagram Ads,Intermediário,,,False,
+C1813,2024-08-30,RJ,Instagram Ads,Intermediário,,,False,
+C1814,2025-09-05,PR,Instagram Ads,Intermediário,,,False,
+C1815,2023-08-20,PR,Instagram Ads,Intermediário,,,False,
+C1816,2025-08-01,RS,Google Ads,Intermediário,2025-11-16,Falta de uso / acúmulo de produtos,True,107.0
+C1817,2025-06-06,RJ,Google Ads,Intermediário,2025-08-19,Problemas na entrega,True,74.0
+C1818,2025-08-23,SP,Google Ads,Intermediário,2025-11-23,Falta de uso / acúmulo de produtos,True,92.0
+C1819,2025-08-27,MG,Google Ads,Intermediário,2025-11-14,Não informado,True,79.0
+C1820,2024-10-15,BA,Google Ads,Intermediário,2025-01-08,Não informado,True,85.0
+C1821,2025-04-11,BA,Google Ads,Intermediário,2025-08-01,Problemas na entrega,True,112.0
+C1822,2024-10-28,MG,Google Ads,Intermediário,2025-02-26,Problemas na entrega,True,121.0
+C1823,2024-12-15,RJ,Google Ads,Intermediário,2025-01-31,Preço / custo-benefício,True,47.0
+C1824,2025-07-31,RJ,Google Ads,Intermediário,2025-10-24,Preço / custo-benefício,True,85.0
+C1825,2025-09-22,MG,Google Ads,Intermediário,2025-12-08,Preço / custo-benefício,True,77.0
+C1826,2025-03-19,MG,Google Ads,Intermediário,2025-06-16,Outros,True,89.0
+C1827,2024-10-15,PE,Google Ads,Intermediário,2025-01-01,Falta de uso / acúmulo de produtos,True,78.0
+C1828,2025-06-04,SP,Google Ads,Intermediário,2025-08-16,Preço / custo-benefício,True,73.0
+C1829,2025-11-15,MG,Google Ads,Intermediário,2025-12-31,Preço / custo-benefício,True,46.0
+C1830,2025-04-11,BA,Google Ads,Intermediário,2025-06-28,Falta de uso / acúmulo de produtos,True,78.0
+C1831,2024-09-21,SP,Google Ads,Intermediário,2025-02-14,Outros,True,146.0
+C1832,2025-06-13,PR,Google Ads,Intermediário,2025-08-09,Outros,True,57.0
+C1833,2025-04-11,PR,Google Ads,Intermediário,2025-05-19,Não informado,True,38.0
+C1834,2025-08-09,MG,Google Ads,Intermediário,2025-09-30,Falta de uso / acúmulo de produtos,True,52.0
+C1835,2024-12-09,SP,Google Ads,Intermediário,2025-01-28,Outros,True,50.0
+C1836,2024-12-20,SP,Google Ads,Intermediário,2025-04-09,Preço / custo-benefício,True,110.0
+C1837,2023-10-16,RJ,Google Ads,Intermediário,2025-03-07,Problemas na entrega,True,508.0
+C1838,2024-11-05,MG,Google Ads,Intermediário,2025-03-16,Não informado,True,131.0
+C1839,2023-09-29,SP,Google Ads,Intermediário,2025-02-18,Preço / custo-benefício,True,508.0
+C1840,2025-08-17,MG,Google Ads,Intermediário,2025-10-09,Falta de uso / acúmulo de produtos,True,53.0
+C1841,2025-07-18,MG,Google Ads,Intermediário,2025-12-28,Não informado,True,163.0
+C1842,2025-04-29,PR,Google Ads,Intermediário,2025-09-01,Falta de uso / acúmulo de produtos,True,125.0
+C1843,2024-11-28,SP,Google Ads,Intermediário,2025-02-06,Preço / custo-benefício,True,70.0
+C1844,2025-02-21,BA,Google Ads,Intermediário,2025-04-03,Outros,True,41.0
+C1845,2025-11-14,SC,Google Ads,Intermediário,2025-12-30,Preço / custo-benefício,True,46.0
+C1846,2025-04-29,MG,Google Ads,Intermediário,2025-06-10,Falta de uso / acúmulo de produtos,True,42.0
+C1847,2025-05-30,RJ,Google Ads,Intermediário,2025-08-11,Preço / custo-benefício,True,73.0
+C1848,2024-09-19,PR,Google Ads,Intermediário,2025-05-31,Não informado,True,254.0
+C1849,2025-02-16,SP,Google Ads,Intermediário,2025-04-30,Não informado,True,73.0
+C1850,2024-10-28,RJ,Google Ads,Intermediário,2025-06-30,Problemas na entrega,True,245.0
+C1851,2024-12-21,RJ,Google Ads,Intermediário,2025-03-14,Não informado,True,83.0
+C1852,2024-06-30,SP,Google Ads,Intermediário,2025-06-10,Não informado,True,345.0
+C1853,2024-08-11,SP,Google Ads,Intermediário,2025-03-27,Preço / custo-benefício,True,228.0
+C1854,2025-07-03,MG,Google Ads,Intermediário,2025-08-10,Falta de uso / acúmulo de produtos,True,38.0
+C1855,2025-01-04,MG,Google Ads,Intermediário,2025-03-13,Preço / custo-benefício,True,68.0
+C1856,2024-11-02,SP,Google Ads,Intermediário,2025-01-03,Preço / custo-benefício,True,62.0
+C1857,2025-01-08,RJ,Google Ads,Intermediário,2025-02-08,Não informado,True,31.0
+C1858,2025-01-06,MG,Google Ads,Intermediário,2025-06-04,Não informado,True,149.0
+C1859,2025-08-16,SP,Google Ads,Intermediário,2025-10-26,Não informado,True,71.0
+C1860,2025-10-06,SC,Google Ads,Intermediário,2025-12-11,Não informado,True,66.0
+C1861,2025-02-02,BA,Google Ads,Intermediário,2025-10-14,Não informado,True,254.0
+C1862,2025-07-15,SP,Google Ads,Intermediário,2025-09-24,Outros,True,71.0
+C1863,2025-04-10,RJ,Google Ads,Intermediário,2025-05-07,Problemas na entrega,True,27.0
+C1864,2023-06-02,RJ,Google Ads,Intermediário,,,False,
+C1865,2024-12-04,PR,Google Ads,Intermediário,,,False,
+C1866,2023-06-14,PE,Google Ads,Intermediário,,,False,
+C1867,2025-03-30,SP,Google Ads,Intermediário,,,False,
+C1868,2023-06-04,BA,Google Ads,Intermediário,,,False,
+C1869,2025-09-20,SC,Google Ads,Intermediário,,,False,
+C1870,2024-08-22,BA,Google Ads,Intermediário,,,False,
+C1871,2025-08-31,RJ,Google Ads,Intermediário,,,False,
+C1872,2023-08-22,SP,Google Ads,Intermediário,,,False,
+C1873,2024-01-02,MG,Google Ads,Intermediário,,,False,
+C1874,2024-06-13,SP,Google Ads,Intermediário,,,False,
+C1875,2023-05-27,RJ,Google Ads,Intermediário,,,False,
+C1876,2023-08-01,RJ,Google Ads,Intermediário,,,False,
+C1877,2024-02-21,SP,Google Ads,Intermediário,,,False,
+C1878,2025-02-22,RS,Google Ads,Intermediário,,,False,
+C1879,2025-01-27,SC,Google Ads,Intermediário,,,False,
+C1880,2023-07-18,RJ,Google Ads,Intermediário,,,False,
+C1881,2023-06-23,SP,Google Ads,Intermediário,,,False,
+C1882,2024-12-11,RJ,Google Ads,Intermediário,,,False,
+C1883,2024-03-19,SP,Google Ads,Intermediário,,,False,
+C1884,2025-04-12,SP,Google Ads,Intermediário,,,False,
+C1885,2024-01-24,SP,Google Ads,Intermediário,,,False,
+C1886,2024-03-22,SP,Google Ads,Intermediário,,,False,
+C1887,2023-11-14,SP,Google Ads,Intermediário,,,False,
+C1888,2023-12-26,SP,Google Ads,Intermediário,,,False,
+C1889,2025-01-25,PR,Google Ads,Intermediário,,,False,
+C1890,2024-06-28,SP,Google Ads,Intermediário,,,False,
+C1891,2024-12-14,SP,Google Ads,Intermediário,,,False,
+C1892,2023-07-10,MG,Google Ads,Intermediário,,,False,
+C1893,2024-08-24,SP,Google Ads,Intermediário,,,False,
+C1894,2024-06-16,SP,Google Ads,Intermediário,,,False,
+C1895,2025-07-28,RS,Google Ads,Intermediário,,,False,
+C1896,2024-05-16,SP,Google Ads,Intermediário,,,False,
+C1897,2023-08-01,MG,Google Ads,Intermediário,,,False,
+C1898,2025-01-17,SC,Google Ads,Intermediário,,,False,
+C1899,2023-09-12,RJ,Google Ads,Intermediário,,,False,
+C1900,2025-07-27,SP,Google Ads,Intermediário,,,False,
+C1901,2024-04-10,SP,Google Ads,Intermediário,,,False,
+C1902,2025-04-06,SC,Google Ads,Intermediário,,,False,
+C1903,2024-12-11,SP,Google Ads,Intermediário,,,False,
+C1904,2024-06-22,SP,Google Ads,Intermediário,,,False,
+C1905,2024-10-07,PE,Google Ads,Intermediário,,,False,
+C1906,2023-10-12,SP,Google Ads,Intermediário,,,False,
+C1907,2023-07-06,DF,Google Ads,Intermediário,,,False,
+C1908,2025-03-20,SP,Google Ads,Intermediário,,,False,
+C1909,2025-09-09,RJ,Google Ads,Intermediário,,,False,
+C1910,2025-06-14,MG,Google Ads,Intermediário,,,False,
+C1911,2024-01-30,BA,Google Ads,Intermediário,,,False,
+C1912,2024-03-18,RJ,Google Ads,Intermediário,,,False,
+C1913,2024-03-19,SP,Google Ads,Intermediário,,,False,
+C1914,2025-01-22,PR,Google Ads,Intermediário,,,False,
+C1915,2024-11-12,SP,Google Ads,Intermediário,,,False,
+C1916,2025-04-16,SC,Google Ads,Intermediário,,,False,
+C1917,2025-08-28,BA,Google Ads,Intermediário,,,False,
+C1918,2024-04-18,RJ,Google Ads,Intermediário,,,False,
+C1919,2024-12-17,SP,Google Ads,Intermediário,,,False,
+C1920,2024-07-24,SP,Google Ads,Intermediário,,,False,
+C1921,2025-09-06,SP,Google Ads,Intermediário,,,False,
+C1922,2024-03-14,MG,Google Ads,Intermediário,,,False,
+C1923,2023-10-16,PR,Google Ads,Intermediário,,,False,
+C1924,2024-04-05,MG,Google Ads,Intermediário,,,False,
+C1925,2024-11-07,MG,Google Ads,Intermediário,,,False,
+C1926,2025-09-05,SP,Google Ads,Intermediário,,,False,
+C1927,2025-05-15,BA,Google Ads,Intermediário,,,False,
+C1928,2023-05-17,SP,Google Ads,Intermediário,,,False,
+C1929,2024-08-01,SP,Google Ads,Intermediário,,,False,
+C1930,2023-09-21,SP,Google Ads,Intermediário,,,False,
+C1931,2024-03-21,SP,Google Ads,Intermediário,,,False,
+C1932,2025-08-27,SP,Google Ads,Intermediário,,,False,
+C1933,2025-10-03,SP,Google Ads,Intermediário,,,False,
+C1934,2023-09-16,BA,Google Ads,Intermediário,,,False,
+C1935,2023-09-04,SP,Google Ads,Intermediário,,,False,
+C1936,2025-01-16,RJ,Google Ads,Intermediário,,,False,
+C1937,2024-05-04,RJ,Google Ads,Intermediário,,,False,
+C1938,2024-05-24,RJ,Google Ads,Intermediário,,,False,
+C1939,2025-06-25,RS,Google Ads,Intermediário,,,False,
+C1940,2025-08-06,RJ,Google Ads,Intermediário,,,False,
+C1941,2025-07-19,PR,Google Ads,Intermediário,,,False,
+C1942,2025-04-04,SP,Google Ads,Intermediário,,,False,
+C1943,2025-09-29,BA,Google Ads,Intermediário,,,False,
+C1944,2025-02-06,SP,Google Ads,Intermediário,,,False,
+C1945,2025-07-05,PR,Google Ads,Intermediário,,,False,
+C1946,2024-08-29,SP,Google Ads,Intermediário,,,False,
+C1947,2023-06-15,RS,Google Ads,Intermediário,,,False,
+C1948,2025-05-04,SP,Google Ads,Intermediário,,,False,
+C1949,2025-08-14,SP,Google Ads,Intermediário,,,False,
+C1950,2024-02-06,SP,Google Ads,Intermediário,,,False,
+C1951,2024-05-20,RJ,Google Ads,Intermediário,,,False,
+C1952,2024-09-26,SC,Google Ads,Intermediário,,,False,
+C1953,2024-12-07,SP,Google Ads,Intermediário,,,False,
+C1954,2024-12-28,RJ,Google Ads,Intermediário,,,False,
+C1955,2024-04-19,RJ,Google Ads,Intermediário,,,False,
+C1956,2025-06-07,DF,Google Ads,Intermediário,,,False,
+C1957,2025-05-02,MG,Google Ads,Intermediário,,,False,
+C1958,2025-08-26,BA,Google Ads,Intermediário,,,False,
+C1959,2024-09-30,SP,Google Ads,Intermediário,,,False,
+C1960,2023-07-09,SP,Google Ads,Intermediário,,,False,
+C1961,2025-05-30,PR,Google Ads,Intermediário,,,False,
+C1962,2023-07-11,RJ,Google Ads,Intermediário,,,False,
+C1963,2023-10-22,SP,Google Ads,Intermediário,,,False,
+C1964,2024-01-12,MG,Google Ads,Intermediário,,,False,
+C1965,2023-10-14,PR,Google Ads,Intermediário,,,False,
+C1966,2025-05-04,SP,Não informado,Intermediário,2025-08-08,Preço / custo-benefício,True,96.0
+C1967,2025-06-01,MG,Não informado,Intermediário,2025-07-25,Falta de uso / acúmulo de produtos,True,54.0
+C1968,2025-01-10,BA,Não informado,Intermediário,2025-04-14,Preço / custo-benefício,True,94.0
+C1969,2025-01-27,SP,Não informado,Intermediário,2025-03-31,Preço / custo-benefício,True,63.0
+C1970,2025-09-21,SP,Não informado,Intermediário,2025-12-24,Outros,True,94.0
+C1971,2025-09-24,RS,Não informado,Intermediário,2025-11-25,Falta de uso / acúmulo de produtos,True,62.0
+C1972,2025-09-04,SP,Não informado,Intermediário,2025-10-28,Problemas na entrega,True,54.0
+C1973,2025-07-22,GO,Não informado,Intermediário,2025-09-07,Não informado,True,47.0
+C1974,2025-02-10,RS,Não informado,Intermediário,,,False,
+C1975,2024-05-31,SC,Não informado,Intermediário,,,False,
+C1976,2023-11-14,MG,Não informado,Intermediário,,,False,
+C1977,2023-05-05,BA,Não informado,Intermediário,,,False,
+C1978,2023-11-11,SP,Não informado,Intermediário,,,False,
+C1979,2025-01-13,PE,Não informado,Intermediário,,,False,
+C1980,2025-04-14,RS,Não informado,Intermediário,,,False,
+C1981,2024-01-22,MG,Não informado,Intermediário,,,False,
+C1982,2023-07-05,SP,Não informado,Intermediário,,,False,
+C1983,2024-09-13,SC,Não informado,Intermediário,,,False,
+C1984,2025-04-04,SP,Não informado,Intermediário,,,False,
+C1985,2023-07-03,DF,Não informado,Intermediário,,,False,
+C1986,2025-04-15,SC,Não informado,Intermediário,,,False,
+C1987,2023-10-01,SP,Não informado,Intermediário,,,False,
+C1988,2023-12-19,DF,Não informado,Intermediário,,,False,
+C1989,2024-11-11,SP,Não informado,Intermediário,,,False,
+C1990,2023-06-16,SP,Não informado,Intermediário,,,False,
+C1991,2024-01-31,DF,Não informado,Intermediário,,,False,
+C1992,2023-09-02,RS,Não informado,Intermediário,,,False,
+C1993,2023-11-10,SP,Não informado,Intermediário,,,False,
+C1994,2025-03-27,SP,Não informado,Intermediário,,,False,
+C1995,2023-11-22,SP,Não informado,Intermediário,,,False,
+C1996,2023-06-09,DF,Não informado,Intermediário,,,False,
+C1997,2023-11-10,MG,Não informado,Intermediário,,,False,
+C1998,2023-07-18,SP,Não informado,Intermediário,,,False,
+C1999,2024-11-11,RJ,Não informado,Intermediário,,,False,
+C2000,2025-09-22,SP,Não informado,Intermediário,,,False,
+C2001,2025-06-28,PR,Orgânico/SEO,Premium,2025-10-06,Preço / custo-benefício,True,100.0
+C2002,2025-03-09,SC,Orgânico/SEO,Premium,2025-05-24,Problemas na entrega,True,76.0
+C2003,2025-04-02,MG,Orgânico/SEO,Premium,2025-04-30,Preço / custo-benefício,True,28.0
+C2004,2025-05-15,RJ,Orgânico/SEO,Premium,2025-07-11,Preço / custo-benefício,True,57.0
+C2005,2025-03-30,MG,Orgânico/SEO,Premium,2025-08-17,Não informado,True,140.0
+C2006,2025-08-28,BA,Orgânico/SEO,Premium,2025-10-26,Preço / custo-benefício,True,59.0
+C2007,2025-02-11,GO,Orgânico/SEO,Premium,2025-09-02,Preço / custo-benefício,True,203.0
+C2008,2025-05-09,MG,Orgânico/SEO,Premium,2025-07-09,Falta de uso / acúmulo de produtos,True,61.0
+C2009,2025-04-15,SP,Orgânico/SEO,Premium,2025-06-03,Não informado,True,49.0
+C2010,2024-09-13,SP,Orgânico/SEO,Premium,2025-01-08,Não informado,True,117.0
+C2011,2025-04-28,SP,Orgânico/SEO,Premium,2025-06-25,Problemas na entrega,True,58.0
+C2012,2025-05-15,RJ,Orgânico/SEO,Premium,2025-08-08,Não informado,True,85.0
+C2013,2025-02-01,DF,Orgânico/SEO,Premium,2025-02-23,Outros,True,22.0
+C2014,2024-12-06,BA,Orgânico/SEO,Premium,2025-01-09,Preço / custo-benefício,True,34.0
+C2015,2025-03-04,RJ,Orgânico/SEO,Premium,2025-09-30,Problemas na entrega,True,210.0
+C2016,2025-04-18,SP,Orgânico/SEO,Premium,2025-06-18,Preço / custo-benefício,True,61.0
+C2017,2024-08-16,RS,Orgânico/SEO,Premium,2025-03-29,Falta de uso / acúmulo de produtos,True,225.0
+C2018,2025-07-09,RS,Orgânico/SEO,Premium,2025-08-30,Preço / custo-benefício,True,52.0
+C2019,2025-03-19,RJ,Orgânico/SEO,Premium,2025-09-02,Problemas na entrega,True,167.0
+C2020,2024-01-14,SP,Orgânico/SEO,Premium,,,False,
+C2021,2025-04-13,DF,Orgânico/SEO,Premium,,,False,
+C2022,2024-06-20,DF,Orgânico/SEO,Premium,,,False,
+C2023,2023-10-29,SP,Orgânico/SEO,Premium,,,False,
+C2024,2025-03-11,RJ,Orgânico/SEO,Premium,,,False,
+C2025,2024-02-18,SP,Orgânico/SEO,Premium,,,False,
+C2026,2024-10-21,SP,Orgânico/SEO,Premium,,,False,
+C2027,2024-10-15,MG,Orgânico/SEO,Premium,,,False,
+C2028,2024-12-27,SC,Orgânico/SEO,Premium,,,False,
+C2029,2023-12-19,SP,Orgânico/SEO,Premium,,,False,
+C2030,2024-03-22,SP,Orgânico/SEO,Premium,,,False,
+C2031,2025-04-20,DF,Orgânico/SEO,Premium,,,False,
+C2032,2025-09-25,MG,Orgânico/SEO,Premium,,,False,
+C2033,2023-09-10,RS,Orgânico/SEO,Premium,,,False,
+C2034,2024-08-01,DF,Orgânico/SEO,Premium,,,False,
+C2035,2025-08-14,SP,Orgânico/SEO,Premium,,,False,
+C2036,2024-04-20,SC,Orgânico/SEO,Premium,,,False,
+C2037,2024-08-28,MG,Orgânico/SEO,Premium,,,False,
+C2038,2025-09-02,SP,Orgânico/SEO,Premium,,,False,
+C2039,2025-10-24,RJ,Orgânico/SEO,Premium,,,False,
+C2040,2025-02-12,SP,Orgânico/SEO,Premium,,,False,
+C2041,2025-03-16,SP,Orgânico/SEO,Premium,,,False,
+C2042,2025-01-10,SP,Orgânico/SEO,Premium,,,False,
+C2043,2024-04-17,RS,Orgânico/SEO,Premium,,,False,
+C2044,2025-08-19,BA,Orgânico/SEO,Premium,,,False,
+C2045,2023-09-28,MG,Orgânico/SEO,Premium,,,False,
+C2046,2023-10-18,PR,Orgânico/SEO,Premium,,,False,
+C2047,2024-12-31,BA,Orgânico/SEO,Premium,,,False,
+C2048,2025-07-10,MG,Orgânico/SEO,Premium,,,False,
+C2049,2025-06-21,RJ,Orgânico/SEO,Premium,,,False,
+C2050,2025-03-03,SP,Orgânico/SEO,Premium,,,False,
+C2051,2024-07-01,SP,Orgânico/SEO,Premium,,,False,
+C2052,2024-06-18,RS,Orgânico/SEO,Premium,,,False,
+C2053,2024-08-10,RJ,Orgânico/SEO,Premium,,,False,
+C2054,2024-03-26,RJ,Orgânico/SEO,Premium,,,False,
+C2055,2024-08-05,BA,Orgânico/SEO,Premium,,,False,
+C2056,2023-11-24,RJ,Orgânico/SEO,Premium,,,False,
+C2057,2024-05-17,RS,Orgânico/SEO,Premium,,,False,
+C2058,2025-10-02,MG,Orgânico/SEO,Premium,,,False,
+C2059,2025-03-26,SP,Orgânico/SEO,Premium,,,False,
+C2060,2023-12-24,PR,Orgânico/SEO,Premium,,,False,
+C2061,2024-04-19,RJ,Orgânico/SEO,Premium,,,False,
+C2062,2024-03-29,RJ,Orgânico/SEO,Premium,,,False,
+C2063,2024-04-16,SP,Orgânico/SEO,Premium,,,False,
+C2064,2025-03-13,RJ,Orgânico/SEO,Premium,,,False,
+C2065,2025-08-25,SP,Orgânico/SEO,Premium,,,False,
+C2066,2025-03-29,RJ,Orgânico/SEO,Premium,,,False,
+C2067,2024-09-30,SP,Orgânico/SEO,Premium,,,False,
+C2068,2024-01-09,SP,Orgânico/SEO,Premium,,,False,
+C2069,2023-12-25,SP,Orgânico/SEO,Premium,,,False,
+C2070,2025-06-21,RS,Orgânico/SEO,Premium,,,False,
+C2071,2025-03-02,SP,Orgânico/SEO,Premium,,,False,
+C2072,2024-10-18,SP,Orgânico/SEO,Premium,,,False,
+C2073,2024-12-11,RS,Orgânico/SEO,Premium,,,False,
+C2074,2025-07-19,PR,Orgânico/SEO,Premium,,,False,
+C2075,2025-06-21,BA,Orgânico/SEO,Premium,,,False,
+C2076,2023-11-10,PR,Orgânico/SEO,Premium,,,False,
+C2077,2024-07-17,SP,Orgânico/SEO,Premium,,,False,
+C2078,2023-10-05,PR,Orgânico/SEO,Premium,,,False,
+C2079,2024-07-08,SP,Orgânico/SEO,Premium,,,False,
+C2080,2025-01-28,SP,Orgânico/SEO,Premium,,,False,
+C2081,2024-02-16,RS,Orgânico/SEO,Premium,,,False,
+C2082,2023-12-31,SP,Orgânico/SEO,Premium,,,False,
+C2083,2024-10-02,GO,Orgânico/SEO,Premium,,,False,
+C2084,2024-10-30,RJ,Orgânico/SEO,Premium,,,False,
+C2085,2025-04-01,SP,Orgânico/SEO,Premium,,,False,
+C2086,2023-09-12,PR,Orgânico/SEO,Premium,,,False,
+C2087,2024-03-19,SP,Orgânico/SEO,Premium,,,False,
+C2088,2025-05-24,SP,Orgânico/SEO,Premium,,,False,
+C2089,2025-03-06,SC,Orgânico/SEO,Premium,,,False,
+C2090,2025-08-29,MG,Orgânico/SEO,Premium,,,False,
+C2091,2025-06-21,RJ,Orgânico/SEO,Premium,,,False,
+C2092,2025-07-11,BA,Orgânico/SEO,Premium,,,False,
+C2093,2024-10-18,PE,Orgânico/SEO,Premium,,,False,
+C2094,2025-10-16,SP,Orgânico/SEO,Premium,,,False,
+C2095,2024-08-02,RJ,Orgânico/SEO,Premium,,,False,
+C2096,2025-09-01,RJ,Orgânico/SEO,Premium,,,False,
+C2097,2024-07-14,GO,Orgânico/SEO,Premium,,,False,
+C2098,2024-08-25,PR,Orgânico/SEO,Premium,,,False,
+C2099,2025-03-09,PE,Orgânico/SEO,Premium,,,False,
+C2100,2024-07-19,SP,Orgânico/SEO,Premium,,,False,
+C2101,2023-12-29,RJ,Orgânico/SEO,Premium,,,False,
+C2102,2025-08-26,SP,Orgânico/SEO,Premium,,,False,
+C2103,2024-09-01,PR,Orgânico/SEO,Premium,,,False,
+C2104,2025-09-20,RJ,Orgânico/SEO,Premium,,,False,
+C2105,2024-07-20,SP,Orgânico/SEO,Premium,,,False,
+C2106,2025-10-27,PR,Orgânico/SEO,Premium,,,False,
+C2107,2025-01-01,GO,Orgânico/SEO,Premium,,,False,
+C2108,2025-05-15,RS,Orgânico/SEO,Premium,,,False,
+C2109,2025-05-04,SP,Orgânico/SEO,Premium,,,False,
+C2110,2024-02-11,SP,Orgânico/SEO,Premium,,,False,
+C2111,2025-06-22,DF,Orgânico/SEO,Premium,,,False,
+C2112,2025-10-05,RJ,Orgânico/SEO,Premium,,,False,
+C2113,2025-02-17,PE,Orgânico/SEO,Premium,,,False,
+C2114,2025-10-07,PR,Orgânico/SEO,Premium,,,False,
+C2115,2025-07-17,RJ,Orgânico/SEO,Premium,,,False,
+C2116,2025-02-21,MG,Orgânico/SEO,Premium,,,False,
+C2117,2024-09-21,RJ,Orgânico/SEO,Premium,,,False,
+C2118,2025-07-26,SP,Orgânico/SEO,Premium,,,False,
+C2119,2024-01-29,RJ,Orgânico/SEO,Premium,,,False,
+C2120,2024-11-28,SP,Orgânico/SEO,Premium,,,False,
+C2121,2025-06-22,SC,Orgânico/SEO,Premium,,,False,
+C2122,2025-10-04,SP,Orgânico/SEO,Premium,,,False,
+C2123,2024-04-04,SP,Orgânico/SEO,Premium,,,False,
+C2124,2023-11-16,SP,Orgânico/SEO,Premium,,,False,
+C2125,2024-05-28,RJ,Orgânico/SEO,Premium,,,False,
+C2126,2025-07-31,SP,Orgânico/SEO,Premium,,,False,
+C2127,2024-10-29,SP,Orgânico/SEO,Premium,,,False,
+C2128,2023-10-15,SP,Orgânico/SEO,Premium,,,False,
+C2129,2023-12-06,MG,Orgânico/SEO,Premium,,,False,
+C2130,2024-06-01,SP,Orgânico/SEO,Premium,,,False,
+C2131,2024-06-04,MG,Orgânico/SEO,Premium,,,False,
+C2132,2023-12-19,MG,Orgânico/SEO,Premium,,,False,
+C2133,2024-10-05,MG,Orgânico/SEO,Premium,,,False,
+C2134,2024-09-23,SP,Orgânico/SEO,Premium,,,False,
+C2135,2024-02-09,SP,Orgânico/SEO,Premium,,,False,
+C2136,2024-03-07,RJ,Orgânico/SEO,Premium,,,False,
+C2137,2025-02-20,SP,Orgânico/SEO,Premium,,,False,
+C2138,2025-10-11,SP,Orgânico/SEO,Premium,,,False,
+C2139,2025-11-16,SP,Orgânico/SEO,Premium,,,False,
+C2140,2024-11-27,RJ,Orgânico/SEO,Premium,,,False,
+C2141,2023-10-02,PR,Orgânico/SEO,Premium,,,False,
+C2142,2025-08-28,SP,Orgânico/SEO,Premium,,,False,
+C2143,2025-10-09,SP,Orgânico/SEO,Premium,,,False,
+C2144,2024-04-13,SP,Orgânico/SEO,Premium,,,False,
+C2145,2024-07-21,RJ,Orgânico/SEO,Premium,,,False,
+C2146,2023-09-22,SP,Orgânico/SEO,Premium,,,False,
+C2147,2025-06-10,MG,Orgânico/SEO,Premium,,,False,
+C2148,2025-05-21,RJ,Orgânico/SEO,Premium,,,False,
+C2149,2023-09-17,SP,Orgânico/SEO,Premium,,,False,
+C2150,2025-03-22,SP,Orgânico/SEO,Premium,,,False,
+C2151,2024-07-30,MG,Orgânico/SEO,Premium,,,False,
+C2152,2024-11-15,BA,Orgânico/SEO,Premium,,,False,
+C2153,2024-02-24,PR,Orgânico/SEO,Premium,,,False,
+C2154,2025-06-22,RS,Orgânico/SEO,Premium,,,False,
+C2155,2024-07-24,SP,Orgânico/SEO,Premium,,,False,
+C2156,2025-07-12,DF,Orgânico/SEO,Premium,,,False,
+C2157,2023-12-30,SP,Orgânico/SEO,Premium,,,False,
+C2158,2024-12-20,PR,Orgânico/SEO,Premium,,,False,
+C2159,2024-05-09,RJ,Orgânico/SEO,Premium,,,False,
+C2160,2025-10-22,SP,Orgânico/SEO,Premium,,,False,
+C2161,2024-11-25,MG,Orgânico/SEO,Premium,,,False,
+C2162,2025-04-05,MG,Orgânico/SEO,Premium,,,False,
+C2163,2023-11-09,GO,Orgânico/SEO,Premium,,,False,
+C2164,2025-03-02,BA,Orgânico/SEO,Premium,,,False,
+C2165,2023-11-21,RS,Orgânico/SEO,Premium,,,False,
+C2166,2024-06-19,SP,Orgânico/SEO,Premium,,,False,
+C2167,2024-02-28,SP,Orgânico/SEO,Premium,,,False,
+C2168,2023-09-02,BA,Orgânico/SEO,Premium,,,False,
+C2169,2024-12-18,DF,Orgânico/SEO,Premium,,,False,
+C2170,2024-03-14,RJ,Orgânico/SEO,Premium,,,False,
+C2171,2025-09-07,RJ,Indicação,Premium,2025-10-17,Preço / custo-benefício,True,40.0
+C2172,2025-10-10,RJ,Indicação,Premium,2025-11-18,Outros,True,39.0
+C2173,2025-04-26,MG,Indicação,Premium,2025-09-12,Não informado,True,139.0
+C2174,2025-02-03,SP,Indicação,Premium,2025-04-09,Preço / custo-benefício,True,65.0
+C2175,2025-04-21,SP,Indicação,Premium,2025-06-20,Falta de uso / acúmulo de produtos,True,60.0
+C2176,2024-09-07,PE,Indicação,Premium,2025-01-10,Preço / custo-benefício,True,125.0
+C2177,2025-10-24,SP,Indicação,Premium,2025-11-29,Falta de uso / acúmulo de produtos,True,36.0
+C2178,2025-03-29,MG,Indicação,Premium,2025-05-31,Problemas na entrega,True,63.0
+C2179,2025-03-22,SP,Indicação,Premium,2025-05-31,Falta de uso / acúmulo de produtos,True,70.0
+C2180,2025-05-03,PE,Indicação,Premium,2025-07-27,Problemas na entrega,True,85.0
+C2181,2025-03-18,SP,Indicação,Premium,2025-05-27,Falta de uso / acúmulo de produtos,True,70.0
+C2182,2025-05-20,MG,Indicação,Premium,2025-07-14,Não informado,True,55.0
+C2183,2025-02-20,SP,Indicação,Premium,2025-03-21,Problemas na entrega,True,29.0
+C2184,2025-05-02,SP,Indicação,Premium,2025-07-01,Problemas na entrega,True,60.0
+C2185,2024-10-20,RJ,Indicação,Premium,,,False,
+C2186,2025-05-11,RJ,Indicação,Premium,,,False,
+C2187,2024-01-23,RJ,Indicação,Premium,,,False,
+C2188,2025-03-28,MG,Indicação,Premium,,,False,
+C2189,2024-04-28,GO,Indicação,Premium,,,False,
+C2190,2024-05-26,RJ,Indicação,Premium,,,False,
+C2191,2024-12-11,RS,Indicação,Premium,,,False,
+C2192,2025-01-19,SP,Indicação,Premium,,,False,
+C2193,2025-02-12,SP,Indicação,Premium,,,False,
+C2194,2024-02-06,RS,Indicação,Premium,,,False,
+C2195,2024-12-13,SP,Indicação,Premium,,,False,
+C2196,2024-04-01,SP,Indicação,Premium,,,False,
+C2197,2024-04-12,DF,Indicação,Premium,,,False,
+C2198,2025-10-07,RJ,Indicação,Premium,,,False,
+C2199,2023-11-21,SP,Indicação,Premium,,,False,
+C2200,2024-07-31,SP,Indicação,Premium,,,False,
+C2201,2024-08-21,RJ,Indicação,Premium,,,False,
+C2202,2024-03-17,MG,Indicação,Premium,,,False,
+C2203,2025-05-29,RJ,Indicação,Premium,,,False,
+C2204,2024-09-29,SP,Indicação,Premium,,,False,
+C2205,2025-04-05,DF,Indicação,Premium,,,False,
+C2206,2024-07-10,MG,Indicação,Premium,,,False,
+C2207,2025-08-27,BA,Indicação,Premium,,,False,
+C2208,2025-04-13,MG,Indicação,Premium,,,False,
+C2209,2024-05-27,PR,Indicação,Premium,,,False,
+C2210,2025-10-19,SP,Indicação,Premium,,,False,
+C2211,2025-08-01,BA,Indicação,Premium,,,False,
+C2212,2024-12-23,SP,Indicação,Premium,,,False,
+C2213,2023-09-14,SC,Indicação,Premium,,,False,
+C2214,2024-12-22,MG,Indicação,Premium,,,False,
+C2215,2025-03-13,DF,Indicação,Premium,,,False,
+C2216,2024-06-22,SC,Indicação,Premium,,,False,
+C2217,2023-12-26,BA,Indicação,Premium,,,False,
+C2218,2024-12-01,BA,Indicação,Premium,,,False,
+C2219,2025-06-11,SP,Indicação,Premium,,,False,
+C2220,2024-05-16,RS,Indicação,Premium,,,False,
+C2221,2024-09-04,SP,Indicação,Premium,,,False,
+C2222,2023-09-01,SP,Indicação,Premium,,,False,
+C2223,2025-03-24,MG,Indicação,Premium,,,False,
+C2224,2025-08-02,BA,Indicação,Premium,,,False,
+C2225,2025-05-21,SP,Indicação,Premium,,,False,
+C2226,2024-08-13,PR,Indicação,Premium,,,False,
+C2227,2023-10-07,RJ,Indicação,Premium,,,False,
+C2228,2024-10-03,RJ,Indicação,Premium,,,False,
+C2229,2025-10-01,RS,Indicação,Premium,,,False,
+C2230,2023-11-07,SP,Indicação,Premium,,,False,
+C2231,2024-02-21,SP,Indicação,Premium,,,False,
+C2232,2025-07-10,PR,Indicação,Premium,,,False,
+C2233,2024-12-04,RJ,Indicação,Premium,,,False,
+C2234,2024-01-16,RJ,Indicação,Premium,,,False,
+C2235,2023-09-20,PR,Indicação,Premium,,,False,
+C2236,2024-07-29,SP,Indicação,Premium,,,False,
+C2237,2024-12-25,PR,Indicação,Premium,,,False,
+C2238,2025-07-12,SP,Indicação,Premium,,,False,
+C2239,2025-08-16,RJ,Indicação,Premium,,,False,
+C2240,2024-09-05,PE,Indicação,Premium,,,False,
+C2241,2024-08-08,RJ,Indicação,Premium,,,False,
+C2242,2025-09-24,SC,Indicação,Premium,,,False,
+C2243,2025-05-22,BA,Indicação,Premium,,,False,
+C2244,2024-02-17,MG,Indicação,Premium,,,False,
+C2245,2025-03-05,DF,Indicação,Premium,,,False,
+C2246,2025-04-02,GO,Indicação,Premium,,,False,
+C2247,2024-03-08,PE,Indicação,Premium,,,False,
+C2248,2025-11-01,SP,Indicação,Premium,,,False,
+C2249,2024-04-28,SP,Indicação,Premium,,,False,
+C2250,2024-11-19,MG,Indicação,Premium,,,False,
+C2251,2024-10-04,SP,Indicação,Premium,,,False,
+C2252,2025-03-14,SP,Indicação,Premium,,,False,
+C2253,2025-08-31,RJ,Indicação,Premium,,,False,
+C2254,2024-07-15,MG,Indicação,Premium,,,False,
+C2255,2024-07-08,SP,Indicação,Premium,,,False,
+C2256,2025-05-01,SP,Indicação,Premium,,,False,
+C2257,2025-10-11,SP,Indicação,Premium,,,False,
+C2258,2025-09-06,PR,Indicação,Premium,,,False,
+C2259,2025-05-02,RJ,Indicação,Premium,,,False,
+C2260,2025-03-23,PE,Indicação,Premium,,,False,
+C2261,2025-05-15,SP,Indicação,Premium,,,False,
+C2262,2025-09-28,GO,Indicação,Premium,,,False,
+C2263,2023-09-09,RS,Indicação,Premium,,,False,
+C2264,2024-12-20,PR,Indicação,Premium,,,False,
+C2265,2023-09-28,PR,Indicação,Premium,,,False,
+C2266,2024-12-11,GO,Indicação,Premium,,,False,
+C2267,2024-07-16,RS,Indicação,Premium,,,False,
+C2268,2024-05-04,PR,Indicação,Premium,,,False,
+C2269,2025-08-22,SC,Indicação,Premium,,,False,
+C2270,2025-03-28,BA,Indicação,Premium,,,False,
+C2271,2024-12-03,SP,Indicação,Premium,,,False,
+C2272,2025-08-15,SC,Indicação,Premium,,,False,
+C2273,2023-11-19,PR,Indicação,Premium,,,False,
+C2274,2025-02-05,RS,Indicação,Premium,,,False,
+C2275,2024-01-05,SP,Indicação,Premium,,,False,
+C2276,2024-03-07,SP,Indicação,Premium,,,False,
+C2277,2024-01-28,RJ,Indicação,Premium,,,False,
+C2278,2024-11-14,PR,Indicação,Premium,,,False,
+C2279,2025-01-22,SP,Indicação,Premium,,,False,
+C2280,2025-05-05,RJ,Indicação,Premium,,,False,
+C2281,2024-08-22,MG,Indicação,Premium,,,False,
+C2282,2025-09-30,BA,Indicação,Premium,,,False,
+C2283,2024-06-29,SP,Indicação,Premium,,,False,
+C2284,2024-01-05,RJ,Indicação,Premium,,,False,
+C2285,2023-09-30,MG,Indicação,Premium,,,False,
+C2286,2023-12-13,PR,Indicação,Premium,,,False,
+C2287,2024-08-26,RJ,Indicação,Premium,,,False,
+C2288,2024-07-31,SP,Indicação,Premium,,,False,
+C2289,2025-07-23,RJ,Indicação,Premium,,,False,
+C2290,2023-12-11,SP,Indicação,Premium,,,False,
+C2291,2024-03-31,PR,Indicação,Premium,,,False,
+C2292,2025-11-03,SP,Indicação,Premium,,,False,
+C2293,2023-09-24,SP,Indicação,Premium,,,False,
+C2294,2024-08-09,BA,Indicação,Premium,,,False,
+C2295,2024-02-08,SP,Indicação,Premium,,,False,
+C2296,2024-11-06,RJ,Indicação,Premium,,,False,
+C2297,2025-10-28,RS,Indicação,Premium,,,False,
+C2298,2024-03-02,SP,Indicação,Premium,,,False,
+C2299,2024-06-26,PE,Indicação,Premium,,,False,
+C2300,2024-08-29,SP,Indicação,Premium,,,False,
+C2301,2025-06-08,SP,Indicação,Premium,,,False,
+C2302,2025-11-06,PE,Indicação,Premium,,,False,
+C2303,2023-11-18,RJ,Indicação,Premium,,,False,
+C2304,2024-09-30,MG,Indicação,Premium,,,False,
+C2305,2025-05-02,SP,Indicação,Premium,,,False,
+C2306,2023-09-08,PE,Indicação,Premium,,,False,
+C2307,2025-06-14,MG,Indicação,Premium,,,False,
+C2308,2024-03-15,PE,Indicação,Premium,,,False,
+C2309,2024-10-24,PE,Indicação,Premium,,,False,
+C2310,2025-11-01,BA,Indicação,Premium,,,False,
+C2311,2025-01-27,RS,Indicação,Premium,,,False,
+C2312,2025-11-10,RJ,Indicação,Premium,,,False,
+C2313,2025-01-01,RJ,Indicação,Premium,,,False,
+C2314,2024-02-18,SP,Indicação,Premium,,,False,
+C2315,2025-03-15,BA,Indicação,Premium,,,False,
+C2316,2025-01-11,DF,Indicação,Premium,,,False,
+C2317,2024-05-09,RJ,Indicação,Premium,,,False,
+C2318,2023-11-02,SP,Indicação,Premium,,,False,
+C2319,2025-02-07,SP,Indicação,Premium,,,False,
+C2320,2024-12-11,PR,Indicação,Premium,,,False,
+C2321,2025-05-19,PR,Indicação,Premium,,,False,
+C2322,2023-12-11,DF,Indicação,Premium,,,False,
+C2323,2024-11-10,DF,Indicação,Premium,,,False,
+C2324,2025-06-25,MG,Indicação,Premium,,,False,
+C2325,2025-08-22,PR,Indicação,Premium,,,False,
+C2326,2025-06-17,RS,Instagram Ads,Premium,2025-09-10,Não informado,True,85.0
+C2327,2024-03-20,SP,Instagram Ads,Premium,2025-03-16,Outros,True,361.0
+C2328,2025-08-10,SP,Instagram Ads,Premium,2025-10-08,Outros,True,59.0
+C2329,2023-10-28,BA,Instagram Ads,Premium,2025-03-19,Não informado,True,508.0
+C2330,2025-08-22,SP,Instagram Ads,Premium,2025-10-14,Não informado,True,53.0
+C2331,2025-08-05,SP,Instagram Ads,Premium,2025-10-13,Preço / custo-benefício,True,69.0
+C2332,2024-10-29,RJ,Instagram Ads,Premium,2025-11-03,Problemas na entrega,True,370.0
+C2333,2025-07-21,RJ,Instagram Ads,Premium,2025-10-05,Falta de uso / acúmulo de produtos,True,76.0
+C2334,2025-07-13,RS,Instagram Ads,Premium,2025-10-11,Problemas na entrega,True,90.0
+C2335,2025-07-14,RS,Instagram Ads,Premium,2025-10-10,Preço / custo-benefício,True,88.0
+C2336,2025-06-16,SC,Instagram Ads,Premium,2025-08-19,Preço / custo-benefício,True,64.0
+C2337,2025-06-26,GO,Instagram Ads,Premium,2025-10-01,Preço / custo-benefício,True,97.0
+C2338,2025-07-11,RJ,Instagram Ads,Premium,2025-08-31,Problemas na entrega,True,51.0
+C2339,2025-05-14,SP,Instagram Ads,Premium,2025-10-05,Preço / custo-benefício,True,144.0
+C2340,2025-03-19,SC,Instagram Ads,Premium,2025-11-23,Preço / custo-benefício,True,249.0
+C2341,2025-10-02,GO,Instagram Ads,Premium,2025-12-14,Preço / custo-benefício,True,73.0
+C2342,2024-09-03,RJ,Instagram Ads,Premium,2025-03-06,Outros,True,184.0
+C2343,2025-07-20,SP,Instagram Ads,Premium,2025-08-11,Outros,True,22.0
+C2344,2025-06-17,BA,Instagram Ads,Premium,2025-08-14,Preço / custo-benefício,True,58.0
+C2345,2025-08-10,RJ,Instagram Ads,Premium,2025-10-01,Problemas na entrega,True,52.0
+C2346,2024-10-25,SP,Instagram Ads,Premium,2025-07-29,Problemas na entrega,True,277.0
+C2347,2025-08-16,PR,Instagram Ads,Premium,2025-10-21,Problemas na entrega,True,66.0
+C2348,2025-05-20,BA,Instagram Ads,Premium,2025-08-07,Preço / custo-benefício,True,79.0
+C2349,2024-10-26,SP,Instagram Ads,Premium,2025-01-06,Preço / custo-benefício,True,72.0
+C2350,2024-12-06,RJ,Instagram Ads,Premium,2025-08-16,Preço / custo-benefício,True,253.0
+C2351,2025-08-03,PR,Instagram Ads,Premium,2025-10-06,Preço / custo-benefício,True,64.0
+C2352,2025-01-18,BA,Instagram Ads,Premium,2025-06-20,Outros,True,153.0
+C2353,2024-11-16,RJ,Instagram Ads,Premium,2025-01-12,Problemas na entrega,True,57.0
+C2354,2025-09-19,SP,Instagram Ads,Premium,2025-12-04,Falta de uso / acúmulo de produtos,True,76.0
+C2355,2025-10-03,SP,Instagram Ads,Premium,2025-12-19,Preço / custo-benefício,True,77.0
+C2356,2025-02-10,RJ,Instagram Ads,Premium,2025-05-11,Não informado,True,90.0
+C2357,2025-03-23,RJ,Instagram Ads,Premium,2025-07-12,Preço / custo-benefício,True,111.0
+C2358,2024-11-17,SC,Instagram Ads,Premium,2025-06-21,Outros,True,216.0
+C2359,2024-09-18,RJ,Instagram Ads,Premium,2025-02-02,Não informado,True,137.0
+C2360,2025-10-01,MG,Instagram Ads,Premium,,,False,
+C2361,2024-02-19,RS,Instagram Ads,Premium,,,False,
+C2362,2024-01-19,SP,Instagram Ads,Premium,,,False,
+C2363,2024-12-10,MG,Instagram Ads,Premium,,,False,
+C2364,2024-09-09,RJ,Instagram Ads,Premium,,,False,
+C2365,2024-03-08,RJ,Instagram Ads,Premium,,,False,
+C2366,2023-11-22,RS,Instagram Ads,Premium,,,False,
+C2367,2023-12-26,SP,Instagram Ads,Premium,,,False,
+C2368,2024-06-01,RJ,Instagram Ads,Premium,,,False,
+C2369,2025-04-21,SP,Instagram Ads,Premium,,,False,
+C2370,2023-10-23,SP,Instagram Ads,Premium,,,False,
+C2371,2023-11-25,SP,Instagram Ads,Premium,,,False,
+C2372,2024-04-02,MG,Instagram Ads,Premium,,,False,
+C2373,2025-08-08,PR,Instagram Ads,Premium,,,False,
+C2374,2025-11-11,PR,Instagram Ads,Premium,,,False,
+C2375,2024-08-22,RJ,Instagram Ads,Premium,,,False,
+C2376,2023-10-07,BA,Instagram Ads,Premium,,,False,
+C2377,2023-09-10,SC,Instagram Ads,Premium,,,False,
+C2378,2025-07-27,DF,Instagram Ads,Premium,,,False,
+C2379,2024-08-26,RJ,Instagram Ads,Premium,,,False,
+C2380,2023-11-02,MG,Instagram Ads,Premium,,,False,
+C2381,2025-07-07,RS,Instagram Ads,Premium,,,False,
+C2382,2024-11-02,MG,Instagram Ads,Premium,,,False,
+C2383,2024-06-10,SP,Instagram Ads,Premium,,,False,
+C2384,2024-09-01,SP,Instagram Ads,Premium,,,False,
+C2385,2024-03-01,MG,Instagram Ads,Premium,,,False,
+C2386,2025-09-24,SP,Instagram Ads,Premium,,,False,
+C2387,2025-05-31,RJ,Instagram Ads,Premium,,,False,
+C2388,2024-02-09,SP,Instagram Ads,Premium,,,False,
+C2389,2025-04-18,RJ,Instagram Ads,Premium,,,False,
+C2390,2024-01-24,MG,Instagram Ads,Premium,,,False,
+C2391,2024-09-02,SC,Instagram Ads,Premium,,,False,
+C2392,2025-04-29,RJ,Instagram Ads,Premium,,,False,
+C2393,2023-09-30,BA,Instagram Ads,Premium,,,False,
+C2394,2025-04-10,SP,Instagram Ads,Premium,,,False,
+C2395,2024-03-02,PE,Instagram Ads,Premium,,,False,
+C2396,2025-03-20,MG,Instagram Ads,Premium,,,False,
+C2397,2024-10-09,SP,Instagram Ads,Premium,,,False,
+C2398,2023-09-22,SC,Instagram Ads,Premium,,,False,
+C2399,2025-05-10,SC,Instagram Ads,Premium,,,False,
+C2400,2024-03-29,SP,Instagram Ads,Premium,,,False,
+C2401,2025-10-11,MG,Instagram Ads,Premium,,,False,
+C2402,2025-07-12,SP,Instagram Ads,Premium,,,False,
+C2403,2024-02-04,GO,Instagram Ads,Premium,,,False,
+C2404,2024-12-30,SP,Instagram Ads,Premium,,,False,
+C2405,2024-06-20,SP,Instagram Ads,Premium,,,False,
+C2406,2024-12-31,MG,Instagram Ads,Premium,,,False,
+C2407,2024-11-25,RJ,Instagram Ads,Premium,,,False,
+C2408,2024-04-27,SP,Instagram Ads,Premium,,,False,
+C2409,2025-02-09,SP,Instagram Ads,Premium,,,False,
+C2410,2024-03-29,SP,Instagram Ads,Premium,,,False,
+C2411,2025-09-04,SP,Instagram Ads,Premium,,,False,
+C2412,2025-10-06,SP,Instagram Ads,Premium,,,False,
+C2413,2024-01-13,SP,Instagram Ads,Premium,,,False,
+C2414,2025-04-12,SP,Instagram Ads,Premium,,,False,
+C2415,2025-09-22,RJ,Instagram Ads,Premium,,,False,
+C2416,2023-12-12,PR,Instagram Ads,Premium,,,False,
+C2417,2025-04-22,SP,Instagram Ads,Premium,,,False,
+C2418,2025-09-29,PR,Instagram Ads,Premium,,,False,
+C2419,2024-03-01,PR,Instagram Ads,Premium,,,False,
+C2420,2024-12-15,SP,Instagram Ads,Premium,,,False,
+C2421,2025-06-08,SP,Instagram Ads,Premium,,,False,
+C2422,2024-05-28,SP,Instagram Ads,Premium,,,False,
+C2423,2024-03-11,MG,Instagram Ads,Premium,,,False,
+C2424,2024-07-18,SP,Instagram Ads,Premium,,,False,
+C2425,2024-05-29,SP,Instagram Ads,Premium,,,False,
+C2426,2025-04-10,SP,Instagram Ads,Premium,,,False,
+C2427,2024-06-27,RJ,Instagram Ads,Premium,,,False,
+C2428,2024-07-01,SP,Instagram Ads,Premium,,,False,
+C2429,2025-10-05,RJ,Instagram Ads,Premium,,,False,
+C2430,2024-12-12,RS,Instagram Ads,Premium,,,False,
+C2431,2025-09-22,PR,Instagram Ads,Premium,,,False,
+C2432,2025-03-29,RJ,Instagram Ads,Premium,,,False,
+C2433,2025-08-18,SP,Instagram Ads,Premium,,,False,
+C2434,2024-02-06,RS,Instagram Ads,Premium,,,False,
+C2435,2025-09-29,SP,Instagram Ads,Premium,,,False,
+C2436,2025-03-26,SP,Google Ads,Premium,2025-05-13,Preço / custo-benefício,True,48.0
+C2437,2025-04-05,SP,Google Ads,Premium,2025-05-10,Não informado,True,35.0
+C2438,2025-07-07,BA,Google Ads,Premium,2025-09-05,Falta de uso / acúmulo de produtos,True,60.0
+C2439,2025-06-29,SP,Google Ads,Premium,2025-08-15,Não informado,True,47.0
+C2440,2024-10-01,SP,Google Ads,Premium,2025-08-09,Não informado,True,312.0
+C2441,2025-02-21,SC,Google Ads,Premium,2025-07-13,Falta de uso / acúmulo de produtos,True,142.0
+C2442,2025-06-03,MG,Google Ads,Premium,2025-12-25,Preço / custo-benefício,True,205.0
+C2443,2024-10-30,BA,Google Ads,Premium,2025-03-13,Falta de uso / acúmulo de produtos,True,134.0
+C2444,2025-08-07,RJ,Google Ads,Premium,2025-09-27,Falta de uso / acúmulo de produtos,True,51.0
+C2445,2025-04-13,RJ,Google Ads,Premium,2025-09-03,Falta de uso / acúmulo de produtos,True,143.0
+C2446,2025-04-06,SP,Google Ads,Premium,2025-06-12,Preço / custo-benefício,True,67.0
+C2447,2024-07-17,PR,Google Ads,Premium,2025-01-17,Preço / custo-benefício,True,184.0
+C2448,2025-08-02,RS,Google Ads,Premium,2025-09-30,Falta de uso / acúmulo de produtos,True,59.0
+C2449,2025-04-21,BA,Google Ads,Premium,2025-06-19,Falta de uso / acúmulo de produtos,True,59.0
+C2450,2024-12-10,SP,Google Ads,Premium,2025-01-17,Falta de uso / acúmulo de produtos,True,38.0
+C2451,2025-10-04,RS,Google Ads,Premium,,,False,
+C2452,2023-10-04,SP,Google Ads,Premium,,,False,
+C2453,2024-06-15,BA,Google Ads,Premium,,,False,
+C2454,2024-07-31,RS,Google Ads,Premium,,,False,
+C2455,2024-08-05,GO,Google Ads,Premium,,,False,
+C2456,2025-05-23,PE,Google Ads,Premium,,,False,
+C2457,2025-03-19,RJ,Google Ads,Premium,,,False,
+C2458,2024-02-20,SP,Google Ads,Premium,,,False,
+C2459,2025-01-06,SP,Google Ads,Premium,,,False,
+C2460,2025-10-29,GO,Google Ads,Premium,,,False,
+C2461,2024-08-22,RJ,Google Ads,Premium,,,False,
+C2462,2025-09-21,PR,Google Ads,Premium,,,False,
+C2463,2025-02-08,SP,Google Ads,Premium,,,False,
+C2464,2025-09-19,BA,Google Ads,Premium,,,False,
+C2465,2025-09-01,SP,Google Ads,Premium,,,False,
+C2466,2023-09-14,SP,Google Ads,Premium,,,False,
+C2467,2025-06-10,SP,Google Ads,Premium,,,False,
+C2468,2024-02-01,PE,Google Ads,Premium,,,False,
+C2469,2025-06-29,SP,Google Ads,Premium,,,False,
+C2470,2025-06-16,MG,Google Ads,Premium,,,False,
+C2471,2024-03-28,SP,Google Ads,Premium,,,False,
+C2472,2023-10-24,SP,Google Ads,Premium,,,False,
+C2473,2024-08-05,SP,Google Ads,Premium,,,False,
+C2474,2024-05-03,RJ,Google Ads,Premium,,,False,
+C2475,2024-11-22,SP,Google Ads,Premium,,,False,
+C2476,2023-11-06,PE,Google Ads,Premium,,,False,
+C2477,2023-10-06,SP,Google Ads,Premium,,,False,
+C2478,2024-08-20,MG,Google Ads,Premium,,,False,
+C2479,2025-05-16,SP,Google Ads,Premium,,,False,
+C2480,2024-05-13,SP,Google Ads,Premium,,,False,
+C2481,2024-05-20,RJ,Google Ads,Premium,,,False,
+C2482,2024-01-11,SP,Google Ads,Premium,,,False,
+C2483,2024-04-16,DF,Google Ads,Premium,,,False,
+C2484,2024-04-30,SP,Google Ads,Premium,,,False,
+C2485,2024-03-29,SP,Google Ads,Premium,,,False,
+C2486,2024-06-05,RJ,Google Ads,Premium,,,False,
+C2487,2024-04-17,BA,Google Ads,Premium,,,False,
+C2488,2025-03-05,SP,Google Ads,Premium,,,False,
+C2489,2024-05-31,SP,Google Ads,Premium,,,False,
+C2490,2025-05-04,RJ,Google Ads,Premium,,,False,
+C2491,2024-10-24,SC,Não informado,Premium,2025-03-11,Falta de uso / acúmulo de produtos,True,138.0
+C2492,2025-06-27,PE,Não informado,Premium,2025-08-20,Preço / custo-benefício,True,54.0
+C2493,2025-01-02,PE,Não informado,Premium,,,False,
+C2494,2025-01-31,RJ,Não informado,Premium,,,False,
+C2495,2024-12-16,SP,Não informado,Premium,,,False,
+C2496,2025-09-17,PE,Não informado,Premium,,,False,
+C2497,2024-03-26,GO,Não informado,Premium,,,False,
+C2498,2025-11-04,PR,Não informado,Premium,,,False,
+C2499,2024-02-15,RJ,Não informado,Premium,,,False,
+C2500,2023-12-21,MG,Não informado,Premium,,,False,

@@ -1,0 +1,316 @@
+{
+  "raw_gross_sum": 2355865.12,
+  "raw_pago_with_dups": 2096858.72,
+  "tot_rev": 2054288.0,
+  "tot_orders": 12962,
+  "ticket_anual": 158.49,
+  "n_dups": 312,
+  "n_ped_raw": 14820,
+  "n_ped_dedup": 14508,
+  "n_excecoes": 18,
+  "status_counts": {
+    "pago": 12980,
+    "cancelado": 1045,
+    "estornado": 298,
+    "pendente": 185
+  },
+  "n_canal_nulo": 85,
+  "n_motivo_nulo": 112,
+  "rj_entrega_n": 50,
+  "rj_tot_can": 125,
+  "nao_rj_entrega_n": 56,
+  "nao_rj_tot_can": 500,
+  "tenure_mean": 118.0,
+  "tenure_median": 84.0,
+  "tenure_q1": 57.0,
+  "tenure_q3": 153.0,
+  "tenure_min": 22,
+  "tenure_max": 508,
+  "mensal": [
+    {
+      "mes": 1,
+      "pedidos": 1060,
+      "receita_bruta": 180426.0,
+      "descontos": 7926.0,
+      "receita_liquida": 172500.0,
+      "ticket_medio": 162.73584905660377
+    },
+    {
+      "mes": 2,
+      "pedidos": 1092,
+      "receita_bruta": 186197.0,
+      "descontos": 7997.0,
+      "receita_liquida": 178200.0,
+      "ticket_medio": 163.1868131868132
+    },
+    {
+      "mes": 3,
+      "pedidos": 1196,
+      "receita_bruta": 205036.0,
+      "descontos": 8636.0,
+      "receita_liquida": 196400.0,
+      "ticket_medio": 164.2140468227425
+    },
+    {
+      "mes": 4,
+      "pedidos": 1176,
+      "receita_bruta": 200673.0,
+      "descontos": 8873.0,
+      "receita_liquida": 191800.0,
+      "ticket_medio": 163.0952380952381
+    },
+    {
+      "mes": 5,
+      "pedidos": 1170,
+      "receita_bruta": 197304.0,
+      "descontos": 7904.0,
+      "receita_liquida": 189400.0,
+      "ticket_medio": 161.8803418803419
+    },
+    {
+      "mes": 6,
+      "pedidos": 1146,
+      "receita_bruta": 191431.0,
+      "descontos": 8231.0,
+      "receita_liquida": 183200.0,
+      "ticket_medio": 159.86038394415357
+    },
+    {
+      "mes": 7,
+      "pedidos": 1098,
+      "receita_bruta": 181226.0,
+      "descontos": 8826.0,
+      "receita_liquida": 172400.0,
+      "ticket_medio": 157.0127504553734
+    },
+    {
+      "mes": 8,
+      "pedidos": 1062,
+      "receita_bruta": 173429.0,
+      "descontos": 8129.0,
+      "receita_liquida": 165300.0,
+      "ticket_medio": 155.6497175141243
+    },
+    {
+      "mes": 9,
+      "pedidos": 1024,
+      "receita_bruta": 165759.0,
+      "descontos": 7959.0,
+      "receita_liquida": 157800.0,
+      "ticket_medio": 154.1015625
+    },
+    {
+      "mes": 10,
+      "pedidos": 988,
+      "receita_bruta": 158862.0,
+      "descontos": 7762.0,
+      "receita_liquida": 151100.0,
+      "ticket_medio": 152.93522267206478
+    },
+    {
+      "mes": 11,
+      "pedidos": 964,
+      "receita_bruta": 152443.0,
+      "descontos": 7243.0,
+      "receita_liquida": 145200.0,
+      "ticket_medio": 150.62240663900414
+    },
+    {
+      "mes": 12,
+      "pedidos": 986,
+      "receita_bruta": 158838.0,
+      "descontos": 7850.0,
+      "receita_liquida": 150988.0,
+      "ticket_medio": 153.13184584178498
+    }
+  ],
+  "semestres": [
+    {
+      "semestre": "H1",
+      "pedidos": 6840,
+      "receita_liquida": 1111500.0,
+      "ticket_medio": 162.5
+    },
+    {
+      "semestre": "H2",
+      "pedidos": 6122,
+      "receita_liquida": 942788.0,
+      "ticket_medio": 154.0
+    }
+  ],
+  "canais": [
+    {
+      "canal_aquisicao": "Orgânico/SEO",
+      "clientes": 700,
+      "cancelamentos": 112,
+      "pedidos": 4390,
+      "receita_liquida": 712400.0,
+      "churn_pct": 16.0,
+      "receita_por_cliente": 1017.7142857142857
+    },
+    {
+      "canal_aquisicao": "Indicação",
+      "clientes": 500,
+      "cancelamentos": 70,
+      "pedidos": 3195,
+      "receita_liquida": 528900.0,
+      "churn_pct": 14.000000000000002,
+      "receita_por_cliente": 1057.8
+    },
+    {
+      "canal_aquisicao": "Instagram Ads",
+      "clientes": 800,
+      "cancelamentos": 288,
+      "pedidos": 3285,
+      "receita_liquida": 498500.0,
+      "churn_pct": 36.0,
+      "receita_por_cliente": 623.125
+    },
+    {
+      "canal_aquisicao": "Google Ads",
+      "clientes": 415,
+      "cancelamentos": 133,
+      "pedidos": 1744,
+      "receita_liquida": 264188.0,
+      "churn_pct": 32.04819277108434,
+      "receita_por_cliente": 636.5975903614458
+    },
+    {
+      "canal_aquisicao": "Não informado",
+      "clientes": 85,
+      "cancelamentos": 22,
+      "pedidos": 348,
+      "receita_liquida": 50300.0,
+      "churn_pct": 25.882352941176475,
+      "receita_por_cliente": 591.7647058823529
+    }
+  ],
+  "planos": [
+    {
+      "plano": "Básico",
+      "clientes": 1000,
+      "cancelamentos": 312,
+      "pedidos": 5394,
+      "receita_liquida": 638649.6,
+      "churn_pct": 31.2,
+      "ticket_medio": 118.39999999999999
+    },
+    {
+      "plano": "Intermediário",
+      "clientes": 1000,
+      "cancelamentos": 229,
+      "pedidos": 5280,
+      "receita_liquida": 866976.0,
+      "churn_pct": 22.900000000000002,
+      "ticket_medio": 164.2
+    },
+    {
+      "plano": "Premium",
+      "clientes": 500,
+      "cancelamentos": 84,
+      "pedidos": 2288,
+      "receita_liquida": 548662.4,
+      "churn_pct": 16.8,
+      "ticket_medio": 239.8
+    }
+  ],
+  "estados": [
+    {
+      "estado": "SP",
+      "clientes": 950,
+      "cancelamentos": 219,
+      "churn_pct": 23.05263157894737,
+      "share_clientes_pct": 38.0
+    },
+    {
+      "estado": "RJ",
+      "clientes": 425,
+      "cancelamentos": 125,
+      "churn_pct": 29.411764705882355,
+      "share_clientes_pct": 17.0
+    },
+    {
+      "estado": "MG",
+      "clientes": 325,
+      "cancelamentos": 78,
+      "churn_pct": 24.0,
+      "share_clientes_pct": 13.0
+    },
+    {
+      "estado": "PR",
+      "clientes": 180,
+      "cancelamentos": 41,
+      "churn_pct": 22.77777777777778,
+      "share_clientes_pct": 7.199999999999999
+    },
+    {
+      "estado": "RS",
+      "clientes": 170,
+      "cancelamentos": 40,
+      "churn_pct": 23.52941176470588,
+      "share_clientes_pct": 6.800000000000001
+    },
+    {
+      "estado": "BA",
+      "clientes": 120,
+      "cancelamentos": 36,
+      "churn_pct": 30.0,
+      "share_clientes_pct": 4.8
+    },
+    {
+      "estado": "SC",
+      "clientes": 110,
+      "cancelamentos": 25,
+      "churn_pct": 22.727272727272727,
+      "share_clientes_pct": 4.3999999999999995
+    },
+    {
+      "estado": "DF",
+      "clientes": 80,
+      "cancelamentos": 19,
+      "churn_pct": 23.75,
+      "share_clientes_pct": 3.2
+    },
+    {
+      "estado": "GO",
+      "clientes": 70,
+      "cancelamentos": 21,
+      "churn_pct": 30.0,
+      "share_clientes_pct": 2.8000000000000003
+    },
+    {
+      "estado": "PE",
+      "clientes": 70,
+      "cancelamentos": 21,
+      "churn_pct": 30.0,
+      "share_clientes_pct": 2.8000000000000003
+    }
+  ],
+  "motivos": [
+    {
+      "motivo_informado": "Preço / custo-benefício",
+      "qtd": 194,
+      "pct": 31.04
+    },
+    {
+      "motivo_informado": "Falta de uso / acúmulo de produtos",
+      "qtd": 138,
+      "pct": 22.08
+    },
+    {
+      "motivo_informado": "Não informado",
+      "qtd": 112,
+      "pct": 17.919999999999998
+    },
+    {
+      "motivo_informado": "Problemas na entrega",
+      "qtd": 106,
+      "pct": 16.96
+    },
+    {
+      "motivo_informado": "Outros",
+      "qtd": 75,
+      "pct": 12.0
+    }
+  ]
+}

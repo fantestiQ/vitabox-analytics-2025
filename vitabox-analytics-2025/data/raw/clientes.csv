@@ -1,0 +1,2501 @@
+cliente_id,data_cadastro,estado,canal_aquisicao,plano
+C0001,2024-09-26,SP,Orgânico/SEO,Básico 
+C0002,2025-08-06,SP,organico/seo,Básico
+C0003,2024-10-23,PR,Orgânico/SEO,Básico 
+C0004,2025-05-19,RS,Orgânico/SEO,basico
+C0005,2025-05-25,SP,organico/seo,basico
+C0006,2025-04-18,sao paulo,Orgânico/SEO,basico
+C0007,2025-01-17,BA,Orgânico/SEO,Básico 
+C0008,2025-03-21,SP,Orgânico/SEO ,Básico
+C0009,2025-06-04,SP,organico/seo,basico
+C0010,2025-08-14,Bahia,organico/seo,Básico
+C0011,2025-10-10,pr,Orgânico/SEO,BASICO
+C0012,2024-11-13,SC,Orgânico/SEO,BASICO
+C0013,2025-05-07,sao paulo,Orgânico/SEO,Básico 
+C0014,2025-11-19,sp,Orgânico/SEO ,BASICO
+C0015,12/03/2025,SP,Orgânico/SEO ,basico
+C0016,2025-08-22,MG,Orgânico/SEO ,BASICO
+C0017,2025-02-24,São Paulo,Orgânico/SEO,basico
+C0018,05/07/2025,PE,Orgânico/SEO ,Básico 
+C0019,29/11/2024,Goiás,Orgânico/SEO,Básico
+C0020,24/06/2025,Pernambuco,organico/seo,Básico
+C0021,2025-07-06,SP,Orgânico/SEO,Básico 
+C0022,2024-10-23,sc,Orgânico/SEO,BASICO
+C0023,12/09/2025,SP,Orgânico/SEO,Básico
+C0024,20/11/2024,SP,organico/seo,BASICO
+C0025,2025-01-08,São Paulo,organico/seo,basico
+C0026,2025-08-15,RJ,Orgânico/SEO ,BASICO
+C0027,02/11/2024,pe,organico/seo,BASICO
+C0028,2024-08-13,sp,organico/seo,BASICO
+C0029,2025-05-17,RJ,Orgânico/SEO,basico
+C0030,2025-03-12,rs,Orgânico/SEO ,BASICO
+C0031,2025-07-25,rs,Orgânico/SEO,BASICO
+C0032,2025-01-02,SP,Orgânico/SEO,basico
+C0033,2025-09-16,sao paulo,Orgânico/SEO ,Básico 
+C0034,12/07/2024,sao paulo,organico/seo,basico
+C0035,2025-01-23,RJ,Orgânico/SEO,Básico 
+C0036,2025-10-02,mg,Orgânico/SEO ,BASICO
+C0037,23/02/2025,rj,organico/seo,Básico
+C0038,2024-05-03,São Paulo,organico/seo,basico
+C0039,2025-02-02,RJ,Orgânico/SEO ,Básico
+C0040,2025-03-15,SP,organico/seo,Básico
+C0041,31/03/2025,SP,Orgânico/SEO ,Básico 
+C0042,2025-04-16,sp,organico/seo,Básico 
+C0043,23/04/2025,Pernambuco,Orgânico/SEO,Básico
+C0044,2024-11-18,PR,Orgânico/SEO,BASICO
+C0045,12/02/2025,go,Orgânico/SEO,BASICO
+C0046,19/08/2025,São Paulo,Orgânico/SEO,Básico
+C0047,17/02/2025,Minas Gerais,Orgânico/SEO,basico
+C0048,2025-07-14,sao paulo,Orgânico/SEO,BASICO
+C0049,2024-10-18,RJ,Orgânico/SEO,Básico 
+C0050,2025-08-19,sp,Orgânico/SEO,basico
+C0051,25/08/2024,sp,organico/seo,Básico
+C0052,2024-06-29,SP,organico/seo,basico
+C0053,16/03/2025,RJ,Orgânico/SEO,Básico 
+C0054,06/05/2025,sp,Orgânico/SEO ,Básico
+C0055,06/04/2023,Minas Gerais,organico/seo,basico
+C0056,15/06/2025,sp,organico/seo,Básico
+C0057,2024-11-18,pr,Orgânico/SEO ,Básico
+C0058,2025-06-02,rs,Orgânico/SEO ,Básico
+C0059,2024-12-11,SP ,Orgânico/SEO,basico
+C0060,2025-06-30,pe,Orgânico/SEO ,BASICO
+C0061,2023-10-20,ba,Orgânico/SEO,basico
+C0062,29/07/2023,Minas Gerais,Orgânico/SEO ,Básico
+C0063,05/08/2023,GO,Orgânico/SEO,Básico
+C0064,28/09/2023,PE,organico/seo,basico
+C0065,2023-08-23,rs,Orgânico/SEO ,Básico
+C0066,26/03/2024,SP ,Orgânico/SEO,Básico
+C0067,2023-08-08,SP ,Orgânico/SEO,Básico 
+C0068,01/07/2023,RJ,Orgânico/SEO,Básico
+C0069,2024-06-12,MG,Orgânico/SEO,BASICO
+C0070,23/02/2025,Rio de Janeiro,Orgânico/SEO ,basico
+C0071,2023-06-09,SP,Orgânico/SEO ,BASICO
+C0072,2024-05-31,MG,Orgânico/SEO,Básico
+C0073,2024-10-19,rj,Orgânico/SEO,Básico
+C0074,2024-12-02,Minas Gerais,Orgânico/SEO ,Básico 
+C0075,2023-05-11,sp,organico/seo,basico
+C0076,29/12/2024,SP,organico/seo,BASICO
+C0077,26/02/2023,RJ,Orgânico/SEO,Básico
+C0078,14/09/2023,Santa Catarina,organico/seo,Básico
+C0079,01/12/2023,SC,Orgânico/SEO,Básico
+C0080,2025-04-21,São Paulo,Orgânico/SEO,Básico
+C0081,2023-08-02,MG,Orgânico/SEO ,Básico 
+C0082,2025-02-13,sp,Orgânico/SEO ,Básico 
+C0083,2025-08-28,sp,organico/seo,Básico
+C0084,2025-07-31,Minas Gerais,Orgânico/SEO,Básico
+C0085,2023-11-15,Minas Gerais,organico/seo,basico
+C0086,2023-05-02,RJ ,Orgânico/SEO,Básico
+C0087,30/08/2023,pr,organico/seo,Básico 
+C0088,2025-01-31,ba,Orgânico/SEO,basico
+C0089,2023-08-06,SP,organico/seo,BASICO
+C0090,06/10/2024,MG,Orgânico/SEO,BASICO
+C0091,2024-01-22,SP,Orgânico/SEO,Básico
+C0092,29/01/2025,MG,Orgânico/SEO ,basico
+C0093,2024-08-29,Goiás,Orgânico/SEO,basico
+C0094,10/08/2024,sao paulo,Orgânico/SEO ,BASICO
+C0095,2025-02-12,RJ ,Orgânico/SEO ,basico
+C0096,27/07/2025,RS,Orgânico/SEO ,Básico
+C0097,13/01/2024,go,organico/seo,basico
+C0098,2024-06-17,SP,Orgânico/SEO,Básico 
+C0099,17/09/2024,sp,Orgânico/SEO ,Básico 
+C0100,2025-03-23,MG,organico/seo,Básico
+C0101,03/05/2024,SP ,organico/seo,basico
+C0102,2024-01-22,sp,Orgânico/SEO,BASICO
+C0103,2025-04-15,rs,Orgânico/SEO ,BASICO
+C0104,25/07/2025,SP ,Orgânico/SEO,Básico
+C0105,25/07/2024,BA,organico/seo,Básico
+C0106,2023-05-10,SP ,organico/seo,Básico 
+C0107,03/11/2023,RJ,Orgânico/SEO ,BASICO
+C0108,2024-04-15,sao paulo,Orgânico/SEO ,Básico
+C0109,2024-11-30,RS,Orgânico/SEO ,basico
+C0110,29/10/2024,df,organico/seo,Básico
+C0111,2025-03-21,SC,Orgânico/SEO,BASICO
+C0112,2023-03-01,PE,organico/seo,Básico
+C0113,18/04/2024,BA,Orgânico/SEO,BASICO
+C0114,2024-11-28,SP,Orgânico/SEO ,Básico 
+C0115,2025-08-26,PE,Orgânico/SEO,Básico
+C0116,16/06/2023,sao paulo,Orgânico/SEO ,Básico 
+C0117,2025-05-16,MG,Orgânico/SEO,Básico
+C0118,2023-02-08,Rio de Janeiro,Orgânico/SEO,Básico
+C0119,2023-08-07,sao paulo,Orgânico/SEO,Básico 
+C0120,2025-04-15,rs,Orgânico/SEO,Básico
+C0121,17/02/2025,São Paulo,Orgânico/SEO,basico
+C0122,13/08/2025,sp,organico/seo,Básico
+C0123,24/08/2024,Paraná,Orgânico/SEO,BASICO
+C0124,2024-09-08,SP ,Orgânico/SEO ,Básico
+C0125,23/06/2024,sao paulo,Orgânico/SEO,Básico 
+C0126,2024-06-01,RS,Orgânico/SEO ,Básico
+C0127,03/06/2024,SP,Orgânico/SEO ,Básico
+C0128,2023-11-05,SP,Orgânico/SEO ,BASICO
+C0129,2025-04-21,Santa Catarina,Orgânico/SEO,basico
+C0130,05/01/2024,mg,organico/seo,BASICO
+C0131,03/09/2024,SP,organico/seo,Básico
+C0132,28/10/2024,MG,Orgânico/SEO,Básico
+C0133,2024-06-25,mg,Orgânico/SEO ,Básico
+C0134,2024-09-03,Rio Grande do Sul,Orgânico/SEO ,BASICO
+C0135,19/03/2023,ba,Orgânico/SEO,BASICO
+C0136,28/11/2023,Bahia,Orgânico/SEO ,Básico
+C0137,2024-04-01,sp,Orgânico/SEO,Básico
+C0138,2024-02-10,sao paulo,Orgânico/SEO ,BASICO
+C0139,2025-06-12,RJ ,organico/seo,Básico
+C0140,02/06/2025,São Paulo,Orgânico/SEO,Básico 
+C0141,08/12/2024,Bahia,organico/seo,Básico
+C0142,2024-01-01,RJ,Orgânico/SEO ,Básico
+C0143,21/03/2023,SP,Orgânico/SEO,basico
+C0144,18/01/2025,SC,organico/seo,Básico
+C0145,2025-05-20,sc,Orgânico/SEO,Básico 
+C0146,2024-05-11,SP,Orgânico/SEO ,basico
+C0147,27/03/2025,sp,Orgânico/SEO ,BASICO
+C0148,2025-07-04,RJ,organico/seo,Básico
+C0149,2024-07-04,SP,organico/seo,BASICO
+C0150,2023-08-19,sao paulo,Orgânico/SEO,BASICO
+C0151,2023-02-22,SP,Orgânico/SEO ,Básico
+C0152,2025-01-20,RJ,organico/seo,BASICO
+C0153,19/07/2024,Goiás,organico/seo,Básico
+C0154,2023-06-27,SP ,Orgânico/SEO,BASICO
+C0155,24/03/2023,RJ,Orgânico/SEO,BASICO
+C0156,2025-08-10,PR,Orgânico/SEO,basico
+C0157,2023-12-02,SP ,Orgânico/SEO ,Básico
+C0158,2023-12-08,sp,Orgânico/SEO,basico
+C0159,2024-09-20,sao paulo,Orgânico/SEO ,BASICO
+C0160,2024-01-13,SC,Orgânico/SEO ,Básico
+C0161,17/06/2025,sao paulo,Orgânico/SEO,Básico
+C0162,2024-11-08,sp,Orgânico/SEO ,BASICO
+C0163,2024-01-06,São Paulo,Orgânico/SEO,basico
+C0164,2023-10-12,DF,organico/seo,basico
+C0165,28/04/2025,sao paulo,Orgânico/SEO,basico
+C0166,2024-08-16,SP,Orgânico/SEO,basico
+C0167,2025-06-22,RJ,Orgânico/SEO ,Básico
+C0168,25/12/2023,RS,Orgânico/SEO,Básico
+C0169,20/02/2023,ba,Orgânico/SEO ,BASICO
+C0170,04/06/2025,MG,Orgânico/SEO ,Básico 
+C0171,2023-09-16,rs,organico/seo,Básico
+C0172,2025-04-14,PR,organico/seo,Básico
+C0173,2024-12-06,sp,Orgânico/SEO ,Básico
+C0174,2023-09-09,SP,organico/seo,Básico
+C0175,20/01/2025,sp,Orgânico/SEO,Básico
+C0176,2023-04-19,SP,Orgânico/SEO,Básico 
+C0177,08/02/2024,Santa Catarina,organico/seo,Básico 
+C0178,2024-01-05,MG,Orgânico/SEO,Básico 
+C0179,16/10/2024,MG,Orgânico/SEO ,basico
+C0180,2024-06-22,MG,Orgânico/SEO ,Básico
+C0181,2024-09-04,RJ ,Orgânico/SEO,Básico 
+C0182,2024-04-28,Rio de Janeiro,Orgânico/SEO ,Básico
+C0183,2025-01-03,BA,Orgânico/SEO,Básico
+C0184,2023-07-03,RJ,Orgânico/SEO ,BASICO
+C0185,14/12/2024,São Paulo,organico/seo,Básico
+C0186,20/03/2023,DF,Orgânico/SEO ,basico
+C0187,2023-04-23,Pernambuco,Orgânico/SEO ,Básico 
+C0188,19/12/2024,sao paulo,Orgânico/SEO,Básico 
+C0189,2023-07-01,SP ,Orgânico/SEO ,Básico
+C0190,01/02/2025,SP ,Orgânico/SEO ,Básico
+C0191,2023-06-07,pr,Orgânico/SEO,Básico
+C0192,20/06/2023,GO,Orgânico/SEO,basico
+C0193,05/07/2025,SP ,Orgânico/SEO,BASICO
+C0194,19/07/2023,RJ,organico/seo,Básico
+C0195,17/06/2025,São Paulo,organico/seo,Básico
+C0196,2023-12-28,sao paulo,Orgânico/SEO,basico
+C0197,27/02/2025,RJ,Orgânico/SEO,BASICO
+C0198,2025-07-12,mg,Orgânico/SEO,Básico
+C0199,2023-05-22,rj,organico/seo,Básico
+C0200,11/12/2023,Rio Grande do Sul,organico/seo,Básico 
+C0201,2024-07-30,RS,organico/seo,Básico 
+C0202,03/05/2025,RJ,Orgânico/SEO,basico
+C0203,28/07/2023,pe,Orgânico/SEO,basico
+C0204,2023-07-28,Santa Catarina,Orgânico/SEO,Básico
+C0205,2024-01-16,SP,Orgânico/SEO ,basico
+C0206,2023-08-14,sao paulo,Orgânico/SEO,BASICO
+C0207,2023-10-12,RJ,organico/seo,Básico
+C0208,04/06/2023,Minas Gerais,Orgânico/SEO,BASICO
+C0209,2025-03-29,GO,Orgânico/SEO ,Básico
+C0210,2025-02-26,Minas Gerais,Orgânico/SEO,Básico
+C0211,2023-06-18,SP,organico/seo,Básico
+C0212,2024-06-24,SP ,Orgânico/SEO ,basico
+C0213,2024-10-06,sc,Orgânico/SEO,Básico 
+C0214,2024-09-19,RJ,Orgânico/SEO,BASICO
+C0215,2025-08-23,SP,Orgânico/SEO,Básico
+C0216,2024-10-02,SP,Orgânico/SEO,Básico
+C0217,2024-11-14,SP ,Orgânico/SEO ,Básico
+C0218,2023-03-04,RJ,organico/seo,Básico
+C0219,2023-04-17,SP,Orgânico/SEO,basico
+C0220,2024-09-10,rj,organico/seo,Básico
+C0221,2025-05-22,GO,indicacao,Básico
+C0222,2025-01-13,Rio de Janeiro,INDICAÇÃO,Básico
+C0223,01/04/2025,sp,INDICAÇÃO,Básico
+C0224,28/10/2025,RJ,Indicação,Básico 
+C0225,2025-08-01,São Paulo,INDICAÇÃO,Básico
+C0226,2025-06-10,Distrito Federal,Indicação,Básico
+C0227,14/03/2025,SC,INDICAÇÃO,Básico
+C0228,15/09/2025,RJ,Indicação,Básico
+C0229,2025-06-16,SP ,indicacao,Básico 
+C0230,29/05/2025,SP ,indicacao,BASICO
+C0231,2025-04-16,MG,Indicação,Básico
+C0232,2025-08-02,Santa Catarina,indicacao,Básico
+C0233,2025-05-29,SC,Indicação,Básico
+C0234,2025-07-29,sao paulo,Indicação,Básico
+C0235,2025-06-06,ba,Indicação,BASICO
+C0236,2025-09-30,SP,INDICAÇÃO,Básico
+C0237,2024-05-23,SP,Indicação,basico
+C0238,2024-07-31,SP,Indicação,BASICO
+C0239,2024-11-12,rj,INDICAÇÃO,Básico
+C0240,2025-10-01,mg,Indicação,Básico 
+C0241,2024-11-24,PE,INDICAÇÃO,basico
+C0242,2025-05-31,PR,Indicação,Básico
+C0243,2025-04-03,sao paulo,indicacao,basico
+C0244,06/09/2024,BA,Indicação,Básico
+C0245,2025-07-30,SP,Indicação,Básico
+C0246,2025-06-12,SP,INDICAÇÃO,BASICO
+C0247,15/02/2024,ba,Indicação,Básico 
+C0248,2024-10-03,SP,Indicação,basico
+C0249,2023-08-19,RS,Indicação,Básico 
+C0250,2024-04-09,Paraná,indicacao,Básico
+C0251,14/01/2025,Minas Gerais,Indicação,Básico
+C0252,19/10/2024,RJ,Indicação,Básico 
+C0253,2023-05-20,SP,indicacao,Básico
+C0254,16/05/2025,MG,indicacao,Básico
+C0255,30/06/2025,sp,INDICAÇÃO,basico
+C0256,2024-04-29,GO,Indicação,Básico
+C0257,2023-12-21,rj,Indicação,Básico
+C0258,2024-06-19,sc,INDICAÇÃO,BASICO
+C0259,2025-03-03,SP,INDICAÇÃO,Básico
+C0260,2024-04-05,rj,indicacao,Básico
+C0261,2023-03-01,MG,INDICAÇÃO,Básico
+C0262,2023-04-10,Paraná,indicacao,Básico 
+C0263,2025-03-12,DF,INDICAÇÃO,Básico
+C0264,17/02/2025,SP,Indicação,Básico
+C0265,03/02/2025,SC,Indicação,Básico
+C0266,01/06/2023,MG,indicacao,Básico
+C0267,13/07/2023,São Paulo,Indicação,basico
+C0268,2024-02-10,SP,Indicação,Básico
+C0269,2023-09-08,sp,Indicação,BASICO
+C0270,03/02/2024,MG,indicacao,basico
+C0271,15/07/2024,PR,indicacao,BASICO
+C0272,2023-10-25,Rio Grande do Sul,Indicação,Básico 
+C0273,29/05/2023,São Paulo,Indicação,Básico 
+C0274,2024-02-18,rj,Indicação,Básico 
+C0275,18/12/2024,sp,Indicação,Básico
+C0276,2024-09-10,RJ,indicacao,Básico
+C0277,2023-12-03,Bahia,INDICAÇÃO,Básico
+C0278,2023-11-23,mg,indicacao,BASICO
+C0279,2024-08-08,MG,Indicação,basico
+C0280,2023-07-14,Minas Gerais,indicacao,Básico
+C0281,2025-04-02,SP,Indicação,basico
+C0282,2025-05-06,MG,indicacao,basico
+C0283,2023-02-25,sao paulo,Indicação,Básico
+C0284,2025-08-11,Rio Grande do Sul,Indicação,Básico
+C0285,23/02/2023,RJ,indicacao,Básico
+C0286,2024-04-11,SP,Indicação,basico
+C0287,2024-10-26,sao paulo,indicacao,Básico
+C0288,2023-12-08,SP,Indicação,basico
+C0289,2023-08-13,sp,Indicação,basico
+C0290,18/03/2023,MG,Indicação,basico
+C0291,23/12/2024,RJ,Indicação,basico
+C0292,2023-03-08,RJ ,indicacao,BASICO
+C0293,2024-05-06,sp,Indicação,BASICO
+C0294,2024-02-09,São Paulo,INDICAÇÃO,basico
+C0295,2025-08-08,RS,indicacao,BASICO
+C0296,03/07/2025,sao paulo,INDICAÇÃO,Básico
+C0297,2025-03-18,DF,INDICAÇÃO,Básico
+C0298,2024-12-26,RS,INDICAÇÃO,Básico
+C0299,2024-06-30,df,Indicação,BASICO
+C0300,2023-12-29,MG,Indicação,basico
+C0301,2023-07-09,pr,INDICAÇÃO,Básico
+C0302,2025-08-08,Rio de Janeiro,Indicação,basico
+C0303,2024-02-01,MG,Indicação,BASICO
+C0304,2024-03-14,SC,Indicação,Básico 
+C0305,15/06/2023,RJ,indicacao,BASICO
+C0306,2023-10-21,SP ,Indicação,Básico 
+C0307,2024-09-25,SP,Indicação,Básico
+C0308,2024-03-12,RJ ,indicacao,basico
+C0309,10/08/2024,sp,indicacao,Básico
+C0310,20/08/2023,Santa Catarina,indicacao,basico
+C0311,19/04/2023,df,indicacao,Básico
+C0312,22/05/2025,SP ,Indicação,Básico
+C0313,17/03/2024,sao paulo,indicacao,BASICO
+C0314,10/01/2024,RS,indicacao,Básico
+C0315,30/10/2023,SP,Indicação,Básico
+C0316,18/10/2024,MG,Indicação,basico
+C0317,2024-07-19,sc,Indicação,Básico 
+C0318,2024-02-05,MG,Indicação,Básico
+C0319,04/07/2025,SP,INDICAÇÃO,BASICO
+C0320,2025-06-06,RS,indicacao,Básico 
+C0321,2023-08-08,Bahia,Indicação,Básico
+C0322,03/10/2024,SP,INDICAÇÃO,Básico
+C0323,08/08/2025,São Paulo,INDICAÇÃO,Básico
+C0324,2024-05-09,RJ,Indicação,Básico 
+C0325,2023-03-01,RJ,Indicação,Básico
+C0326,06/06/2023,PR,INDICAÇÃO,Básico 
+C0327,2024-10-27,df,indicacao,BASICO
+C0328,06/06/2025,rj,Indicação,Básico
+C0329,2023-06-02,SP ,indicacao,Básico 
+C0330,2024-07-04,Goiás,INDICAÇÃO,BASICO
+C0331,2024-05-18,SP,Indicação,BASICO
+C0332,2023-10-29,sc,Indicação,Básico
+C0333,2024-09-23,MG,Indicação,Básico
+C0334,2025-05-15,São Paulo,Indicação,BASICO
+C0335,2023-09-16,RJ,Indicação,Básico
+C0336,2023-03-24,SP,Indicação,basico
+C0337,08/01/2024,SP,Indicação,Básico 
+C0338,2023-11-26,MG,indicacao,Básico 
+C0339,2024-12-22,RJ,Indicação,Básico
+C0340,2024-06-24,MG,indicacao,BASICO
+C0341,2023-02-18,RJ,Indicação,BASICO
+C0342,2023-12-20,SP,indicacao,Básico 
+C0343,30/12/2024,SP,indicacao,Básico
+C0344,2024-04-28,sao paulo,Indicação,Básico 
+C0345,2024-07-19,sao paulo,indicacao,Básico
+C0346,2023-10-10,Paraná,indicacao,basico
+C0347,2023-12-01,SP ,indicacao,Básico
+C0348,2023-06-04,SC,indicacao,BASICO
+C0349,2023-04-19,RS,Indicação,Básico
+C0350,2023-03-08,Minas Gerais,INDICAÇÃO,Básico
+C0351,2025-02-04,Paraná,Instagram Ads,Básico
+C0352,09/08/2025,São Paulo,Instagram Ads,basico
+C0353,03/08/2025,sp,Instagram Ads ,basico
+C0354,2025-03-08,SP,instagram ads,BASICO
+C0355,14/05/2025,RS,Instagram Ads ,basico
+C0356,2025-02-18,Paraná,Instagram Ads,BASICO
+C0357,2025-08-17,MG,Instagram Ads ,basico
+C0358,2025-02-17,PR,Instagram Ads ,Básico
+C0359,06/07/2025,BA,instagram ads,Básico
+C0360,2025-01-21,sao paulo,Instagram Ads,Básico
+C0361,2025-05-18,RJ,instagram ads,Básico 
+C0362,16/08/2025,Rio Grande do Sul,instagram ads,basico
+C0363,2023-12-18,PE,instagram ads,Básico
+C0364,09/07/2025,Distrito Federal,Instagram Ads,Básico
+C0365,2024-11-29,MG,instagram ads,Básico 
+C0366,2025-02-24,sao paulo,instagram ads,Básico 
+C0367,2025-03-13,sp,Instagram Ads,Básico
+C0368,2025-02-03,pr,instagram ads,Básico
+C0369,2025-07-14,SP,Instagram Ads,basico
+C0370,2025-02-18,MG,Instagram Ads ,Básico
+C0371,2025-01-25,MG,Instagram Ads,BASICO
+C0372,2024-02-20,RJ,instagram ads,BASICO
+C0373,2025-01-13,rj,instagram ads,BASICO
+C0374,2025-06-15,mg,Instagram Ads ,Básico 
+C0375,19/11/2024,SP ,Instagram Ads,basico
+C0376,2025-05-20,RJ ,Instagram Ads ,BASICO
+C0377,2025-08-23,SP,Instagram Ads,basico
+C0378,2025-04-30,RJ,Instagram Ads,Básico
+C0379,29/05/2025,sc,Instagram Ads,basico
+C0380,2024-10-16,Rio Grande do Sul,Instagram Ads,BASICO
+C0381,2024-03-11,rs,Instagram Ads ,Básico
+C0382,2024-11-07,rj,Instagram Ads,basico
+C0383,29/03/2025,PR,instagram ads,Básico
+C0384,2025-07-03,SP ,instagram ads,Básico
+C0385,11/11/2024,Paraná,Instagram Ads,BASICO
+C0386,2025-04-24,RJ ,Instagram Ads,Básico
+C0387,2025-04-19,SP,Instagram Ads,BASICO
+C0388,2025-02-26,MG,Instagram Ads,basico
+C0389,2025-02-26,SP,instagram ads,Básico
+C0390,2025-03-21,sp,instagram ads,basico
+C0391,2024-07-10,PR,instagram ads,BASICO
+C0392,07/05/2025,sao paulo,Instagram Ads,basico
+C0393,25/08/2025,SP ,Instagram Ads,Básico 
+C0394,20/10/2025,Rio de Janeiro,Instagram Ads ,Básico
+C0395,2025-01-07,BA,Instagram Ads,basico
+C0396,2024-11-02,pe,instagram ads,Básico
+C0397,14/07/2025,sao paulo,Instagram Ads ,Básico 
+C0398,2025-04-09,MG,Instagram Ads ,Básico 
+C0399,2025-03-28,SP,Instagram Ads ,Básico
+C0400,20/04/2025,sao paulo,Instagram Ads ,Básico
+C0401,2025-06-16,sp,Instagram Ads,Básico
+C0402,2025-05-06,Bahia,instagram ads,Básico
+C0403,23/05/2025,rj,Instagram Ads,Básico
+C0404,2025-06-17,RJ,Instagram Ads,Básico
+C0405,18/03/2025,sao paulo,Instagram Ads ,Básico
+C0406,23/03/2025,Rio de Janeiro,Instagram Ads ,BASICO
+C0407,2025-02-13,SP,instagram ads,Básico 
+C0408,2025-05-05,SP,Instagram Ads,Básico
+C0409,2025-02-13,São Paulo,Instagram Ads,BASICO
+C0410,09/08/2025,RJ ,Instagram Ads,basico
+C0411,18/05/2025,Santa Catarina,Instagram Ads ,Básico
+C0412,2025-01-01,MG,Instagram Ads ,BASICO
+C0413,2025-10-28,RJ ,instagram ads,BASICO
+C0414,2025-03-05,RS,Instagram Ads,Básico 
+C0415,22/09/2024,Minas Gerais,instagram ads,Básico
+C0416,2025-05-17,GO,Instagram Ads ,Básico
+C0417,2024-09-13,RJ ,instagram ads,basico
+C0418,09/04/2025,sp,Instagram Ads,BASICO
+C0419,09/05/2025,SP,Instagram Ads,Básico 
+C0420,25/06/2025,MG,instagram ads,BASICO
+C0421,2025-11-06,SP,instagram ads,Básico
+C0422,17/06/2025,RJ ,Instagram Ads,Básico
+C0423,2025-08-13,PR,Instagram Ads,BASICO
+C0424,2024-11-24,rs,Instagram Ads ,BASICO
+C0425,2025-03-07,PR,Instagram Ads,Básico
+C0426,10/05/2025,SP,instagram ads,Básico 
+C0427,2024-09-12,SP ,Instagram Ads,Básico
+C0428,2025-06-29,RS,Instagram Ads ,basico
+C0429,2025-01-25,sp,Instagram Ads ,Básico
+C0430,20/02/2025,rs,Instagram Ads,Básico
+C0431,2025-06-12,SP,Instagram Ads ,Básico 
+C0432,2025-05-18,pr,instagram ads,basico
+C0433,2024-12-17,RJ ,Instagram Ads,Básico
+C0434,2025-10-08,RJ,Instagram Ads,Básico
+C0435,08/11/2024,DF,instagram ads,Básico
+C0436,10/10/2025,SP,Instagram Ads,BASICO
+C0437,2025-07-06,GO,instagram ads,Básico
+C0438,2025-05-19,RJ ,Instagram Ads,Básico
+C0439,2025-02-27,sp,Instagram Ads,basico
+C0440,13/01/2025,rs,Instagram Ads,Básico
+C0441,10/03/2024,Paraná,Instagram Ads,Básico
+C0442,2024-11-28,SP,Instagram Ads ,basico
+C0443,2025-08-19,sp,Instagram Ads ,Básico
+C0444,2024-08-22,Paraná,Instagram Ads ,basico
+C0445,03/10/2025,DF,instagram ads,basico
+C0446,2025-05-03,SP,Instagram Ads ,Básico 
+C0447,2025-02-05,SP,instagram ads,basico
+C0448,2025-03-28,MG,instagram ads,basico
+C0449,28/01/2025,rj,Instagram Ads ,Básico
+C0450,15/08/2024,sao paulo,Instagram Ads ,Básico
+C0451,06/01/2025,rj,Instagram Ads ,Básico 
+C0452,2025-03-07,sp,Instagram Ads ,Básico
+C0453,28/04/2025,SC,Instagram Ads,Básico
+C0454,09/08/2024,df,Instagram Ads ,Básico
+C0455,2024-12-31,rj,Instagram Ads,BASICO
+C0456,2025-02-11,SC,instagram ads,Básico
+C0457,2025-01-25,PR,instagram ads,basico
+C0458,2025-06-15,São Paulo,Instagram Ads,Básico
+C0459,2024-12-16,MG,instagram ads,Básico
+C0460,21/09/2025,rs,instagram ads,Básico
+C0461,2025-03-26,SP,Instagram Ads ,BASICO
+C0462,03/02/2025,RJ,Instagram Ads ,BASICO
+C0463,2025-06-08,RJ,Instagram Ads,Básico
+C0464,2025-08-06,SP,Instagram Ads,Básico 
+C0465,2025-09-23,RJ,Instagram Ads ,Básico 
+C0466,01/12/2024,SP,Instagram Ads ,Básico
+C0467,2024-09-28,Paraná,Instagram Ads,Básico 
+C0468,2024-12-25,RJ ,Instagram Ads,Básico 
+C0469,2025-09-22,SP,Instagram Ads,BASICO
+C0470,2024-12-28,pr,Instagram Ads,Básico 
+C0471,25/07/2024,df,Instagram Ads,Básico 
+C0472,23/05/2025,PR,Instagram Ads,Básico
+C0473,16/12/2024,RJ ,Instagram Ads,Básico 
+C0474,13/10/2025,RJ ,Instagram Ads,Básico
+C0475,2025-07-12,MG,instagram ads,Básico
+C0476,2025-01-07,pe,Instagram Ads,BASICO
+C0477,21/06/2025,Pernambuco,Instagram Ads,Básico 
+C0478,2025-09-13,Rio Grande do Sul,instagram ads,Básico
+C0479,05/07/2025,DF,Instagram Ads,BASICO
+C0480,2025-07-20,Santa Catarina,Instagram Ads,BASICO
+C0481,2025-04-24,rj,instagram ads,basico
+C0482,14/05/2025,RJ ,instagram ads,Básico 
+C0483,07/05/2025,df,Instagram Ads,basico
+C0484,2025-06-11,SP ,Instagram Ads ,basico
+C0485,2025-04-08,MG,instagram ads,basico
+C0486,29/03/2025,Bahia,Instagram Ads,basico
+C0487,25/01/2025,sp,Instagram Ads,basico
+C0488,18/03/2025,RS,Instagram Ads ,Básico 
+C0489,2024-11-28,mg,Instagram Ads,basico
+C0490,27/07/2025,MG,Instagram Ads,Básico
+C0491,2025-07-20,SP,Instagram Ads,BASICO
+C0492,04/04/2025,DF,Instagram Ads,basico
+C0493,2024-07-21,São Paulo,instagram ads,Básico 
+C0494,2025-02-11,Pernambuco,instagram ads,Básico 
+C0495,2025-02-15,go,instagram ads,Básico 
+C0496,2024-12-23,SP,instagram ads,Básico 
+C0497,2024-07-17,SP,instagram ads,BASICO
+C0498,2025-05-19,Rio de Janeiro,Instagram Ads,basico
+C0499,2024-03-28,BA,instagram ads,Básico 
+C0500,2024-11-12,rs,Instagram Ads ,Básico
+C0501,2025-07-17,sao paulo,Instagram Ads,Básico 
+C0502,2024-10-25,Distrito Federal,Instagram Ads,Básico 
+C0503,2025-01-07,RJ ,Instagram Ads,BASICO
+C0504,12/10/2024,sao paulo,instagram ads,Básico 
+C0505,12/05/2025,SP,Instagram Ads,Básico
+C0506,2024-11-07,BA,Instagram Ads,Básico
+C0507,2024-12-29,MG,Instagram Ads,basico
+C0508,2025-10-28,MG,Instagram Ads ,Básico
+C0509,2025-01-05,RJ,Instagram Ads,Básico 
+C0510,03/08/2025,SP ,Instagram Ads ,BASICO
+C0511,2024-09-16,ba,instagram ads,Básico
+C0512,2023-06-30,RJ,instagram ads,BASICO
+C0513,2024-07-30,SP,instagram ads,BASICO
+C0514,25/07/2025,SP,Instagram Ads,Básico
+C0515,2024-11-24,SP,Instagram Ads,Básico 
+C0516,31/07/2024,SP ,Instagram Ads,BASICO
+C0517,2023-05-23,BA,Instagram Ads,BASICO
+C0518,2024-05-10,mg,Instagram Ads ,Básico
+C0519,2025-05-27,MG,Instagram Ads ,Básico 
+C0520,2024-02-01,SP,Instagram Ads,BASICO
+C0521,26/03/2025,SP,Instagram Ads,BASICO
+C0522,2024-12-04,GO,Instagram Ads ,Básico 
+C0523,12/10/2023,RJ,Instagram Ads ,Básico 
+C0524,2023-06-15,SP,Instagram Ads,BASICO
+C0525,2023-02-17,RJ,instagram ads,Básico 
+C0526,2023-10-21,Paraná,Instagram Ads,Básico
+C0527,2023-12-14,SP,Instagram Ads ,BASICO
+C0528,16/10/2024,GO,Instagram Ads ,basico
+C0529,2024-07-28,RJ,Instagram Ads,BASICO
+C0530,2024-05-01,SP,Instagram Ads,Básico 
+C0531,2024-12-18,SP ,Instagram Ads ,Básico 
+C0532,2025-02-01,DF,Instagram Ads,Básico
+C0533,2024-12-09,DF,Instagram Ads,BASICO
+C0534,2025-06-02,PE,Instagram Ads,Básico 
+C0535,2024-01-08,Rio Grande do Sul,instagram ads,basico
+C0536,2025-03-24,Rio de Janeiro,Instagram Ads ,BASICO
+C0537,06/03/2024,sao paulo,instagram ads,BASICO
+C0538,2023-07-25,sc,Instagram Ads ,Básico 
+C0539,2023-06-19,sao paulo,instagram ads,Básico
+C0540,28/04/2023,RJ,instagram ads,Básico 
+C0541,27/07/2025,SP,instagram ads,Básico 
+C0542,2023-07-11,SP,Instagram Ads ,Básico
+C0543,2025-04-04,Pernambuco,instagram ads,basico
+C0544,2025-02-14,PR,instagram ads,BASICO
+C0545,2024-03-24,RJ,instagram ads,Básico
+C0546,2025-06-18,rj,Instagram Ads ,Básico
+C0547,2025-06-12,SP,instagram ads,Básico
+C0548,29/06/2025,sp,Instagram Ads,Básico 
+C0549,18/05/2024,GO,instagram ads,basico
+C0550,11/11/2023,SP,Instagram Ads ,Básico 
+C0551,2023-03-14,SP,instagram ads,Básico 
+C0552,2025-04-09,São Paulo,instagram ads,BASICO
+C0553,2025-05-10,DF,Instagram Ads ,BASICO
+C0554,24/06/2024,MG,Instagram Ads,BASICO
+C0555,2023-04-09,sao paulo,Instagram Ads ,Básico
+C0556,2025-03-23,RJ ,instagram ads,Básico
+C0557,2023-11-11,rj,Instagram Ads,Básico
+C0558,2024-07-05,MG,Instagram Ads,Básico
+C0559,2024-10-19,Bahia,Instagram Ads ,basico
+C0560,2023-06-19,SP,Instagram Ads,Básico 
+C0561,01/04/2023,rj,Instagram Ads ,Básico 
+C0562,17/04/2023,SP,instagram ads,Básico
+C0563,2025-07-31,SC,instagram ads,Básico
+C0564,2025-07-29,RJ,instagram ads,Básico 
+C0565,2024-03-12,pr,instagram ads,Básico 
+C0566,11/03/2024,SP,Instagram Ads ,basico
+C0567,22/02/2024,MG,Instagram Ads,Básico
+C0568,2023-12-30,MG,instagram ads,Básico
+C0569,2024-07-01,RJ ,Instagram Ads,basico
+C0570,05/01/2024,SP,instagram ads,BASICO
+C0571,08/09/2024,mg,Instagram Ads,Básico 
+C0572,26/01/2024,Minas Gerais,Instagram Ads,BASICO
+C0573,2024-09-21,SP,Instagram Ads ,basico
+C0574,2025-07-17,RJ,Instagram Ads ,basico
+C0575,2023-08-15,São Paulo,instagram ads,basico
+C0576,01/04/2023,RS,instagram ads,BASICO
+C0577,2024-06-15,Santa Catarina,Instagram Ads,Básico
+C0578,2023-05-25,SP ,instagram ads,Básico
+C0579,2023-09-08,SP ,Instagram Ads ,Básico 
+C0580,20/02/2025,RJ,Instagram Ads,BASICO
+C0581,03/03/2024,mg,instagram ads,Básico 
+C0582,06/07/2024,BA,Instagram Ads,BASICO
+C0583,2025-02-07,mg,instagram ads,basico
+C0584,2023-06-03,MG,Instagram Ads ,Básico 
+C0585,30/04/2024,SP,Instagram Ads,Básico 
+C0586,2023-03-05,RS,Instagram Ads ,BASICO
+C0587,20/05/2024,SP,instagram ads,Básico
+C0588,02/09/2023,SP,Instagram Ads ,Básico 
+C0589,2025-06-15,PR,Instagram Ads ,BASICO
+C0590,2023-10-06,RJ,instagram ads,Básico
+C0591,2023-08-10,mg,Instagram Ads,Básico
+C0592,2023-02-14,Minas Gerais,Instagram Ads ,Básico
+C0593,07/06/2023,Santa Catarina,instagram ads,Básico
+C0594,2023-08-25,Goiás,Instagram Ads,Básico
+C0595,2023-09-05,São Paulo,Instagram Ads,BASICO
+C0596,2025-01-02,SP,instagram ads,BASICO
+C0597,2025-05-24,Minas Gerais,instagram ads,basico
+C0598,23/04/2025,MG,Instagram Ads,basico
+C0599,2025-07-28,São Paulo,instagram ads,basico
+C0600,2025-06-03,MG,Instagram Ads,BASICO
+C0601,08/04/2024,pr,Instagram Ads ,BASICO
+C0602,2024-02-06,SP,instagram ads,Básico 
+C0603,2024-10-09,MG,Instagram Ads,basico
+C0604,2023-12-01,RJ ,Instagram Ads,BASICO
+C0605,2024-08-27,sc,Instagram Ads ,Básico
+C0606,2025-09-07,PR,instagram ads,Básico 
+C0607,2023-08-08,SP,Instagram Ads ,BASICO
+C0608,2025-01-31,Rio de Janeiro,Instagram Ads ,Básico
+C0609,08/07/2025,sp,Instagram Ads ,BASICO
+C0610,2024-06-25,PE,Instagram Ads ,Básico
+C0611,05/01/2024,São Paulo,instagram ads,basico
+C0612,01/10/2023,Bahia,Instagram Ads,Básico 
+C0613,2023-07-10,rs,Instagram Ads,BASICO
+C0614,03/12/2023,Goiás,Instagram Ads,Básico
+C0615,2025-01-10,Bahia,instagram ads,basico
+C0616,04/06/2024,SP ,Instagram Ads,Básico 
+C0617,2023-08-30,sp,instagram ads,BASICO
+C0618,2024-06-29,Bahia,instagram ads,Básico 
+C0619,2025-03-10,SC,Instagram Ads,Básico
+C0620,13/02/2023,SP,Instagram Ads,basico
+C0621,2023-02-20,rj,Instagram Ads ,Básico 
+C0622,2025-07-31,Paraná,instagram ads,BASICO
+C0623,11/01/2025,SP,Instagram Ads,BASICO
+C0624,31/07/2024,RJ,Instagram Ads,Básico
+C0625,10/06/2025,SC,Instagram Ads ,BASICO
+C0626,13/08/2024,SP,Instagram Ads,Básico
+C0627,09/06/2024,SP,Instagram Ads ,Básico 
+C0628,2023-08-20,Minas Gerais,Instagram Ads,basico
+C0629,12/03/2025,RJ ,instagram ads,basico
+C0630,2025-01-27,SP ,instagram ads,Básico
+C0631,2023-11-08,RS,Instagram Ads ,Básico 
+C0632,2025-01-01,SP,Instagram Ads,Básico
+C0633,2024-12-22,SP ,Instagram Ads,Básico
+C0634,2023-05-02,Minas Gerais,Instagram Ads,Básico
+C0635,03/07/2023,SP,Instagram Ads,Básico 
+C0636,19/08/2024,sp,Instagram Ads,BASICO
+C0637,2024-09-15,São Paulo,Instagram Ads,basico
+C0638,2024-10-18,SC,instagram ads,BASICO
+C0639,2024-01-21,sao paulo,Instagram Ads,basico
+C0640,2025-04-04,mg,Instagram Ads,basico
+C0641,2024-03-30,MG,Instagram Ads,Básico 
+C0642,2023-08-15,MG,Instagram Ads,basico
+C0643,21/05/2023,MG,Instagram Ads,Básico 
+C0644,2025-05-14,Rio Grande do Sul,Instagram Ads ,Básico
+C0645,2024-12-03,São Paulo,Instagram Ads,Básico
+C0646,14/04/2024,MG,Instagram Ads ,basico
+C0647,2023-08-18,MG,instagram ads,Básico
+C0648,03/05/2023,Minas Gerais,Instagram Ads,Básico
+C0649,26/06/2023,SP,Instagram Ads,BASICO
+C0650,12/05/2023,SP,Instagram Ads,Básico
+C0651,17/06/2024,sao paulo,instagram ads,Básico
+C0652,07/08/2023,SP,Instagram Ads,Básico
+C0653,2023-06-02,sp,instagram ads,Básico
+C0654,27/10/2023,SP,Instagram Ads,Básico 
+C0655,2024-11-26,RJ ,instagram ads,Básico
+C0656,2024-05-17,PE,Instagram Ads ,Básico
+C0657,2023-06-27,MG,Instagram Ads ,Básico
+C0658,2025-01-12,MG,Instagram Ads,Básico
+C0659,11/05/2024,RJ,instagram ads,BASICO
+C0660,28/07/2023,SP,instagram ads,Básico
+C0661,2024-11-18,São Paulo,instagram ads,Básico
+C0662,2025-09-01,SP,Instagram Ads,Básico 
+C0663,28/06/2024,São Paulo,Instagram Ads,basico
+C0664,2023-07-04,sp,Instagram Ads,Básico
+C0665,22/11/2023,SP,Instagram Ads,Básico
+C0666,2024-08-23,sao paulo,Instagram Ads,Básico
+C0667,07/09/2025,RS,instagram ads,BASICO
+C0668,02/07/2025,Minas Gerais,Instagram Ads,Básico 
+C0669,2025-07-06,RS,Instagram Ads ,Básico 
+C0670,01/04/2025,rj,Instagram Ads ,BASICO
+C0671,2024-07-31,PR,instagram ads,Básico
+C0672,08/10/2024,rj,Instagram Ads,Básico
+C0673,2024-12-29,RJ,Instagram Ads ,Básico 
+C0674,2024-12-11,BA,instagram ads,Básico
+C0675,29/09/2024,BA,Instagram Ads ,Básico 
+C0676,2023-06-08,PE,Instagram Ads,Básico 
+C0677,2025-05-16,MG,Instagram Ads ,Básico
+C0678,10/02/2023,MG,Instagram Ads,basico
+C0679,2024-03-11,rs,instagram ads,Básico
+C0680,19/03/2024,SP,Instagram Ads ,BASICO
+C0681,2025-09-04,PR,Instagram Ads ,Básico
+C0682,27/04/2023,sp,Instagram Ads,Básico
+C0683,28/04/2024,rs,instagram ads,Básico 
+C0684,2024-01-06,rj,instagram ads,basico
+C0685,2023-05-04,Paraná,Instagram Ads,basico
+C0686,2023-09-01,São Paulo,instagram ads,Básico
+C0687,07/03/2024,MG,Instagram Ads,basico
+C0688,20/06/2025,sao paulo,Instagram Ads,Básico
+C0689,2024-02-04,MG,Instagram Ads ,Básico
+C0690,17/05/2025,Rio de Janeiro,Instagram Ads,Básico
+C0691,2024-12-29,RS,Instagram Ads,Básico
+C0692,19/03/2025,MG,Instagram Ads ,Básico 
+C0693,2025-04-22,MG,Instagram Ads,Básico 
+C0694,2024-12-10,SP ,Instagram Ads ,basico
+C0695,28/12/2024,SP,instagram ads,Básico 
+C0696,27/06/2023,SP,Instagram Ads,basico
+C0697,2024-12-13,SP ,Instagram Ads,Básico
+C0698,2023-03-18,RJ ,Instagram Ads,BASICO
+C0699,01/01/2025,RJ,instagram ads,BASICO
+C0700,14/10/2024,RJ ,Instagram Ads ,basico
+C0701,2025-01-20,MG,Instagram Ads ,BASICO
+C0702,03/10/2024,Paraná,Instagram Ads,BASICO
+C0703,2024-01-17,SP,instagram ads,basico
+C0704,17/01/2024,RS,Instagram Ads,Básico 
+C0705,2024-08-20,RS,Instagram Ads,BASICO
+C0706,2024-04-25,sao paulo,Instagram Ads,Básico
+C0707,21/12/2023,RS,Instagram Ads,Básico 
+C0708,10/05/2024,DF,Instagram Ads,Básico 
+C0709,2024-06-24,Minas Gerais,instagram ads,BASICO
+C0710,2023-09-16,MG,Instagram Ads,basico
+C0711,2024-09-29,SP,Instagram Ads,basico
+C0712,26/11/2023,Rio de Janeiro,Instagram Ads,Básico
+C0713,2023-10-13,pr,Instagram Ads,BASICO
+C0714,2024-03-04,mg,instagram ads,basico
+C0715,10/05/2023,SP,Instagram Ads,Básico 
+C0716,2024-08-27,SP,Instagram Ads ,basico
+C0717,2024-12-28,ba,Instagram Ads,BASICO
+C0718,2025-07-28,sao paulo,Instagram Ads,basico
+C0719,2023-10-28,Paraná,Instagram Ads ,Básico 
+C0720,2024-06-26,sao paulo,Instagram Ads,Básico 
+C0721,2024-05-24,SP,Instagram Ads,Básico 
+C0722,26/12/2024,sp,Instagram Ads,Básico
+C0723,16/09/2024,RJ,Instagram Ads,Básico
+C0724,2025-03-08,RJ,instagram ads,basico
+C0725,2025-04-19,MG,Instagram Ads ,BASICO
+C0726,2023-05-19,Rio Grande do Sul,Instagram Ads,BASICO
+C0727,04/01/2024,MG,Instagram Ads,Básico
+C0728,2024-10-13,MG,Instagram Ads,Básico 
+C0729,2024-07-01,SP,Instagram Ads,Básico 
+C0730,2024-05-04,sp,Instagram Ads ,Básico 
+C0731,2023-07-15,PR,Instagram Ads,Básico
+C0732,2024-07-28,sao paulo,Instagram Ads,basico
+C0733,2025-01-04,SP,Instagram Ads ,Básico
+C0734,2023-03-09,RS,Instagram Ads ,BASICO
+C0735,2024-08-15,SP,Instagram Ads,Básico
+C0736,10/06/2025,SP,Instagram Ads,Básico 
+C0737,2024-07-30,sc,instagram ads,Básico 
+C0738,2025-07-25,RJ,Instagram Ads ,Básico 
+C0739,2024-01-01,RJ,instagram ads,Básico 
+C0740,2023-02-04,SP,Instagram Ads ,basico
+C0741,09/11/2024,São Paulo,Instagram Ads,basico
+C0742,2023-08-22,MG,Instagram Ads,basico
+C0743,2023-02-10,MG,Instagram Ads ,basico
+C0744,22/07/2023,São Paulo,Instagram Ads,basico
+C0745,2025-07-07,RJ,Instagram Ads,basico
+C0746,2025-02-12,rj,instagram ads,Básico
+C0747,20/10/2023,SP,Instagram Ads,BASICO
+C0748,22/08/2024,rj,instagram ads,Básico
+C0749,2023-12-20,São Paulo,instagram ads,Básico
+C0750,19/07/2023,RJ,Instagram Ads,Básico 
+C0751,2025-04-15,DF,Google Ads,Básico
+C0752,2025-08-11,São Paulo,Google Ads,basico
+C0753,2024-11-05,Pernambuco,Google Ads ,BASICO
+C0754,2025-06-04,SP,Google Ads,Básico
+C0755,2025-05-27,São Paulo,google ads,Básico
+C0756,29/12/2024,PR,google ads,basico
+C0757,2025-01-27,SP,Google Ads,BASICO
+C0758,2025-07-07,sao paulo,google ads,Básico 
+C0759,2025-01-08,RJ,Google Ads,Básico 
+C0760,13/02/2025,SC,Google Ads ,Básico 
+C0761,2025-07-01,Distrito Federal,google ads,BASICO
+C0762,24/03/2025,sp,google ads,BASICO
+C0763,2025-08-05,PE,Google Ads ,basico
+C0764,24/07/2025,pr,Google Ads,Básico
+C0765,2024-08-17,ba,Google Ads,Básico
+C0766,2025-06-27,RJ,Google Ads,BASICO
+C0767,15/04/2025,São Paulo,Google Ads,basico
+C0768,2025-07-31,Distrito Federal,Google Ads ,Básico 
+C0769,2023-12-26,sp,google ads,Básico
+C0770,11/12/2024,RJ,google ads,basico
+C0771,2024-11-27,rj,google ads,Básico
+C0772,11/12/2024,sao paulo,google ads,basico
+C0773,31/05/2025,GO,Google Ads ,Básico 
+C0774,2025-05-17,SP,Google Ads,Básico
+C0775,2025-02-21,rj,google ads,Básico 
+C0776,30/05/2025,SP,Google Ads ,Básico 
+C0777,11/07/2025,Minas Gerais,Google Ads,BASICO
+C0778,16/05/2025,mg,google ads,Básico 
+C0779,07/09/2025,mg,Google Ads,BASICO
+C0780,2025-01-27,GO,Google Ads ,Básico 
+C0781,2025-01-20,PR,Google Ads ,Básico
+C0782,2025-05-08,rj,Google Ads ,Básico
+C0783,2025-05-14,sao paulo,Google Ads,Básico
+C0784,31/03/2025,SP,Google Ads ,Básico 
+C0785,2025-05-09,rs,Google Ads,Básico
+C0786,25/03/2025,SP ,google ads,Básico 
+C0787,2025-05-17,RJ,Google Ads,Básico 
+C0788,20/04/2025,MG,Google Ads,basico
+C0789,2025-03-04,sp,Google Ads,Básico 
+C0790,2025-08-27,RJ,Google Ads,Básico
+C0791,2025-04-13,ba,Google Ads,Básico
+C0792,09/07/2025,Rio de Janeiro,Google Ads ,Básico
+C0793,2024-08-08,Santa Catarina,Google Ads ,Básico
+C0794,25/10/2025,Rio de Janeiro,Google Ads ,Básico
+C0795,21/04/2025,São Paulo,Google Ads ,Básico
+C0796,2025-01-31,mg,google ads,Básico
+C0797,2025-06-29,sao paulo,google ads,Básico
+C0798,2024-10-29,RJ,Google Ads,Básico 
+C0799,31/12/2024,Rio de Janeiro,Google Ads,Básico
+C0800,2025-03-21,SP,Google Ads ,BASICO
+C0801,2025-05-30,Minas Gerais,google ads,Básico
+C0802,05/01/2025,rj,Google Ads ,Básico 
+C0803,2024-10-17,RJ ,Google Ads,Básico 
+C0804,19/03/2025,Paraná,Google Ads,Básico
+C0805,2025-01-31,SP,Google Ads,Básico
+C0806,2025-05-28,rj,Google Ads,Básico 
+C0807,20/01/2025,MG,Google Ads,basico
+C0808,2025-03-27,SP,google ads,BASICO
+C0809,2024-12-25,PR,google ads,basico
+C0810,2024-09-23,São Paulo,Google Ads,Básico
+C0811,2024-12-11,go,Google Ads,basico
+C0812,2025-01-09,RJ,Google Ads ,BASICO
+C0813,02/10/2024,sp,Google Ads,Básico
+C0814,2025-01-28,rj,Google Ads,Básico
+C0815,2025-09-11,RJ ,google ads,BASICO
+C0816,26/08/2025,SP,Google Ads,basico
+C0817,18/08/2025,mg,Google Ads ,Básico
+C0818,2025-05-31,Goiás,Google Ads,BASICO
+C0819,13/11/2024,rj,google ads,BASICO
+C0820,2025-01-23,SP,google ads,BASICO
+C0821,27/08/2025,sao paulo,google ads,Básico
+C0822,15/03/2025,SP,Google Ads,Básico 
+C0823,2024-01-12,Rio de Janeiro,Google Ads,Básico 
+C0824,2024-01-02,RJ ,Google Ads ,BASICO
+C0825,2025-03-16,RJ,Google Ads,Básico
+C0826,13/04/2024,mg,Google Ads ,Básico
+C0827,25/01/2024,RJ,Google Ads,Básico 
+C0828,2024-02-03,sao paulo,google ads,Básico 
+C0829,31/03/2024,Minas Gerais,Google Ads,BASICO
+C0830,10/06/2024,RS,Google Ads,basico
+C0831,11/03/2023,sc,Google Ads,Básico 
+C0832,2024-05-02,Rio Grande do Sul,Google Ads,Básico
+C0833,2024-03-24,SP,Google Ads ,Básico 
+C0834,2023-10-19,sao paulo,Google Ads,Básico 
+C0835,2024-01-04,SP,Google Ads,basico
+C0836,2024-03-10,SP,Google Ads ,Básico 
+C0837,2024-01-14,mg,Google Ads,BASICO
+C0838,2025-06-12,RJ ,Google Ads,Básico
+C0839,2024-06-17,sao paulo,Google Ads,basico
+C0840,2024-05-23,RS,Google Ads,Básico
+C0841,2023-10-08,Bahia,Google Ads,Básico 
+C0842,2025-06-20,MG,Google Ads,Básico 
+C0843,2023-02-23,PR,Google Ads,BASICO
+C0844,07/07/2024,Rio de Janeiro,Google Ads,Básico
+C0845,2023-07-11,Rio Grande do Sul,google ads,Básico 
+C0846,31/01/2025,Rio de Janeiro,Google Ads,Básico
+C0847,26/01/2024,Distrito Federal,google ads,Básico
+C0848,06/11/2023,RJ,Google Ads,Básico
+C0849,28/03/2023,sc,Google Ads,Básico
+C0850,2025-02-20,sp,Google Ads ,Básico 
+C0851,12/02/2024,São Paulo,Google Ads ,Básico
+C0852,2023-10-10,RJ ,Google Ads,basico
+C0853,2025-04-13,RJ,Google Ads,BASICO
+C0854,2023-02-19,SP,google ads,BASICO
+C0855,2024-04-21,DF,Google Ads,Básico 
+C0856,2023-07-03,RJ,Google Ads,Básico 
+C0857,2023-06-01,MG,Google Ads ,Básico
+C0858,21/02/2023,MG,google ads,BASICO
+C0859,2023-07-28,SP,Google Ads ,basico
+C0860,19/07/2025,RJ ,Google Ads ,Básico
+C0861,2024-03-30,PE,Google Ads,basico
+C0862,07/09/2025,RJ,Google Ads ,BASICO
+C0863,2023-10-12,São Paulo,google ads,BASICO
+C0864,25/01/2025,pr,google ads,basico
+C0865,2023-04-27,SP,google ads,Básico
+C0866,2023-05-14,sc,Google Ads,BASICO
+C0867,2023-02-16,SP ,Google Ads ,Básico
+C0868,2025-06-03,SP,Google Ads,basico
+C0869,2024-10-31,RJ ,Google Ads,BASICO
+C0870,2025-01-07,RJ ,Google Ads ,Básico 
+C0871,2025-06-30,GO,Google Ads,Básico
+C0872,2023-12-13,MG,Google Ads,Básico 
+C0873,2024-12-18,Minas Gerais,google ads,BASICO
+C0874,2024-05-23,São Paulo,Google Ads,Básico
+C0875,30/06/2024,GO,Google Ads,Básico
+C0876,2024-10-21,sp,Google Ads,Básico
+C0877,22/04/2024,SP ,Google Ads ,Básico
+C0878,2023-02-23,MG,Google Ads,Básico
+C0879,2023-04-13,sc,Google Ads,Básico
+C0880,2024-05-22,SP,google ads,Básico
+C0881,26/07/2024,MG,Google Ads ,Básico
+C0882,27/12/2024,SP,google ads,Básico 
+C0883,2024-07-28,Rio de Janeiro,Google Ads,Básico 
+C0884,29/07/2023,Paraná,Google Ads,Básico 
+C0885,15/01/2024,São Paulo,google ads,basico
+C0886,28/03/2024,SP,Google Ads,BASICO
+C0887,23/08/2025,sao paulo,Google Ads,basico
+C0888,20/06/2024,SP,Google Ads ,basico
+C0889,2024-09-26,mg,Google Ads,BASICO
+C0890,2024-12-30,ba,google ads,Básico
+C0891,11/01/2024,sc,Google Ads,Básico
+C0892,2025-08-05,RJ,Google Ads,Básico 
+C0893,2024-11-03,mg,google ads,basico
+C0894,16/04/2025,SP,Google Ads,basico
+C0895,12/01/2025,SP ,Google Ads,BASICO
+C0896,2024-09-13,BA,google ads,Básico
+C0897,02/03/2023,sao paulo,Google Ads,Básico 
+C0898,2024-08-08,São Paulo,Google Ads,Básico 
+C0899,04/06/2023,sao paulo,Google Ads ,Básico
+C0900,27/08/2024,SC,Google Ads,Básico
+C0901,2024-11-28,SP,Google Ads,BASICO
+C0902,2024-07-02,SP,Google Ads ,Básico 
+C0903,2023-11-21,SP ,Google Ads,Básico
+C0904,2023-03-29,RJ,Google Ads,Básico
+C0905,2024-10-30,SP ,google ads,basico
+C0906,25/11/2024,RJ,Google Ads,Básico
+C0907,30/04/2024,go,Google Ads,Básico
+C0908,12/12/2024,MG,Google Ads ,basico
+C0909,2025-02-10,Paraná,google ads,Básico 
+C0910,01/06/2024,SP,Google Ads,Básico
+C0911,2023-03-18,sp,Google Ads,BASICO
+C0912,07/05/2025,DF,Google Ads,Básico
+C0913,19/04/2024,pr,Google Ads ,BASICO
+C0914,31/10/2024,MG,google ads,Básico
+C0915,2025-06-15,sao paulo,Google Ads,Básico
+C0916,2024-01-11,sp,Google Ads,BASICO
+C0917,13/09/2024,RS,Google Ads,Básico
+C0918,2023-02-19,pr,Google Ads ,Básico 
+C0919,2025-05-21,pe,Google Ads ,Básico
+C0920,2023-03-29,RS,Google Ads,Básico
+C0921,29/06/2024,sao paulo,google ads,Básico
+C0922,01/01/2024,BA,Google Ads,Básico
+C0923,06/03/2023,SP ,Google Ads,basico
+C0924,2024-04-15,SP,google ads,Básico
+C0925,2025-07-08,rs,Google Ads,basico
+C0926,09/07/2023,SP,Google Ads,BASICO
+C0927,2023-11-05,RS,google ads,Básico
+C0928,2023-07-30,BA,Google Ads,Básico
+C0929,30/05/2023,sao paulo,google ads,BASICO
+C0930,07/09/2023,SC,Google Ads ,Básico
+C0931,28/07/2024,RJ,Google Ads,BASICO
+C0932,2025-02-11,BA,google ads,Básico
+C0933,2024-11-17,sc,Google Ads ,BASICO
+C0934,02/02/2025,mg,Google Ads,basico
+C0935,11/12/2024,Rio de Janeiro,Google Ads,Básico 
+C0936,2024-01-30,SP ,Google Ads,Básico
+C0937,2025-06-05,SP ,Google Ads ,Básico
+C0938,14/07/2023,SP,google ads,Básico
+C0939,26/11/2024,SP,google ads,Básico 
+C0940,17/05/2023,RS,Google Ads,Básico 
+C0941,28/01/2025,sao paulo,google ads,BASICO
+C0942,2023-04-24,Rio de Janeiro,google ads,Básico 
+C0943,2023-08-25,MG,google ads,BASICO
+C0944,2024-02-07,sao paulo,Google Ads,Básico
+C0945,2024-11-21,São Paulo,Google Ads,Básico 
+C0946,2023-03-16,Rio de Janeiro,google ads,Básico 
+C0947,2023-10-03,pr,Google Ads,Básico 
+C0948,14/12/2023,São Paulo,Google Ads,BASICO
+C0949,2024-12-26,PR,Google Ads ,basico
+C0950,2025-08-02,sp,Google Ads,basico
+C0951,2024-09-06,sao paulo,Google Ads ,basico
+C0952,2024-05-28,Pernambuco,Google Ads,Básico
+C0953,2023-12-17,DF,Google Ads,basico
+C0954,23/03/2025,SP,Google Ads ,Básico
+C0955,13/05/2023,RJ ,Google Ads ,Básico 
+C0956,03/06/2023,Santa Catarina,Google Ads ,Básico
+C0957,11/08/2023,SC,Google Ads,Básico
+C0958,2023-10-13,SP,Google Ads ,Básico 
+C0959,2024-04-14,SP ,google ads,Básico
+C0960,2025-07-19,PR,Google Ads,basico
+C0961,2025-01-27,SP,,Básico
+C0962,2025-03-28,RJ , ,Básico
+C0963,21/02/2025,RS,,basico
+C0964,20/06/2025,Bahia,,Básico
+C0965,2025-08-03,sp,,BASICO
+C0966,13/04/2025,SP,,Básico
+C0967,2025-08-17,RJ, ,BASICO
+C0968,2024-10-02,São Paulo, ,Básico
+C0969,2024-12-28,São Paulo, ,Básico
+C0970,20/06/2025,sp,,basico
+C0971,2025-04-19,rs, ,basico
+C0972,2024-11-25,RJ, ,Básico
+C0973,2024-10-10,MG,,Básico
+C0974,2024-01-31,sao paulo, ,Básico
+C0975,2023-08-20,sao paulo,,BASICO
+C0976,2024-10-08,sao paulo, ,BASICO
+C0977,2023-09-29,RS,,Básico
+C0978,16/08/2025,rs, ,Básico 
+C0979,2024-04-29,São Paulo,,Básico
+C0980,08/07/2024,RS,,basico
+C0981,2025-06-08,São Paulo,,Básico
+C0982,2023-11-18,MG, ,Básico
+C0983,24/04/2024,São Paulo,,basico
+C0984,20/06/2024,Rio Grande do Sul,,Básico
+C0985,16/10/2023,SP,,Básico
+C0986,24/03/2023,SP,,Básico 
+C0987,28/10/2023,Bahia,,BASICO
+C0988,18/05/2023,RJ,,BASICO
+C0989,2024-11-03,sp,,Básico 
+C0990,2023-02-07,sao paulo, ,BASICO
+C0991,28/11/2023,MG,,Básico
+C0992,20/05/2025,SP ,,Básico 
+C0993,25/07/2024,SP, ,basico
+C0994,30/10/2024,mg,,Básico 
+C0995,28/10/2024,BA, ,Básico 
+C0996,11/11/2023,SC,,Básico
+C0997,23/09/2024,Distrito Federal, ,Básico 
+C0998,2023-08-30,Distrito Federal,,Básico
+C0999,26/09/2024,São Paulo, ,BASICO
+C1000,2024-11-10,SP,,BASICO
+C1001,2025-01-08,RJ,organico/seo,Intermediário
+C1002,19/12/2024,df,Orgânico/SEO,Intermediário 
+C1003,29/11/2024,sao paulo,organico/seo,Intermediário
+C1004,2025-07-17,PR,Orgânico/SEO,Intermediário
+C1005,17/06/2025,São Paulo,organico/seo,Intermediário 
+C1006,2025-04-19,RS,Orgânico/SEO,intermediario
+C1007,2024-08-21,sp,Orgânico/SEO,Intermediário
+C1008,2025-02-05,DF,Orgânico/SEO,Intermediário 
+C1009,2025-02-03,Minas Gerais,Orgânico/SEO,Intermediário
+C1010,10/01/2025,Goiás,organico/seo,intermediario
+C1011,2025-09-14,Rio de Janeiro,Orgânico/SEO ,Intermediário
+C1012,04/06/2025,MG,organico/seo,Intermediário 
+C1013,2024-10-25,rs,organico/seo,Intermediário
+C1014,2025-06-29,MG,Orgânico/SEO ,intermediario
+C1015,08/12/2024,pr,Orgânico/SEO,Intermediário
+C1016,01/05/2025,Pernambuco,Orgânico/SEO,Intermediário
+C1017,2025-09-27,SP,Orgânico/SEO,intermediario
+C1018,16/05/2025,SP ,Orgânico/SEO ,Intermediário
+C1019,2025-01-05,sp,Orgânico/SEO ,Intermediário
+C1020,2025-03-23,MG,Orgânico/SEO ,Intermediário
+C1021,02/10/2024,MG,Orgânico/SEO,Intermediário
+C1022,27/08/2025,sao paulo,Orgânico/SEO,Intermediário 
+C1023,14/01/2025,RJ,Orgânico/SEO ,Intermediário
+C1024,29/04/2025,pr,Orgânico/SEO ,Intermediário
+C1025,22/12/2024,PE,Orgânico/SEO,Intermediário 
+C1026,2025-06-27,RJ,Orgânico/SEO ,Intermediário
+C1027,2025-02-26,RJ,organico/seo,Intermediário 
+C1028,2025-04-06,ba,Orgânico/SEO ,Intermediário
+C1029,25/06/2025,RJ,Orgânico/SEO,Intermediário
+C1030,2025-06-22,rj,organico/seo,Intermediário
+C1031,2025-07-30,Minas Gerais,Orgânico/SEO,Intermediário
+C1032,2025-06-09,Rio de Janeiro,Orgânico/SEO ,Intermediário
+C1033,2025-04-24,MG,Orgânico/SEO,Intermediário 
+C1034,2025-03-18,MG,Orgânico/SEO ,Intermediário
+C1035,2025-06-18,sao paulo,organico/seo,Intermediário
+C1036,18/06/2025,sc,organico/seo,Intermediário
+C1037,26/02/2025,Rio de Janeiro,organico/seo,Intermediário
+C1038,02/02/2025,rj,Orgânico/SEO ,Intermediário
+C1039,2025-02-03,SP,Orgânico/SEO,Intermediário
+C1040,2025-04-03,Rio de Janeiro,Orgânico/SEO,Intermediário 
+C1041,2025-05-10,SP,Orgânico/SEO ,Intermediário
+C1042,16/02/2025,RJ,Orgânico/SEO,Intermediário
+C1043,2025-08-30,São Paulo,Orgânico/SEO,Intermediário 
+C1044,2025-04-23,mg,organico/seo,intermediario
+C1045,04/06/2025,MG,Orgânico/SEO ,Intermediário
+C1046,2025-07-10,sao paulo,organico/seo,Intermediário 
+C1047,10/02/2025,sao paulo,organico/seo,Intermediário
+C1048,2025-04-18,SC,Orgânico/SEO,Intermediário 
+C1049,2025-06-27,RS,Orgânico/SEO,intermediario
+C1050,05/08/2025,SP ,organico/seo,Intermediário 
+C1051,22/05/2023,SP,organico/seo,Intermediário
+C1052,25/01/2024,mg,Orgânico/SEO ,Intermediário
+C1053,2024-09-04,pe,Orgânico/SEO,Intermediário 
+C1054,2024-02-14,RJ,organico/seo,Intermediário 
+C1055,07/11/2024,BA,Orgânico/SEO ,Intermediário
+C1056,2025-06-07,MG,organico/seo,Intermediário
+C1057,19/12/2023,SP,Orgânico/SEO,Intermediário
+C1058,13/07/2025,MG,Orgânico/SEO ,Intermediário
+C1059,02/07/2025,BA,organico/seo,Intermediário 
+C1060,31/07/2025,df,Orgânico/SEO,intermediario
+C1061,2023-07-06,sp,organico/seo,Intermediário
+C1062,2024-01-19,sc,Orgânico/SEO ,Intermediário
+C1063,2023-08-20,mg,Orgânico/SEO ,Intermediário
+C1064,2023-08-17,MG,organico/seo,intermediario
+C1065,17/06/2023,rs,Orgânico/SEO,intermediario
+C1066,30/05/2024,RJ,organico/seo,intermediario
+C1067,2023-07-18,Minas Gerais,organico/seo,Intermediário
+C1068,22/01/2024,DF,Orgânico/SEO,intermediario
+C1069,2025-09-30,mg,Orgânico/SEO,Intermediário
+C1070,2025-07-04,Rio de Janeiro,Orgânico/SEO,Intermediário
+C1071,21/08/2025,RJ ,Orgânico/SEO,intermediario
+C1072,2023-06-02,SP,Orgânico/SEO,Intermediário
+C1073,2024-12-15,RJ,Orgânico/SEO,intermediario
+C1074,21/11/2024,MG,Orgânico/SEO ,Intermediário 
+C1075,2023-08-28,São Paulo,Orgânico/SEO,intermediario
+C1076,24/07/2025,BA,Orgânico/SEO,Intermediário
+C1077,28/04/2024,sao paulo,organico/seo,Intermediário
+C1078,26/09/2025,São Paulo,Orgânico/SEO,intermediario
+C1079,11/08/2023,Rio de Janeiro,Orgânico/SEO,intermediario
+C1080,2024-12-06,SC,organico/seo,Intermediário 
+C1081,2023-08-26,sao paulo,Orgânico/SEO ,Intermediário 
+C1082,01/09/2025,PR,organico/seo,intermediario
+C1083,28/10/2024,sp,Orgânico/SEO ,Intermediário 
+C1084,2023-07-08,pr,Orgânico/SEO,Intermediário
+C1085,2023-11-10,sp,Orgânico/SEO,intermediario
+C1086,19/03/2024,sao paulo,Orgânico/SEO ,Intermediário
+C1087,2023-05-12,RJ,Orgânico/SEO,intermediario
+C1088,2023-05-08,Rio de Janeiro,Orgânico/SEO ,intermediario
+C1089,10/08/2025,SP,Orgânico/SEO,intermediario
+C1090,2025-09-30,PE,Orgânico/SEO,intermediario
+C1091,25/08/2024,PR,organico/seo,Intermediário 
+C1092,21/07/2025,sao paulo,Orgânico/SEO ,intermediario
+C1093,2024-12-10,SP,organico/seo,Intermediário
+C1094,26/05/2023,sao paulo,Orgânico/SEO ,intermediario
+C1095,2025-02-02,SP,Orgânico/SEO,Intermediário
+C1096,2023-05-17,sao paulo,Orgânico/SEO ,intermediario
+C1097,2025-05-04,RJ,organico/seo,Intermediário
+C1098,2024-03-26,mg,Orgânico/SEO ,Intermediário 
+C1099,2023-09-05,Rio de Janeiro,Orgânico/SEO,Intermediário 
+C1100,2023-12-19,SP,Orgânico/SEO,intermediario
+C1101,05/01/2025,sao paulo,Orgânico/SEO,Intermediário 
+C1102,01/06/2025,rj,Orgânico/SEO ,Intermediário 
+C1103,25/09/2024,MG,Orgânico/SEO,Intermediário
+C1104,2023-09-22,Minas Gerais,organico/seo,Intermediário
+C1105,2025-07-19,sao paulo,organico/seo,Intermediário 
+C1106,11/04/2025,GO,Orgânico/SEO,Intermediário
+C1107,03/05/2024,RJ ,Orgânico/SEO ,intermediario
+C1108,2024-09-11,Minas Gerais,organico/seo,Intermediário 
+C1109,2025-09-14,BA,Orgânico/SEO,Intermediário 
+C1110,04/04/2024,mg,Orgânico/SEO,Intermediário 
+C1111,24/05/2023,sao paulo,Orgânico/SEO,Intermediário 
+C1112,09/09/2023,SP,Orgânico/SEO,Intermediário
+C1113,22/10/2024,SP,Orgânico/SEO,Intermediário
+C1114,2025-10-14,sao paulo,organico/seo,Intermediário 
+C1115,24/02/2025,BA,organico/seo,Intermediário
+C1116,2024-11-07,MG,Orgânico/SEO,Intermediário
+C1117,2024-02-15,SP,Orgânico/SEO,Intermediário
+C1118,30/05/2024,Bahia,organico/seo,Intermediário
+C1119,2023-06-04,pr,Orgânico/SEO ,intermediario
+C1120,2024-03-30,RS,Orgânico/SEO ,Intermediário 
+C1121,2024-11-12,sp,organico/seo,intermediario
+C1122,24/07/2025,sp,organico/seo,intermediario
+C1123,2025-08-08,SP,organico/seo,Intermediário
+C1124,2025-05-09,MG,Orgânico/SEO,intermediario
+C1125,20/05/2023,São Paulo,Orgânico/SEO,intermediario
+C1126,2025-04-30,PE,organico/seo,Intermediário
+C1127,2023-11-13,SP ,organico/seo,Intermediário
+C1128,05/11/2024,rs,Orgânico/SEO,Intermediário
+C1129,2025-08-29,Goiás,Orgânico/SEO,Intermediário
+C1130,2025-07-08,sp,Orgânico/SEO,intermediario
+C1131,2024-12-18,SP,Orgânico/SEO,Intermediário 
+C1132,2024-01-25,sao paulo,Orgânico/SEO ,Intermediário
+C1133,11/08/2024,Minas Gerais,Orgânico/SEO,intermediario
+C1134,2025-01-23,MG,organico/seo,intermediario
+C1135,2024-08-05,RJ,Orgânico/SEO,Intermediário 
+C1136,29/04/2024,SP ,organico/seo,Intermediário
+C1137,27/04/2024,SP ,Orgânico/SEO,Intermediário
+C1138,21/10/2024,SP ,Orgânico/SEO,Intermediário 
+C1139,2023-06-02,RJ,organico/seo,Intermediário
+C1140,15/10/2025,SP,Orgânico/SEO ,Intermediário
+C1141,31/07/2023,RJ ,Orgânico/SEO ,Intermediário
+C1142,2025-10-03,Paraná,Orgânico/SEO ,Intermediário
+C1143,2023-06-01,RJ,Orgânico/SEO ,Intermediário
+C1144,2024-08-04,PE,organico/seo,Intermediário
+C1145,2024-05-10,sp,organico/seo,intermediario
+C1146,2024-09-28,RS,Orgânico/SEO,Intermediário
+C1147,2024-05-25,Minas Gerais,Orgânico/SEO ,intermediario
+C1148,2025-07-16,Goiás,Orgânico/SEO,Intermediário
+C1149,2023-05-15,pr,Orgânico/SEO,Intermediário
+C1150,04/10/2025,SC,Orgânico/SEO ,Intermediário 
+C1151,2025-01-10,sp,Orgânico/SEO ,Intermediário
+C1152,2025-03-31,GO,Orgânico/SEO,Intermediário
+C1153,2023-09-03,São Paulo,Orgânico/SEO,intermediario
+C1154,2023-06-28,MG,Orgânico/SEO ,Intermediário
+C1155,22/04/2024,rj,organico/seo,Intermediário 
+C1156,2024-02-15,Distrito Federal,Orgânico/SEO ,Intermediário
+C1157,2025-04-04,SC,Orgânico/SEO,Intermediário
+C1158,2025-07-15,SP ,Orgânico/SEO ,Intermediário
+C1159,2024-05-19,PR,organico/seo,intermediario
+C1160,2025-03-22,RS,organico/seo,Intermediário
+C1161,2023-06-23,rj,organico/seo,Intermediário
+C1162,2025-02-27,São Paulo,Orgânico/SEO,Intermediário
+C1163,2023-07-29,BA,Orgânico/SEO ,intermediario
+C1164,22/12/2024,MG,organico/seo,Intermediário
+C1165,2024-04-08,MG,Orgânico/SEO,intermediario
+C1166,2024-05-08,Minas Gerais,Orgânico/SEO,Intermediário 
+C1167,2024-01-04,MG,Orgânico/SEO ,intermediario
+C1168,2024-04-27,PE,Orgânico/SEO,Intermediário 
+C1169,2025-06-25,sp,Orgânico/SEO,Intermediário
+C1170,2025-04-28,Goiás,Orgânico/SEO ,Intermediário
+C1171,2024-03-02,SP,Orgânico/SEO,Intermediário
+C1172,2024-01-20,SP ,Orgânico/SEO ,intermediario
+C1173,01/08/2024,MG,Orgânico/SEO,Intermediário 
+C1174,2025-01-06,Minas Gerais,Orgânico/SEO ,Intermediário
+C1175,2023-10-12,RJ,Orgânico/SEO,Intermediário
+C1176,2025-02-12,BA,Orgânico/SEO ,intermediario
+C1177,31/08/2025,sao paulo,organico/seo,Intermediário
+C1178,2025-05-30,MG,Orgânico/SEO ,Intermediário 
+C1179,05/09/2024,RJ,Orgânico/SEO,Intermediário
+C1180,12/02/2024,SP,Orgânico/SEO,intermediario
+C1181,16/02/2024,PR,organico/seo,Intermediário 
+C1182,26/02/2025,SC,organico/seo,intermediario
+C1183,13/06/2024,MG,Orgânico/SEO ,Intermediário
+C1184,2023-08-04,São Paulo,Orgânico/SEO ,Intermediário
+C1185,2024-12-30,GO,organico/seo,Intermediário
+C1186,2023-09-02,RJ,Orgânico/SEO ,Intermediário
+C1187,2025-10-05,SP ,organico/seo,Intermediário
+C1188,2024-05-10,Rio Grande do Sul,Orgânico/SEO,Intermediário
+C1189,2024-03-03,Rio Grande do Sul,Orgânico/SEO,Intermediário
+C1190,2023-06-19,SP,Orgânico/SEO,intermediario
+C1191,2023-09-28,RS,Orgânico/SEO,intermediario
+C1192,30/08/2025,Rio de Janeiro,Orgânico/SEO,Intermediário 
+C1193,2024-08-26,SP,Orgânico/SEO,intermediario
+C1194,2025-07-20,SP ,organico/seo,Intermediário
+C1195,07/09/2025,RS,Orgânico/SEO,Intermediário
+C1196,14/06/2023,MG,Orgânico/SEO ,Intermediário
+C1197,2024-04-07,mg,Orgânico/SEO,Intermediário
+C1198,2025-05-24,SP,Orgânico/SEO,intermediario
+C1199,2024-07-20,RJ,organico/seo,Intermediário 
+C1200,2024-07-31,SP ,Orgânico/SEO,Intermediário
+C1201,25/09/2024,PR,organico/seo,intermediario
+C1202,21/01/2025,PR,Orgânico/SEO,Intermediário
+C1203,2025-08-22,São Paulo,Orgânico/SEO ,Intermediário 
+C1204,07/07/2025,RS,Orgânico/SEO,Intermediário
+C1205,2024-11-13,rj,Orgânico/SEO ,Intermediário
+C1206,01/10/2024,DF,Orgânico/SEO,Intermediário 
+C1207,20/03/2024,SP,organico/seo,Intermediário
+C1208,2023-08-13,PR,Orgânico/SEO,Intermediário 
+C1209,2025-01-28,SP,Orgânico/SEO ,Intermediário
+C1210,03/05/2023,Rio Grande do Sul,Orgânico/SEO,Intermediário 
+C1211,2025-01-18,sc,Orgânico/SEO,Intermediário
+C1212,21/07/2024,RS,Orgânico/SEO ,Intermediário
+C1213,2025-04-07,MG,Orgânico/SEO ,Intermediário
+C1214,2025-09-01,SP,organico/seo,Intermediário 
+C1215,2024-09-09,SC,Orgânico/SEO,Intermediário
+C1216,2024-09-27,RS,Orgânico/SEO,Intermediário 
+C1217,12/07/2024,Pernambuco,Orgânico/SEO,Intermediário 
+C1218,2024-03-31,sao paulo,Orgânico/SEO,Intermediário
+C1219,19/07/2023,RJ,Orgânico/SEO ,Intermediário
+C1220,28/05/2023,rj,organico/seo,intermediario
+C1221,09/02/2025,rj,Orgânico/SEO ,Intermediário
+C1222,2025-08-01,DF,Orgânico/SEO,Intermediário
+C1223,2023-06-18,mg,Orgânico/SEO,Intermediário
+C1224,19/02/2024,go,Orgânico/SEO,Intermediário 
+C1225,2024-10-29,Rio de Janeiro,organico/seo,Intermediário 
+C1226,2025-01-24,MG,organico/seo,intermediario
+C1227,20/02/2025,sao paulo,Orgânico/SEO ,Intermediário 
+C1228,2025-01-14,rs,Orgânico/SEO ,Intermediário 
+C1229,2023-07-15,RJ,Orgânico/SEO,Intermediário
+C1230,2023-12-15,sc,Orgânico/SEO,intermediario
+C1231,2024-06-26,Distrito Federal,Orgânico/SEO ,Intermediário 
+C1232,2023-06-27,SP,Orgânico/SEO,Intermediário
+C1233,2024-03-04,SP,Orgânico/SEO,Intermediário
+C1234,2024-04-11,Rio Grande do Sul,Orgânico/SEO,Intermediário
+C1235,2025-09-27,SP,Orgânico/SEO ,intermediario
+C1236,10/02/2024,SC,Orgânico/SEO ,Intermediário
+C1237,2025-09-21,SP ,Orgânico/SEO,Intermediário 
+C1238,2025-01-20,sao paulo,organico/seo,Intermediário
+C1239,2025-01-13,SP,organico/seo,Intermediário 
+C1240,2025-05-07,São Paulo,Orgânico/SEO,Intermediário
+C1241,2025-05-28,sao paulo,Orgânico/SEO ,Intermediário
+C1242,17/11/2023,MG,Orgânico/SEO,Intermediário 
+C1243,2024-05-13,mg,Orgânico/SEO,Intermediário 
+C1244,2024-08-18,sao paulo,Orgânico/SEO,Intermediário
+C1245,2025-09-26,mg,Orgânico/SEO ,intermediario
+C1246,2023-06-06,df,Orgânico/SEO,Intermediário
+C1247,03/07/2024,SP,Orgânico/SEO,Intermediário
+C1248,09/11/2023,sao paulo,organico/seo,Intermediário
+C1249,2023-11-03,RJ,Orgânico/SEO,Intermediário 
+C1250,2025-03-16,ba,Orgânico/SEO,Intermediário 
+C1251,2023-10-29,Distrito Federal,organico/seo,Intermediário 
+C1252,14/04/2025,SP,Orgânico/SEO ,Intermediário
+C1253,11/10/2025,PE,Orgânico/SEO,intermediario
+C1254,2025-03-29,MG,organico/seo,Intermediário
+C1255,2023-09-30,sp,Orgânico/SEO ,Intermediário 
+C1256,06/09/2023,rj,Orgânico/SEO,Intermediário
+C1257,2024-05-28,SP,organico/seo,intermediario
+C1258,2024-09-07,São Paulo,Orgânico/SEO ,Intermediário 
+C1259,2025-03-31,BA,Orgânico/SEO ,Intermediário 
+C1260,15/05/2024,rj,Orgânico/SEO,Intermediário 
+C1261,2023-09-28,GO,organico/seo,intermediario
+C1262,2025-10-09,Bahia,organico/seo,Intermediário 
+C1263,2025-07-23,PR,Orgânico/SEO ,intermediario
+C1264,2024-12-09,Rio Grande do Sul,Orgânico/SEO,intermediario
+C1265,2025-01-15,Pernambuco,organico/seo,Intermediário
+C1266,2025-08-19,SP ,Orgânico/SEO,intermediario
+C1267,2024-07-01,GO,Orgânico/SEO,Intermediário
+C1268,2023-09-08,rs,Orgânico/SEO,Intermediário
+C1269,27/10/2024,go,Orgânico/SEO,Intermediário
+C1270,09/06/2024,pr,organico/seo,Intermediário
+C1271,2025-04-19,São Paulo,Orgânico/SEO,Intermediário 
+C1272,25/03/2025,sp,organico/seo,intermediario
+C1273,2024-06-28,Paraná,Orgânico/SEO ,Intermediário
+C1274,2024-03-27,SP ,Orgânico/SEO,Intermediário
+C1275,2024-05-14,RS,Orgânico/SEO ,Intermediário
+C1276,2024-11-20,SP,Orgânico/SEO,Intermediário 
+C1277,2024-11-24,sao paulo,Orgânico/SEO,Intermediário
+C1278,03/08/2024,SP,Orgânico/SEO,Intermediário
+C1279,21/08/2024,SP,Orgânico/SEO,Intermediário 
+C1280,2025-10-09,RJ ,Orgânico/SEO ,intermediario
+C1281,2023-12-15,Paraná,Orgânico/SEO,Intermediário 
+C1282,2023-10-04,MG,Orgânico/SEO ,Intermediário
+C1283,19/04/2025,Minas Gerais,organico/seo,Intermediário
+C1284,2025-08-19,Minas Gerais,Orgânico/SEO,Intermediário
+C1285,2024-10-29,Bahia,Orgânico/SEO,intermediario
+C1286,2024-04-26,SP,organico/seo,Intermediário 
+C1287,09/03/2024,SP,Orgânico/SEO ,intermediario
+C1288,2024-06-25,rj,Orgânico/SEO,Intermediário 
+C1289,2023-06-17,DF,Orgânico/SEO,Intermediário
+C1290,2024-08-18,sao paulo,Orgânico/SEO,Intermediário 
+C1291,29/12/2023,Minas Gerais,organico/seo,Intermediário
+C1292,25/12/2023,RJ ,Orgânico/SEO ,Intermediário
+C1293,16/09/2024,São Paulo,Orgânico/SEO ,Intermediário
+C1294,2025-09-14,SP ,organico/seo,Intermediário
+C1295,2023-11-02,sp,Orgânico/SEO,Intermediário
+C1296,2025-07-29,SP,Orgânico/SEO,Intermediário
+C1297,10/08/2024,SC,Orgânico/SEO ,Intermediário
+C1298,22/09/2025,SP,Orgânico/SEO,Intermediário
+C1299,2024-04-08,RJ,organico/seo,Intermediário
+C1300,14/10/2025,sp,organico/seo,Intermediário
+C1301,2024-12-14,São Paulo,Orgânico/SEO ,Intermediário 
+C1302,23/12/2024,Rio de Janeiro,Orgânico/SEO,Intermediário 
+C1303,2024-09-18,sp,Orgânico/SEO ,intermediario
+C1304,2024-06-10,Goiás,organico/seo,Intermediário
+C1305,15/08/2024,RJ ,organico/seo,Intermediário
+C1306,2025-06-04,SP,Orgânico/SEO,Intermediário 
+C1307,2025-04-13,pr,organico/seo,Intermediário
+C1308,2023-05-22,mg,Orgânico/SEO ,Intermediário
+C1309,15/01/2025,SP ,Orgânico/SEO ,Intermediário
+C1310,2025-05-20,sao paulo,Orgânico/SEO,Intermediário 
+C1311,14/06/2025,RS,INDICAÇÃO,Intermediário
+C1312,2024-12-07,SP,INDICAÇÃO,Intermediário
+C1313,2024-09-26,São Paulo,indicacao,Intermediário
+C1314,2024-10-25,GO,Indicação,Intermediário
+C1315,29/07/2025,sao paulo,Indicação,Intermediário
+C1316,10/06/2025,rs,indicacao,Intermediário 
+C1317,2024-11-03,rj,Indicação,Intermediário
+C1318,2025-06-09,sao paulo,indicacao,Intermediário
+C1319,15/11/2024,rj,INDICAÇÃO,intermediario
+C1320,2025-10-10,São Paulo,indicacao,Intermediário
+C1321,2025-06-29,DF,Indicação,Intermediário 
+C1322,21/11/2024,Rio Grande do Sul,Indicação,Intermediário 
+C1323,02/01/2025,PE,INDICAÇÃO,Intermediário
+C1324,2025-09-26,SP,INDICAÇÃO,Intermediário
+C1325,2025-01-18,pr,indicacao,Intermediário
+C1326,2024-10-04,PE,Indicação,Intermediário 
+C1327,14/10/2025,MG,INDICAÇÃO,Intermediário
+C1328,10/10/2025,São Paulo,indicacao,Intermediário
+C1329,14/10/2025,SP ,Indicação,Intermediário
+C1330,12/06/2025,RJ,Indicação,Intermediário
+C1331,24/06/2025,mg,Indicação,Intermediário
+C1332,31/03/2024,Rio Grande do Sul,INDICAÇÃO,Intermediário
+C1333,2025-05-06,rs,INDICAÇÃO,Intermediário
+C1334,2025-02-24,Minas Gerais,indicacao,intermediario
+C1335,23/10/2025,rj,indicacao,Intermediário 
+C1336,2024-07-30,SP,indicacao,Intermediário 
+C1337,2025-06-10,df,indicacao,intermediario
+C1338,08/10/2024,mg,indicacao,Intermediário
+C1339,2024-10-02,rj,INDICAÇÃO,Intermediário 
+C1340,2025-02-05,SP,INDICAÇÃO,Intermediário 
+C1341,16/09/2024,ba,Indicação,intermediario
+C1342,28/02/2025,Minas Gerais,Indicação,intermediario
+C1343,21/07/2024,GO,Indicação,Intermediário 
+C1344,2024-02-26,sp,indicacao,Intermediário
+C1345,2024-12-26,RJ,Indicação,Intermediário
+C1346,2024-12-18,SP,Indicação,intermediario
+C1347,2024-04-01,Paraná,indicacao,Intermediário
+C1348,30/04/2024,Minas Gerais,indicacao,Intermediário 
+C1349,2024-03-27,SP,INDICAÇÃO,intermediario
+C1350,2023-06-10,São Paulo,Indicação,Intermediário
+C1351,29/05/2023,SP,indicacao,Intermediário 
+C1352,14/07/2023,São Paulo,Indicação,Intermediário
+C1353,2024-05-16,RJ ,indicacao,Intermediário 
+C1354,2024-08-02,São Paulo,Indicação,intermediario
+C1355,2024-05-02,sp,indicacao,Intermediário
+C1356,06/09/2025,PR,Indicação,intermediario
+C1357,19/11/2023,Rio Grande do Sul,Indicação,Intermediário 
+C1358,2024-04-18,SP ,Indicação,Intermediário
+C1359,09/12/2023,SP,Indicação,intermediario
+C1360,25/01/2024,rs,indicacao,intermediario
+C1361,07/10/2024,SC,INDICAÇÃO,Intermediário
+C1362,2024-02-03,SP,Indicação,Intermediário
+C1363,2024-02-10,mg,Indicação,Intermediário
+C1364,2024-12-24,São Paulo,Indicação,Intermediário
+C1365,17/05/2025,rj,indicacao,intermediario
+C1366,2023-11-08,sao paulo,INDICAÇÃO,intermediario
+C1367,09/08/2023,RJ ,indicacao,intermediario
+C1368,2023-12-02,SC,Indicação,Intermediário
+C1369,2024-10-01,Rio de Janeiro,indicacao,Intermediário 
+C1370,10/09/2025,RS,Indicação,Intermediário
+C1371,2023-09-22,sp,INDICAÇÃO,Intermediário 
+C1372,2023-06-08,RJ,Indicação,Intermediário
+C1373,2024-08-18,sao paulo,INDICAÇÃO,intermediario
+C1374,2025-10-08,PR,indicacao,intermediario
+C1375,2024-09-09,rj,INDICAÇÃO,Intermediário
+C1376,10/08/2025,RS,indicacao,Intermediário
+C1377,29/11/2024,MG,Indicação,Intermediário
+C1378,29/05/2023,MG,indicacao,Intermediário
+C1379,2024-05-19,DF,Indicação,intermediario
+C1380,2025-03-24,PR,Indicação,intermediario
+C1381,2024-08-01,SP,indicacao,Intermediário
+C1382,2023-10-23,GO,Indicação,Intermediário
+C1383,10/10/2023,sc,INDICAÇÃO,intermediario
+C1384,2024-12-18,sc,Indicação,intermediario
+C1385,2024-06-20,SP ,Indicação,Intermediário
+C1386,2024-09-28,Rio Grande do Sul,Indicação,intermediario
+C1387,2024-03-31,sao paulo,indicacao,Intermediário
+C1388,2024-03-01,sp,Indicação,Intermediário
+C1389,2024-12-20,df,indicacao,Intermediário
+C1390,2023-05-07,RJ,INDICAÇÃO,Intermediário
+C1391,26/05/2024,RS,indicacao,Intermediário 
+C1392,2024-03-29,Rio de Janeiro,Indicação,Intermediário 
+C1393,2025-04-01,mg,INDICAÇÃO,intermediario
+C1394,2025-02-14,RJ,Indicação,Intermediário
+C1395,2024-05-18,sp,INDICAÇÃO,Intermediário
+C1396,2023-12-23,SP,indicacao,Intermediário
+C1397,29/11/2023,mg,Indicação,Intermediário
+C1398,2023-11-07,rs,Indicação,Intermediário
+C1399,2024-01-02,PR,Indicação,Intermediário
+C1400,2025-03-15,Santa Catarina,indicacao,Intermediário 
+C1401,10/06/2023,sp,Indicação,Intermediário 
+C1402,2023-05-24,RS,Indicação,Intermediário
+C1403,28/08/2024,sp,INDICAÇÃO,Intermediário
+C1404,2023-11-18,RJ ,INDICAÇÃO,Intermediário
+C1405,2025-05-17,DF,Indicação,Intermediário
+C1406,07/03/2025,MG,indicacao,intermediario
+C1407,2025-03-23,pr,indicacao,Intermediário
+C1408,2024-06-15,RJ,Indicação,intermediario
+C1409,2024-05-29,MG,Indicação,Intermediário
+C1410,2024-05-18,São Paulo,Indicação,intermediario
+C1411,24/10/2023,RJ,indicacao,Intermediário
+C1412,2024-09-22,Goiás,indicacao,Intermediário
+C1413,2025-06-16,PR,Indicação,Intermediário 
+C1414,17/12/2023,São Paulo,INDICAÇÃO,Intermediário
+C1415,21/06/2023,sp,Indicação,intermediario
+C1416,2024-09-20,PR,indicacao,intermediario
+C1417,2024-04-24,MG,indicacao,Intermediário
+C1418,2025-04-17,PE,Indicação,Intermediário
+C1419,2025-06-09,SP,Indicação,Intermediário
+C1420,2025-09-02,SP,Indicação,Intermediário 
+C1421,18/04/2024,pr,Indicação,Intermediário
+C1422,20/07/2025,pr,indicacao,intermediario
+C1423,2023-08-15,sp,INDICAÇÃO,Intermediário
+C1424,2024-03-31,SP,Indicação,Intermediário
+C1425,26/12/2023,MG,Indicação,Intermediário
+C1426,08/08/2025,Paraná,Indicação,Intermediário
+C1427,2024-10-22,sao paulo,INDICAÇÃO,Intermediário
+C1428,2024-03-25,MG,INDICAÇÃO,Intermediário
+C1429,2023-09-14,SP,INDICAÇÃO,Intermediário
+C1430,2025-04-04,sp,INDICAÇÃO,Intermediário 
+C1431,2024-12-10,RS,Indicação,Intermediário
+C1432,2025-06-06,Rio de Janeiro,Indicação,Intermediário
+C1433,2024-05-29,MG,Indicação,Intermediário
+C1434,2023-09-12,sc,indicacao,Intermediário 
+C1435,25/02/2024,GO,Indicação,Intermediário 
+C1436,2024-11-09,SP,INDICAÇÃO,Intermediário
+C1437,03/12/2023,RS,indicacao,intermediario
+C1438,2023-07-03,pe,indicacao,Intermediário
+C1439,2025-05-10,SP ,Indicação,Intermediário
+C1440,20/08/2024,SP ,indicacao,intermediario
+C1441,22/04/2024,MG,Indicação,intermediario
+C1442,2024-09-09,São Paulo,indicacao,Intermediário
+C1443,2025-02-23,BA,indicacao,Intermediário
+C1444,2023-05-02,PR,Indicação,Intermediário
+C1445,2024-05-31,SP ,INDICAÇÃO,Intermediário
+C1446,2023-12-15,PR,Indicação,Intermediário
+C1447,2023-07-22,rj,indicacao,intermediario
+C1448,2023-06-02,Distrito Federal,Indicação,Intermediário
+C1449,31/05/2024,Paraná,Indicação,Intermediário
+C1450,2024-09-01,MG,INDICAÇÃO,intermediario
+C1451,2024-07-30,PR,indicacao,intermediario
+C1452,2025-04-04,sp,Indicação,intermediario
+C1453,16/06/2024,Rio de Janeiro,indicacao,Intermediário
+C1454,12/10/2024,pr,indicacao,Intermediário
+C1455,2025-05-04,RJ ,INDICAÇÃO,Intermediário
+C1456,2024-12-12,São Paulo,Indicação,intermediario
+C1457,28/07/2025,RJ ,indicacao,intermediario
+C1458,16/11/2023,sc,INDICAÇÃO,Intermediário 
+C1459,2025-04-08,PR,indicacao,intermediario
+C1460,17/01/2025,MG,indicacao,Intermediário 
+C1461,2024-10-06,sc,indicacao,Intermediário 
+C1462,2023-05-04,Rio Grande do Sul,INDICAÇÃO,Intermediário
+C1463,2024-08-30,SP,Indicação,Intermediário
+C1464,2025-06-11,SP,INDICAÇÃO,Intermediário
+C1465,2024-12-01,mg,indicacao,Intermediário 
+C1466,2023-05-05,São Paulo,indicacao,Intermediário
+C1467,2024-01-15,RJ,INDICAÇÃO,Intermediário
+C1468,24/09/2024,mg,Indicação,Intermediário
+C1469,30/04/2025,sp,INDICAÇÃO,Intermediário 
+C1470,04/06/2024,SP,INDICAÇÃO,Intermediário
+C1471,2025-06-10,SP,Indicação,Intermediário
+C1472,2025-04-16,pr,indicacao,intermediario
+C1473,27/12/2023,SP,Indicação,Intermediário 
+C1474,23/10/2023,SP,Indicação,intermediario
+C1475,2025-07-21,Bahia,Indicação,Intermediário 
+C1476,12/10/2024,SP,Indicação,intermediario
+C1477,2025-06-02,sp,INDICAÇÃO,Intermediário
+C1478,07/08/2025,MG,Indicação,Intermediário
+C1479,2024-05-17,sao paulo,indicacao,Intermediário
+C1480,11/06/2023,SP ,Indicação,Intermediário 
+C1481,2025-07-27,SP,INDICAÇÃO,intermediario
+C1482,07/10/2024,SP,Indicação,Intermediário 
+C1483,2023-08-17,mg,Indicação,Intermediário
+C1484,2024-08-19,São Paulo,indicacao,Intermediário
+C1485,2023-05-26,RJ,indicacao,Intermediário
+C1486,2024-01-16,MG,indicacao,intermediario
+C1487,2024-03-09,PR,Indicação,Intermediário 
+C1488,2024-06-12,DF,indicacao,intermediario
+C1489,20/09/2024,Minas Gerais,indicacao,Intermediário 
+C1490,2025-05-25,SP ,INDICAÇÃO,Intermediário 
+C1491,12/03/2024,PR,INDICAÇÃO,Intermediário 
+C1492,2025-02-20,Minas Gerais,INDICAÇÃO,Intermediário
+C1493,25/08/2025,SP,INDICAÇÃO,Intermediário 
+C1494,04/03/2025,Minas Gerais,Indicação,Intermediário 
+C1495,2023-12-16,SP ,Indicação,intermediario
+C1496,2024-12-30,RJ,indicacao,Intermediário
+C1497,2024-01-09,RS,INDICAÇÃO,intermediario
+C1498,2024-07-04,SP,Indicação,intermediario
+C1499,2024-11-22,SP ,INDICAÇÃO,intermediario
+C1500,2024-01-19,sao paulo,Indicação,Intermediário
+C1501,2023-05-04,SP,INDICAÇÃO,Intermediário
+C1502,2025-05-23,Paraná,Indicação,intermediario
+C1503,2025-02-13,PR,Indicação,Intermediário
+C1504,2023-08-19,SP,INDICAÇÃO,intermediario
+C1505,04/04/2024,sc,Indicação,intermediario
+C1506,2023-12-22,sp,INDICAÇÃO,intermediario
+C1507,2025-09-26,RJ,Indicação,Intermediário 
+C1508,2025-08-25,MG,INDICAÇÃO,Intermediário
+C1509,12/01/2025,Rio de Janeiro,INDICAÇÃO,Intermediário
+C1510,2024-05-31,GO,INDICAÇÃO,Intermediário
+C1511,2023-06-16,SP ,Indicação,Intermediário
+C1512,09/12/2023,MG,Indicação,Intermediário
+C1513,2023-07-23,SP,INDICAÇÃO,Intermediário 
+C1514,2025-04-10,mg,Indicação,Intermediário 
+C1515,19/07/2023,São Paulo,INDICAÇÃO,Intermediário
+C1516,2024-12-30,Paraná,Indicação,intermediario
+C1517,2025-09-04,MG,Indicação,intermediario
+C1518,2024-02-02,PR,INDICAÇÃO,Intermediário
+C1519,2025-01-05,São Paulo,Indicação,intermediario
+C1520,2025-06-30,RJ ,Indicação,Intermediário
+C1521,2024-05-19,sp,Indicação,Intermediário
+C1522,2024-06-07,sc,indicacao,intermediario
+C1523,2023-10-28,sp,Indicação,intermediario
+C1524,2024-05-19,SP,indicacao,intermediario
+C1525,2025-06-25,PR,indicacao,intermediario
+C1526,15/12/2024,Minas Gerais,instagram ads,Intermediário 
+C1527,2024-09-26,São Paulo,Instagram Ads,Intermediário
+C1528,2025-03-26,Rio de Janeiro,Instagram Ads,Intermediário 
+C1529,2025-04-04,ba,instagram ads,Intermediário
+C1530,2025-05-15,MG,Instagram Ads,Intermediário
+C1531,18/05/2025,SP,Instagram Ads ,Intermediário
+C1532,2025-06-03,MG,Instagram Ads,intermediario
+C1533,2025-07-26,RJ,Instagram Ads,intermediario
+C1534,17/03/2025,SP,Instagram Ads,Intermediário
+C1535,25/10/2024,GO,Instagram Ads,Intermediário
+C1536,2025-06-29,Minas Gerais,Instagram Ads,intermediario
+C1537,2024-10-14,SP,Instagram Ads ,Intermediário 
+C1538,2025-07-13,MG,instagram ads,Intermediário 
+C1539,2024-11-11,PR,instagram ads,Intermediário 
+C1540,2025-08-10,SP ,instagram ads,Intermediário
+C1541,2025-09-07,RJ,Instagram Ads,Intermediário 
+C1542,25/08/2025,Paraná,instagram ads,intermediario
+C1543,2025-05-17,SP,Instagram Ads,intermediario
+C1544,10/01/2025,SP,Instagram Ads ,Intermediário
+C1545,02/08/2025,BA,Instagram Ads,Intermediário 
+C1546,2025-07-30,rj,Instagram Ads,Intermediário
+C1547,2023-09-21,ba,Instagram Ads,Intermediário 
+C1548,2025-01-27,SP ,Instagram Ads,Intermediário 
+C1549,2024-11-29,GO,Instagram Ads ,Intermediário 
+C1550,2025-10-04,RJ ,Instagram Ads,Intermediário 
+C1551,27/12/2024,SC,Instagram Ads,Intermediário 
+C1552,2025-08-22,SP,Instagram Ads ,Intermediário 
+C1553,29/10/2024,São Paulo,Instagram Ads,Intermediário
+C1554,2025-02-21,SP,Instagram Ads,Intermediário
+C1555,2025-05-08,São Paulo,Instagram Ads,Intermediário
+C1556,2025-09-09,SP,Instagram Ads,Intermediário
+C1557,30/08/2025,GO,Instagram Ads ,intermediario
+C1558,2025-10-29,sao paulo,Instagram Ads ,Intermediário 
+C1559,2025-09-06,RJ ,Instagram Ads,intermediario
+C1560,16/05/2025,MG,instagram ads,Intermediário 
+C1561,2025-08-05,SP,Instagram Ads,Intermediário 
+C1562,28/08/2025,RJ,Instagram Ads,Intermediário 
+C1563,09/04/2025,rs,Instagram Ads,Intermediário
+C1564,11/07/2025,sao paulo,Instagram Ads,Intermediário 
+C1565,06/05/2025,Rio de Janeiro,Instagram Ads ,Intermediário
+C1566,2025-06-19,Minas Gerais,Instagram Ads,Intermediário
+C1567,31/01/2025,RJ,Instagram Ads ,Intermediário
+C1568,2024-12-15,rs,Instagram Ads ,intermediario
+C1569,2024-10-25,RJ ,Instagram Ads ,intermediario
+C1570,01/11/2024,RS,Instagram Ads,Intermediário
+C1571,19/03/2025,go,Instagram Ads ,intermediario
+C1572,2025-05-12,Bahia,instagram ads,Intermediário
+C1573,2025-08-04,SP,Instagram Ads ,Intermediário 
+C1574,2025-04-17,SP,Instagram Ads ,Intermediário
+C1575,2025-01-27,RJ,instagram ads,intermediario
+C1576,2025-07-24,SC,instagram ads,intermediario
+C1577,2024-06-22,Rio de Janeiro,Instagram Ads ,Intermediário
+C1578,07/01/2025,MG,instagram ads,Intermediário
+C1579,2025-05-02,RJ ,Instagram Ads ,Intermediário
+C1580,2025-01-25,São Paulo,Instagram Ads ,Intermediário
+C1581,03/06/2025,São Paulo,Instagram Ads,intermediario
+C1582,23/05/2025,PR,Instagram Ads ,Intermediário
+C1583,06/08/2025,MG,Instagram Ads,Intermediário
+C1584,09/10/2025,PE,Instagram Ads,Intermediário
+C1585,10/08/2025,rj,instagram ads,intermediario
+C1586,03/03/2025,sao paulo,Instagram Ads ,Intermediário
+C1587,2025-01-25,RJ,Instagram Ads ,Intermediário
+C1588,2025-04-02,mg,Instagram Ads,Intermediário 
+C1589,2025-04-20,RS,instagram ads,Intermediário
+C1590,2025-04-27,SP ,Instagram Ads,Intermediário 
+C1591,18/12/2024,Minas Gerais,instagram ads,Intermediário
+C1592,2025-10-25,SP,Instagram Ads ,Intermediário 
+C1593,01/02/2025,SP,Instagram Ads,intermediario
+C1594,21/05/2025,Bahia,Instagram Ads,Intermediário
+C1595,2024-12-14,São Paulo,Instagram Ads,Intermediário 
+C1596,2025-06-30,SP,Instagram Ads,Intermediário
+C1597,2025-01-10,SP,Instagram Ads,intermediario
+C1598,03/06/2025,SP,Instagram Ads,Intermediário 
+C1599,2025-03-30,sao paulo,instagram ads,Intermediário
+C1600,2025-04-10,SP,Instagram Ads,Intermediário 
+C1601,2025-08-21,GO,Instagram Ads,Intermediário 
+C1602,2025-02-14,sao paulo,Instagram Ads ,Intermediário
+C1603,2025-09-25,RJ,Instagram Ads,Intermediário
+C1604,2023-12-20,pr,instagram ads,Intermediário
+C1605,17/04/2025,rs,Instagram Ads ,Intermediário
+C1606,01/02/2025,df,Instagram Ads ,intermediario
+C1607,2025-01-25,sao paulo,Instagram Ads ,Intermediário
+C1608,16/08/2025,SP ,Instagram Ads ,Intermediário
+C1609,2025-01-05,Minas Gerais,Instagram Ads,intermediario
+C1610,2025-01-24,sc,Instagram Ads ,Intermediário
+C1611,2024-09-14,SP,Instagram Ads,intermediario
+C1612,11/11/2023,RJ ,Instagram Ads,Intermediário
+C1613,2025-04-10,mg,Instagram Ads,Intermediário 
+C1614,11/07/2025,Rio de Janeiro,instagram ads,Intermediário
+C1615,2025-06-07,BA,Instagram Ads,intermediario
+C1616,2025-07-05,Rio Grande do Sul,Instagram Ads ,Intermediário
+C1617,2025-01-16,sp,Instagram Ads,Intermediário
+C1618,21/09/2025,SP,Instagram Ads,Intermediário
+C1619,13/08/2025,São Paulo,Instagram Ads,Intermediário 
+C1620,18/12/2024,PE,Instagram Ads,Intermediário 
+C1621,2023-10-29,PR,Instagram Ads ,Intermediário
+C1622,2024-08-16,RJ,Instagram Ads,Intermediário
+C1623,26/01/2025,RS,Instagram Ads,intermediario
+C1624,2023-07-09,RJ,Instagram Ads,Intermediário 
+C1625,2025-03-17,PR,Instagram Ads ,intermediario
+C1626,2023-10-29,sao paulo,Instagram Ads,Intermediário
+C1627,21/01/2024,rj,Instagram Ads ,Intermediário
+C1628,09/05/2024,RJ,Instagram Ads,Intermediário
+C1629,2024-07-28,Goiás,Instagram Ads,intermediario
+C1630,2025-08-02,BA,instagram ads,Intermediário 
+C1631,2023-11-17,RJ ,Instagram Ads,Intermediário
+C1632,17/12/2023,sao paulo,Instagram Ads ,Intermediário 
+C1633,2024-04-06,SP ,instagram ads,Intermediário
+C1634,2025-06-10,sp,Instagram Ads ,intermediario
+C1635,2025-09-15,Paraná,Instagram Ads ,Intermediário 
+C1636,13/06/2024,SP,Instagram Ads ,intermediario
+C1637,2025-01-13,RJ,Instagram Ads ,Intermediário
+C1638,03/08/2025,Paraná,Instagram Ads,Intermediário
+C1639,2025-05-31,Rio de Janeiro,Instagram Ads,Intermediário 
+C1640,2025-01-03,rj,Instagram Ads,Intermediário
+C1641,2024-08-29,MG,Instagram Ads ,intermediario
+C1642,02/10/2025,RJ,Instagram Ads,Intermediário
+C1643,2023-12-02,rs,instagram ads,Intermediário 
+C1644,2024-03-22,rs,Instagram Ads ,Intermediário 
+C1645,2025-01-31,SP ,Instagram Ads,Intermediário
+C1646,19/05/2023,SP,instagram ads,Intermediário 
+C1647,24/07/2024,rs,Instagram Ads,Intermediário 
+C1648,2025-06-07,SP,Instagram Ads ,Intermediário 
+C1649,07/10/2023,rs,instagram ads,intermediario
+C1650,2025-04-22,RS,Instagram Ads,Intermediário 
+C1651,06/05/2024,ba,instagram ads,Intermediário
+C1652,2025-06-13,SP,Instagram Ads ,Intermediário
+C1653,2024-11-22,Rio de Janeiro,Instagram Ads,Intermediário
+C1654,2023-09-19,SP,instagram ads,Intermediário
+C1655,20/02/2025,SP,Instagram Ads ,Intermediário 
+C1656,2023-06-20,MG,Instagram Ads ,intermediario
+C1657,2023-12-05,SP,Instagram Ads,Intermediário
+C1658,2025-07-08,SP ,Instagram Ads,Intermediário
+C1659,2025-06-27,SP ,Instagram Ads,Intermediário
+C1660,11/06/2023,São Paulo,Instagram Ads ,intermediario
+C1661,2024-04-06,SP ,instagram ads,Intermediário
+C1662,24/07/2023,BA,Instagram Ads,intermediario
+C1663,31/12/2023,pe,Instagram Ads,Intermediário
+C1664,2025-09-17,Bahia,Instagram Ads,Intermediário
+C1665,23/10/2023,BA,instagram ads,Intermediário
+C1666,2024-11-28,RJ,Instagram Ads,Intermediário
+C1667,2025-04-23,Minas Gerais,Instagram Ads,intermediario
+C1668,2025-07-01,RJ ,Instagram Ads,Intermediário
+C1669,14/03/2024,Minas Gerais,Instagram Ads,Intermediário
+C1670,17/01/2025,sao paulo,Instagram Ads,Intermediário
+C1671,2024-07-09,PR,Instagram Ads,Intermediário 
+C1672,2023-08-05,SP,Instagram Ads,Intermediário
+C1673,2023-11-17,sc,Instagram Ads,Intermediário 
+C1674,2025-03-04,SP,Instagram Ads ,Intermediário 
+C1675,2025-01-07,SP ,Instagram Ads,Intermediário
+C1676,2024-08-11,PR,Instagram Ads,Intermediário
+C1677,02/04/2025,sp,Instagram Ads,Intermediário
+C1678,12/01/2025,RJ ,Instagram Ads,Intermediário
+C1679,01/03/2024,SP,Instagram Ads ,Intermediário
+C1680,2024-01-20,rj,Instagram Ads,intermediario
+C1681,2025-08-28,Rio Grande do Sul,Instagram Ads ,intermediario
+C1682,2025-09-21,SP,Instagram Ads,Intermediário
+C1683,2023-05-28,Rio de Janeiro,Instagram Ads,Intermediário
+C1684,11/04/2025,Rio de Janeiro,Instagram Ads,Intermediário 
+C1685,2023-08-28,sao paulo,Instagram Ads,Intermediário 
+C1686,14/06/2025,SP,Instagram Ads,Intermediário
+C1687,2024-10-11,São Paulo,Instagram Ads,intermediario
+C1688,08/01/2025,rj,Instagram Ads,Intermediário
+C1689,2025-01-21,SP,Instagram Ads,Intermediário 
+C1690,2024-10-26,sp,Instagram Ads,Intermediário 
+C1691,12/12/2023,SP ,Instagram Ads,intermediario
+C1692,2025-04-26,SP,Instagram Ads,Intermediário
+C1693,10/09/2024,São Paulo,instagram ads,Intermediário
+C1694,2024-09-02,sp,Instagram Ads,Intermediário
+C1695,2024-02-11,sp,Instagram Ads,Intermediário
+C1696,10/05/2023,Minas Gerais,Instagram Ads,Intermediário
+C1697,2024-09-10,df,Instagram Ads,Intermediário
+C1698,06/03/2024,Minas Gerais,Instagram Ads,intermediario
+C1699,2024-12-14,mg,Instagram Ads,Intermediário
+C1700,24/03/2024,Minas Gerais,Instagram Ads ,Intermediário
+C1701,22/09/2025,ba,Instagram Ads ,Intermediário
+C1702,02/01/2025,BA,Instagram Ads,Intermediário
+C1703,2024-06-14,GO,instagram ads,Intermediário
+C1704,27/01/2025,pr,Instagram Ads,Intermediário
+C1705,04/12/2024,RJ,Instagram Ads ,Intermediário
+C1706,09/11/2024,RJ,Instagram Ads,Intermediário
+C1707,02/10/2024,sp,Instagram Ads,Intermediário
+C1708,16/08/2025,MG,Instagram Ads ,Intermediário
+C1709,2024-02-10,MG,Instagram Ads ,Intermediário
+C1710,2024-05-24,DF,Instagram Ads,Intermediário
+C1711,14/12/2023,sao paulo,Instagram Ads ,Intermediário
+C1712,24/09/2024,SP,Instagram Ads,Intermediário
+C1713,2025-10-06,Rio de Janeiro,Instagram Ads ,intermediario
+C1714,2024-10-29,sao paulo,instagram ads,Intermediário
+C1715,2023-11-03,Rio Grande do Sul,Instagram Ads,Intermediário 
+C1716,2025-08-07,PR,Instagram Ads ,Intermediário 
+C1717,11/04/2025,sp,Instagram Ads,intermediario
+C1718,31/05/2024,SP ,Instagram Ads,Intermediário
+C1719,09/09/2023,PR,Instagram Ads ,Intermediário 
+C1720,2024-04-27,sp,Instagram Ads,intermediario
+C1721,2025-04-23,sao paulo,instagram ads,Intermediário 
+C1722,01/10/2024,São Paulo,Instagram Ads,Intermediário 
+C1723,15/10/2023,DF,Instagram Ads ,Intermediário
+C1724,2023-09-20,GO,Instagram Ads,Intermediário
+C1725,17/09/2025,pr,Instagram Ads,Intermediário
+C1726,06/06/2024,RS,Instagram Ads ,Intermediário
+C1727,07/01/2025,SP,Instagram Ads,Intermediário
+C1728,2024-03-20,RS,Instagram Ads,intermediario
+C1729,21/07/2023,RJ ,Instagram Ads,Intermediário
+C1730,2024-05-05,São Paulo,Instagram Ads,Intermediário 
+C1731,2025-01-13,São Paulo,Instagram Ads ,Intermediário
+C1732,2024-02-25,MG,Instagram Ads,intermediario
+C1733,25/10/2024,SP ,Instagram Ads,Intermediário 
+C1734,29/05/2024,SP,instagram ads,Intermediário
+C1735,2024-02-28,SP ,Instagram Ads,Intermediário
+C1736,2023-12-16,SP ,Instagram Ads,Intermediário
+C1737,2023-12-21,SP,Instagram Ads ,Intermediário 
+C1738,2023-12-17,SC,Instagram Ads,Intermediário
+C1739,2025-02-05,pr,Instagram Ads ,Intermediário
+C1740,28/02/2024,rj,instagram ads,intermediario
+C1741,2025-02-26,sp,Instagram Ads ,intermediario
+C1742,04/02/2024,RJ,Instagram Ads ,Intermediário 
+C1743,19/02/2024,mg,Instagram Ads,Intermediário
+C1744,09/08/2025,rs,instagram ads,Intermediário 
+C1745,2025-06-27,sp,instagram ads,Intermediário 
+C1746,2024-04-25,São Paulo,Instagram Ads,Intermediário 
+C1747,28/12/2023,RJ,Instagram Ads,Intermediário
+C1748,2025-02-03,GO,instagram ads,Intermediário 
+C1749,2023-07-02,pe,Instagram Ads ,intermediario
+C1750,2024-06-14,Goiás,Instagram Ads ,Intermediário 
+C1751,21/10/2024,PE,instagram ads,Intermediário
+C1752,2024-12-29,rs,Instagram Ads,Intermediário
+C1753,2023-08-05,RJ,Instagram Ads ,Intermediário 
+C1754,03/05/2023,São Paulo,Instagram Ads,Intermediário 
+C1755,04/01/2024,São Paulo,Instagram Ads,intermediario
+C1756,2023-08-16,sp,Instagram Ads,intermediario
+C1757,2024-07-30,SC,Instagram Ads ,intermediario
+C1758,05/08/2025,RJ ,Instagram Ads,Intermediário 
+C1759,2024-01-13,SP ,Instagram Ads,Intermediário
+C1760,2024-06-12,SP ,Instagram Ads,Intermediário 
+C1761,2023-11-10,RJ,Instagram Ads,intermediario
+C1762,2023-06-09,SP,Instagram Ads,Intermediário 
+C1763,22/01/2025,SP,Instagram Ads ,Intermediário
+C1764,2023-12-17,Rio Grande do Sul,Instagram Ads,intermediario
+C1765,2024-09-04,RJ,Instagram Ads,Intermediário
+C1766,04/01/2025,PR,instagram ads,Intermediário
+C1767,25/05/2025,Pernambuco,Instagram Ads,Intermediário
+C1768,2023-10-15,SP,Instagram Ads,Intermediário
+C1769,05/10/2024,mg,Instagram Ads,Intermediário 
+C1770,28/07/2025,pr,instagram ads,Intermediário
+C1771,2024-07-09,RJ,instagram ads,Intermediário
+C1772,2023-06-06,São Paulo,instagram ads,intermediario
+C1773,2023-12-22,RJ,instagram ads,intermediario
+C1774,15/04/2025,sao paulo,Instagram Ads,Intermediário 
+C1775,12/04/2025,rs,Instagram Ads ,Intermediário
+C1776,2024-02-08,RJ,Instagram Ads ,Intermediário
+C1777,25/10/2023,Minas Gerais,Instagram Ads ,intermediario
+C1778,2024-01-18,sao paulo,Instagram Ads ,Intermediário
+C1779,2023-12-05,SP,instagram ads,Intermediário
+C1780,2025-02-25,mg,Instagram Ads ,Intermediário
+C1781,2025-05-27,Distrito Federal,instagram ads,Intermediário 
+C1782,11/06/2023,sp,Instagram Ads ,Intermediário
+C1783,2025-02-26,sao paulo,Instagram Ads,Intermediário
+C1784,2025-03-08,Paraná,instagram ads,Intermediário 
+C1785,2024-11-02,df,Instagram Ads,intermediario
+C1786,23/06/2025,RS,Instagram Ads,Intermediário
+C1787,2023-06-05,SC,Instagram Ads ,Intermediário 
+C1788,2025-01-19,SP,Instagram Ads,Intermediário 
+C1789,23/08/2023,SP,Instagram Ads,Intermediário 
+C1790,2025-07-16,MG,Instagram Ads ,Intermediário
+C1791,2024-07-23,SC,Instagram Ads,Intermediário
+C1792,2023-07-21,SP,instagram ads,Intermediário
+C1793,2025-03-02,São Paulo,Instagram Ads ,Intermediário 
+C1794,2025-03-05,SP,Instagram Ads ,Intermediário
+C1795,21/06/2024,sp,Instagram Ads ,Intermediário
+C1796,2024-02-04,Rio de Janeiro,Instagram Ads,Intermediário
+C1797,16/05/2023,PR,instagram ads,intermediario
+C1798,2025-07-26,RJ,Instagram Ads ,Intermediário
+C1799,2023-10-13,RJ,instagram ads,intermediario
+C1800,2025-05-28,SP,Instagram Ads ,Intermediário
+C1801,2024-10-11,SP ,Instagram Ads,Intermediário
+C1802,06/01/2025,RJ,Instagram Ads ,Intermediário
+C1803,14/01/2025,SP,Instagram Ads ,Intermediário 
+C1804,2025-06-11,PR,Instagram Ads ,intermediario
+C1805,31/05/2023,SC,Instagram Ads ,Intermediário
+C1806,09/10/2025,Minas Gerais,instagram ads,Intermediário 
+C1807,08/06/2023,RS,instagram ads,Intermediário 
+C1808,2025-10-16,df,instagram ads,intermediario
+C1809,22/12/2023,RJ,Instagram Ads,Intermediário
+C1810,2025-05-31,sao paulo,Instagram Ads ,Intermediário
+C1811,15/07/2023,df,Instagram Ads,Intermediário 
+C1812,2024-06-18,Rio Grande do Sul,Instagram Ads ,intermediario
+C1813,2024-08-30,Rio de Janeiro,instagram ads,intermediario
+C1814,2025-09-05,Paraná,Instagram Ads,Intermediário
+C1815,20/08/2023,pr,instagram ads,Intermediário
+C1816,2025-08-01,RS,Google Ads,Intermediário 
+C1817,2025-06-06,rj,google ads,Intermediário
+C1818,2025-08-23,SP,Google Ads ,Intermediário
+C1819,27/08/2025,MG,Google Ads,Intermediário
+C1820,15/10/2024,BA,Google Ads,Intermediário
+C1821,11/04/2025,BA,google ads,Intermediário
+C1822,2024-10-28,Minas Gerais,google ads,Intermediário 
+C1823,2024-12-15,Rio de Janeiro,Google Ads ,Intermediário
+C1824,2025-07-31,Rio de Janeiro,google ads,intermediario
+C1825,2025-09-22,MG,google ads,intermediario
+C1826,2025-03-19,MG,Google Ads ,Intermediário
+C1827,15/10/2024,PE,Google Ads,intermediario
+C1828,2025-06-04,sp,Google Ads,Intermediário 
+C1829,15/11/2025,MG,Google Ads ,Intermediário
+C1830,2025-04-11,BA,google ads,intermediario
+C1831,2024-09-21,SP,google ads,Intermediário 
+C1832,13/06/2025,Paraná,Google Ads,intermediario
+C1833,2025-04-11,PR,Google Ads ,Intermediário
+C1834,2025-08-09,Minas Gerais,Google Ads,Intermediário
+C1835,2024-12-09,SP ,Google Ads,intermediario
+C1836,2024-12-20,SP,Google Ads ,Intermediário
+C1837,16/10/2023,RJ,Google Ads,Intermediário 
+C1838,2024-11-05,MG,Google Ads,Intermediário 
+C1839,2023-09-29,sao paulo,Google Ads ,Intermediário
+C1840,2025-08-17,MG,Google Ads,intermediario
+C1841,2025-07-18,MG,Google Ads ,Intermediário
+C1842,29/04/2025,PR,Google Ads,Intermediário 
+C1843,2024-11-28,SP,Google Ads,Intermediário
+C1844,21/02/2025,ba,google ads,intermediario
+C1845,14/11/2025,sc,Google Ads ,Intermediário
+C1846,2025-04-29,MG,Google Ads,Intermediário
+C1847,2025-05-30,RJ,google ads,Intermediário 
+C1848,19/09/2024,Paraná,Google Ads,intermediario
+C1849,16/02/2025,SP ,Google Ads,Intermediário
+C1850,28/10/2024,RJ,google ads,intermediario
+C1851,2024-12-21,rj,Google Ads,Intermediário 
+C1852,2024-06-30,SP,Google Ads,Intermediário 
+C1853,2024-08-11,sao paulo,google ads,intermediario
+C1854,2025-07-03,MG,Google Ads,Intermediário 
+C1855,04/01/2025,MG,Google Ads,Intermediário 
+C1856,2024-11-02,SP,Google Ads,Intermediário
+C1857,2025-01-08,RJ,google ads,Intermediário
+C1858,2025-01-06,Minas Gerais,google ads,Intermediário
+C1859,2025-08-16,sao paulo,Google Ads ,intermediario
+C1860,2025-10-06,SC,Google Ads,Intermediário 
+C1861,02/02/2025,BA,google ads,Intermediário
+C1862,2025-07-15,SP,Google Ads ,Intermediário 
+C1863,10/04/2025,RJ,Google Ads ,Intermediário
+C1864,02/06/2023,RJ,google ads,intermediario
+C1865,2024-12-04,pr,google ads,intermediario
+C1866,2023-06-14,PE,Google Ads,Intermediário
+C1867,30/03/2025,SP,google ads,Intermediário
+C1868,2023-06-04,BA,Google Ads,Intermediário
+C1869,20/09/2025,sc,Google Ads,Intermediário 
+C1870,2024-08-22,BA,Google Ads,intermediario
+C1871,2025-08-31,RJ ,google ads,Intermediário
+C1872,2023-08-22,SP,Google Ads ,Intermediário 
+C1873,2024-01-02,MG,Google Ads ,Intermediário
+C1874,2024-06-13,sp,Google Ads ,Intermediário
+C1875,27/05/2023,RJ,Google Ads,Intermediário 
+C1876,2023-08-01,rj,Google Ads,Intermediário 
+C1877,21/02/2024,SP ,Google Ads,Intermediário 
+C1878,2025-02-22,RS,Google Ads ,intermediario
+C1879,27/01/2025,Santa Catarina,google ads,Intermediário 
+C1880,2023-07-18,Rio de Janeiro,google ads,Intermediário 
+C1881,2023-06-23,São Paulo,Google Ads ,intermediario
+C1882,2024-12-11,Rio de Janeiro,Google Ads,Intermediário 
+C1883,2024-03-19,sao paulo,Google Ads,intermediario
+C1884,2025-04-12,SP,google ads,Intermediário
+C1885,2024-01-24,sao paulo,Google Ads,Intermediário
+C1886,22/03/2024,sp,Google Ads,intermediario
+C1887,2023-11-14,sp,Google Ads ,intermediario
+C1888,26/12/2023,SP ,Google Ads ,Intermediário 
+C1889,2025-01-25,PR,Google Ads,intermediario
+C1890,28/06/2024,SP,Google Ads,intermediario
+C1891,2024-12-14,SP,Google Ads,Intermediário
+C1892,2023-07-10,MG,Google Ads,Intermediário
+C1893,24/08/2024,SP,Google Ads,Intermediário 
+C1894,2024-06-16,SP ,Google Ads ,Intermediário
+C1895,2025-07-28,RS,google ads,Intermediário
+C1896,16/05/2024,sao paulo,Google Ads ,Intermediário 
+C1897,01/08/2023,MG,Google Ads,intermediario
+C1898,17/01/2025,sc,Google Ads,Intermediário 
+C1899,2023-09-12,RJ,Google Ads,intermediario
+C1900,2025-07-27,SP ,Google Ads,Intermediário
+C1901,2024-04-10,SP,google ads,Intermediário
+C1902,2025-04-06,SC,Google Ads,Intermediário 
+C1903,11/12/2024,São Paulo,Google Ads,Intermediário
+C1904,22/06/2024,São Paulo,Google Ads,intermediario
+C1905,07/10/2024,PE,Google Ads,intermediario
+C1906,2023-10-12,SP,Google Ads,intermediario
+C1907,2023-07-06,Distrito Federal,Google Ads,Intermediário 
+C1908,2025-03-20,SP ,Google Ads,Intermediário
+C1909,09/09/2025,Rio de Janeiro,Google Ads,Intermediário
+C1910,2025-06-14,MG,Google Ads,Intermediário
+C1911,2024-01-30,Bahia,Google Ads ,intermediario
+C1912,2024-03-18,RJ,Google Ads,intermediario
+C1913,2024-03-19,SP,Google Ads,Intermediário
+C1914,2025-01-22,Paraná,Google Ads,Intermediário 
+C1915,12/11/2024,SP,Google Ads,Intermediário
+C1916,2025-04-16,Santa Catarina,google ads,Intermediário 
+C1917,28/08/2025,Bahia,google ads,Intermediário
+C1918,2024-04-18,RJ,Google Ads ,Intermediário
+C1919,2024-12-17,São Paulo,Google Ads,intermediario
+C1920,2024-07-24,sp,google ads,Intermediário 
+C1921,2025-09-06,SP,google ads,Intermediário
+C1922,2024-03-14,MG,Google Ads,Intermediário
+C1923,2023-10-16,Paraná,Google Ads,Intermediário
+C1924,2024-04-05,MG,google ads,Intermediário 
+C1925,2024-11-07,MG,google ads,Intermediário
+C1926,05/09/2025,sao paulo,Google Ads,Intermediário
+C1927,2025-05-15,Bahia,Google Ads,Intermediário
+C1928,17/05/2023,sp,Google Ads,intermediario
+C1929,2024-08-01,sp,Google Ads ,Intermediário 
+C1930,21/09/2023,SP,Google Ads,Intermediário 
+C1931,2024-03-21,São Paulo,Google Ads ,intermediario
+C1932,2025-08-27,SP ,Google Ads,intermediario
+C1933,2025-10-03,SP,Google Ads ,Intermediário 
+C1934,16/09/2023,BA,google ads,Intermediário
+C1935,2023-09-04,SP,Google Ads ,intermediario
+C1936,2025-01-16,RJ,Google Ads,Intermediário
+C1937,04/05/2024,RJ,google ads,Intermediário
+C1938,24/05/2024,RJ ,Google Ads,Intermediário
+C1939,2025-06-25,RS,Google Ads,intermediario
+C1940,2025-08-06,RJ ,google ads,Intermediário
+C1941,19/07/2025,Paraná,Google Ads,Intermediário
+C1942,2025-04-04,SP,Google Ads,Intermediário 
+C1943,2025-09-29,BA,Google Ads,Intermediário
+C1944,06/02/2025,sp,google ads,intermediario
+C1945,2025-07-05,Paraná,Google Ads ,Intermediário
+C1946,29/08/2024,SP ,Google Ads,Intermediário 
+C1947,2023-06-15,Rio Grande do Sul,Google Ads ,Intermediário
+C1948,2025-05-04,sp,Google Ads,intermediario
+C1949,2025-08-14,sp,Google Ads,Intermediário 
+C1950,2024-02-06,SP,Google Ads ,Intermediário
+C1951,2024-05-20,RJ,Google Ads,Intermediário
+C1952,2024-09-26,SC,google ads,Intermediário
+C1953,07/12/2024,sao paulo,Google Ads,Intermediário
+C1954,28/12/2024,RJ,Google Ads,Intermediário 
+C1955,2024-04-19,rj,Google Ads ,intermediario
+C1956,2025-06-07,DF,Google Ads,Intermediário
+C1957,02/05/2025,Minas Gerais,Google Ads,intermediario
+C1958,26/08/2025,ba,Google Ads ,Intermediário
+C1959,2024-09-30,São Paulo,Google Ads ,Intermediário
+C1960,09/07/2023,sao paulo,Google Ads,Intermediário
+C1961,30/05/2025,PR,Google Ads ,Intermediário
+C1962,2023-07-11,RJ ,Google Ads,Intermediário 
+C1963,2023-10-22,São Paulo,Google Ads ,intermediario
+C1964,2024-01-12,MG,Google Ads,Intermediário
+C1965,14/10/2023,PR,google ads,intermediario
+C1966,04/05/2025,sao paulo,,intermediario
+C1967,2025-06-01,MG,,Intermediário
+C1968,2025-01-10,Bahia,,Intermediário
+C1969,2025-01-27,SP,,intermediario
+C1970,2025-09-21,São Paulo, ,Intermediário
+C1971,2025-09-24,rs,,intermediario
+C1972,04/09/2025,SP,,Intermediário
+C1973,22/07/2025,Goiás, ,Intermediário 
+C1974,2025-02-10,RS, ,intermediario
+C1975,2024-05-31,SC,,Intermediário
+C1976,14/11/2023,Minas Gerais,,intermediario
+C1977,2023-05-05,BA, ,Intermediário 
+C1978,2023-11-11,sao paulo, ,Intermediário 
+C1979,13/01/2025,pe, ,intermediario
+C1980,14/04/2025,RS,,Intermediário
+C1981,2024-01-22,MG,,Intermediário
+C1982,2023-07-05,SP, ,Intermediário 
+C1983,13/09/2024,SC,,Intermediário 
+C1984,2025-04-04,SP, ,Intermediário
+C1985,2023-07-03,DF,,intermediario
+C1986,15/04/2025,Santa Catarina,,Intermediário 
+C1987,2023-10-01,SP,,Intermediário
+C1988,19/12/2023,Distrito Federal,,Intermediário 
+C1989,2024-11-11,SP,,Intermediário 
+C1990,16/06/2023,sp,,intermediario
+C1991,31/01/2024,DF,,intermediario
+C1992,2023-09-02,Rio Grande do Sul,,Intermediário
+C1993,2023-11-10,sao paulo,,Intermediário
+C1994,27/03/2025,SP,,Intermediário
+C1995,2023-11-22,SP,,intermediario
+C1996,2023-06-09,Distrito Federal,,Intermediário 
+C1997,2023-11-10,MG,,Intermediário
+C1998,18/07/2023,sao paulo, ,Intermediário
+C1999,11/11/2024,RJ, ,Intermediário
+C2000,2025-09-22,São Paulo,,Intermediário
+C2001,28/06/2025,PR,Orgânico/SEO,Premium
+C2002,2025-03-09,sc,Orgânico/SEO ,Premium
+C2003,2025-04-02,MG,organico/seo,Premium
+C2004,15/05/2025,RJ,Orgânico/SEO,Premium
+C2005,2025-03-30,mg,Orgânico/SEO,Premium
+C2006,2025-08-28,BA,organico/seo,premium
+C2007,2025-02-11,GO,Orgânico/SEO ,Premium
+C2008,2025-05-09,mg,Orgânico/SEO,Premium
+C2009,2025-04-15,sp,organico/seo,Premium
+C2010,2024-09-13,São Paulo,organico/seo,Premium
+C2011,28/04/2025,SP,Orgânico/SEO,PREMIUM
+C2012,2025-05-15,RJ,Orgânico/SEO ,PREMIUM
+C2013,01/02/2025,Distrito Federal,Orgânico/SEO,Premium
+C2014,06/12/2024,BA,Orgânico/SEO,PREMIUM
+C2015,2025-03-04,RJ,Orgânico/SEO,Premium
+C2016,18/04/2025,SP ,Orgânico/SEO,PREMIUM
+C2017,2024-08-16,Rio Grande do Sul,Orgânico/SEO,Premium
+C2018,2025-07-09,RS,Orgânico/SEO,Premium
+C2019,2025-03-19,RJ,Orgânico/SEO ,premium
+C2020,14/01/2024,SP ,Orgânico/SEO,Premium
+C2021,2025-04-13,DF,Orgânico/SEO ,Premium
+C2022,2024-06-20,df,Orgânico/SEO,Premium
+C2023,2023-10-29,SP,Orgânico/SEO,premium
+C2024,2025-03-11,RJ ,Orgânico/SEO,Premium
+C2025,18/02/2024,SP,Orgânico/SEO,Premium
+C2026,21/10/2024,SP,Orgânico/SEO ,Premium
+C2027,15/10/2024,mg,Orgânico/SEO,premium
+C2028,2024-12-27,Santa Catarina,Orgânico/SEO ,Premium
+C2029,2023-12-19,São Paulo,organico/seo,PREMIUM
+C2030,22/03/2024,sao paulo,Orgânico/SEO,PREMIUM
+C2031,2025-04-20,df,Orgânico/SEO,PREMIUM
+C2032,2025-09-25,MG,Orgânico/SEO,PREMIUM
+C2033,2023-09-10,RS,Orgânico/SEO,premium
+C2034,2024-08-01,DF,Orgânico/SEO,Premium
+C2035,2025-08-14,SP,Orgânico/SEO,Premium
+C2036,20/04/2024,SC,organico/seo,premium
+C2037,2024-08-28,MG,Orgânico/SEO,Premium
+C2038,02/09/2025,SP ,Orgânico/SEO ,PREMIUM
+C2039,24/10/2025,RJ ,Orgânico/SEO,Premium
+C2040,2025-02-12,São Paulo,Orgânico/SEO ,premium
+C2041,16/03/2025,SP,Orgânico/SEO,PREMIUM
+C2042,2025-01-10,SP,organico/seo,premium
+C2043,17/04/2024,Rio Grande do Sul,organico/seo,premium
+C2044,19/08/2025,BA,Orgânico/SEO,Premium
+C2045,28/09/2023,Minas Gerais,Orgânico/SEO,Premium
+C2046,18/10/2023,PR,Orgânico/SEO,Premium
+C2047,2024-12-31,BA,Orgânico/SEO,premium
+C2048,2025-07-10,MG,Orgânico/SEO ,premium
+C2049,2025-06-21,RJ ,Orgânico/SEO ,premium
+C2050,2025-03-03,SP,Orgânico/SEO,Premium
+C2051,01/07/2024,sao paulo,organico/seo,PREMIUM
+C2052,2024-06-18,Rio Grande do Sul,Orgânico/SEO,Premium
+C2053,2024-08-10,RJ,Orgânico/SEO ,PREMIUM
+C2054,2024-03-26,RJ ,organico/seo,Premium
+C2055,2024-08-05,ba,Orgânico/SEO,Premium
+C2056,24/11/2023,rj,organico/seo,PREMIUM
+C2057,2024-05-17,RS,Orgânico/SEO,PREMIUM
+C2058,2025-10-02,mg,Orgânico/SEO,premium
+C2059,2025-03-26,SP,organico/seo,Premium
+C2060,2023-12-24,Paraná,organico/seo,Premium
+C2061,2024-04-19,RJ,Orgânico/SEO,premium
+C2062,2024-03-29,RJ,organico/seo,PREMIUM
+C2063,2024-04-16,São Paulo,Orgânico/SEO,premium
+C2064,2025-03-13,RJ,Orgânico/SEO,premium
+C2065,25/08/2025,SP,Orgânico/SEO,Premium
+C2066,2025-03-29,RJ,Orgânico/SEO ,Premium
+C2067,2024-09-30,SP ,organico/seo,premium
+C2068,09/01/2024,SP,Orgânico/SEO,Premium
+C2069,2023-12-25,sao paulo,Orgânico/SEO,premium
+C2070,2025-06-21,rs,Orgânico/SEO ,Premium
+C2071,2025-03-02,sp,Orgânico/SEO,premium
+C2072,2024-10-18,São Paulo,Orgânico/SEO,premium
+C2073,2024-12-11,rs,Orgânico/SEO,premium
+C2074,2025-07-19,PR,Orgânico/SEO,Premium
+C2075,21/06/2025,Bahia,Orgânico/SEO ,Premium
+C2076,2023-11-10,PR,Orgânico/SEO ,Premium
+C2077,2024-07-17,SP,Orgânico/SEO,Premium
+C2078,2023-10-05,PR,Orgânico/SEO ,PREMIUM
+C2079,2024-07-08,sao paulo,organico/seo,Premium
+C2080,2025-01-28,sp,organico/seo,Premium
+C2081,2024-02-16,RS,Orgânico/SEO ,Premium
+C2082,2023-12-31,SP,Orgânico/SEO ,premium
+C2083,02/10/2024,Goiás,Orgânico/SEO,PREMIUM
+C2084,2024-10-30,RJ,Orgânico/SEO,Premium
+C2085,2025-04-01,SP,organico/seo,Premium
+C2086,2023-09-12,PR,organico/seo,Premium
+C2087,2024-03-19,sao paulo,organico/seo,Premium
+C2088,2025-05-24,SP,Orgânico/SEO,premium
+C2089,2025-03-06,Santa Catarina,Orgânico/SEO,Premium
+C2090,29/08/2025,MG,Orgânico/SEO,premium
+C2091,2025-06-21,rj,Orgânico/SEO ,PREMIUM
+C2092,11/07/2025,ba,organico/seo,premium
+C2093,2024-10-18,PE,organico/seo,PREMIUM
+C2094,16/10/2025,sp,Orgânico/SEO,Premium
+C2095,2024-08-02,RJ,organico/seo,Premium
+C2096,2025-09-01,rj,Orgânico/SEO,Premium
+C2097,2024-07-14,go,Orgânico/SEO,Premium
+C2098,2024-08-25,PR,Orgânico/SEO,PREMIUM
+C2099,2025-03-09,PE,organico/seo,Premium
+C2100,2024-07-19,SP,Orgânico/SEO,Premium
+C2101,2023-12-29,RJ ,Orgânico/SEO,PREMIUM
+C2102,2025-08-26,SP ,organico/seo,Premium
+C2103,01/09/2024,pr,Orgânico/SEO,premium
+C2104,2025-09-20,rj,Orgânico/SEO,Premium
+C2105,2024-07-20,SP,Orgânico/SEO,Premium
+C2106,2025-10-27,pr,organico/seo,Premium
+C2107,2025-01-01,GO,Orgânico/SEO,Premium
+C2108,2025-05-15,RS,Orgânico/SEO ,PREMIUM
+C2109,2025-05-04,SP,Orgânico/SEO,PREMIUM
+C2110,2024-02-11,sp,Orgânico/SEO,Premium
+C2111,2025-06-22,Distrito Federal,Orgânico/SEO ,Premium
+C2112,2025-10-05,Rio de Janeiro,Orgânico/SEO ,PREMIUM
+C2113,2025-02-17,pe,Orgânico/SEO ,PREMIUM
+C2114,07/10/2025,PR,organico/seo,premium
+C2115,2025-07-17,Rio de Janeiro,Orgânico/SEO,premium
+C2116,21/02/2025,Minas Gerais,organico/seo,PREMIUM
+C2117,2024-09-21,RJ ,Orgânico/SEO,premium
+C2118,2025-07-26,SP ,Orgânico/SEO ,Premium
+C2119,2024-01-29,RJ,Orgânico/SEO,PREMIUM
+C2120,28/11/2024,SP,Orgânico/SEO,PREMIUM
+C2121,22/06/2025,SC,Orgânico/SEO,premium
+C2122,2025-10-04,SP ,Orgânico/SEO,PREMIUM
+C2123,2024-04-04,sp,Orgânico/SEO,premium
+C2124,2023-11-16,São Paulo,Orgânico/SEO,premium
+C2125,2024-05-28,RJ,organico/seo,Premium
+C2126,31/07/2025,São Paulo,organico/seo,Premium
+C2127,2024-10-29,SP,Orgânico/SEO,PREMIUM
+C2128,2023-10-15,SP,Orgânico/SEO,PREMIUM
+C2129,2023-12-06,MG,Orgânico/SEO ,PREMIUM
+C2130,2024-06-01,SP,Orgânico/SEO,premium
+C2131,2024-06-04,MG,Orgânico/SEO ,PREMIUM
+C2132,19/12/2023,mg,Orgânico/SEO,premium
+C2133,05/10/2024,MG,Orgânico/SEO,Premium
+C2134,2024-09-23,sao paulo,organico/seo,Premium
+C2135,2024-02-09,São Paulo,organico/seo,PREMIUM
+C2136,2024-03-07,RJ,Orgânico/SEO ,PREMIUM
+C2137,2025-02-20,SP,Orgânico/SEO,Premium
+C2138,2025-10-11,sao paulo,Orgânico/SEO,Premium
+C2139,2025-11-16,sp,organico/seo,Premium
+C2140,2024-11-27,RJ,Orgânico/SEO,PREMIUM
+C2141,2023-10-02,pr,Orgânico/SEO,premium
+C2142,2025-08-28,SP,Orgânico/SEO,PREMIUM
+C2143,2025-10-09,SP,Orgânico/SEO,PREMIUM
+C2144,2024-04-13,SP,organico/seo,PREMIUM
+C2145,21/07/2024,Rio de Janeiro,Orgânico/SEO,Premium
+C2146,2023-09-22,SP,organico/seo,Premium
+C2147,2025-06-10,mg,Orgânico/SEO ,Premium
+C2148,2025-05-21,RJ,Orgânico/SEO,premium
+C2149,17/09/2023,SP,Orgânico/SEO,Premium
+C2150,2025-03-22,SP,organico/seo,Premium
+C2151,30/07/2024,MG,Orgânico/SEO,PREMIUM
+C2152,2024-11-15,BA,Orgânico/SEO,Premium
+C2153,24/02/2024,PR,Orgânico/SEO,Premium
+C2154,2025-06-22,RS,Orgânico/SEO,PREMIUM
+C2155,2024-07-24,SP ,Orgânico/SEO,PREMIUM
+C2156,2025-07-12,Distrito Federal,Orgânico/SEO,PREMIUM
+C2157,30/12/2023,SP,organico/seo,PREMIUM
+C2158,2024-12-20,PR,organico/seo,Premium
+C2159,09/05/2024,rj,Orgânico/SEO ,PREMIUM
+C2160,22/10/2025,São Paulo,Orgânico/SEO ,PREMIUM
+C2161,25/11/2024,MG,organico/seo,Premium
+C2162,05/04/2025,MG,Orgânico/SEO ,premium
+C2163,09/11/2023,GO,organico/seo,premium
+C2164,02/03/2025,BA,Orgânico/SEO ,Premium
+C2165,21/11/2023,RS,organico/seo,Premium
+C2166,2024-06-19,SP,Orgânico/SEO ,Premium
+C2167,2024-02-28,SP,Orgânico/SEO,premium
+C2168,2023-09-02,BA,Orgânico/SEO ,Premium
+C2169,2024-12-18,DF,Orgânico/SEO ,premium
+C2170,2024-03-14,RJ,Orgânico/SEO,premium
+C2171,2025-09-07,RJ,INDICAÇÃO,PREMIUM
+C2172,2025-10-10,RJ,Indicação,Premium
+C2173,26/04/2025,mg,Indicação,premium
+C2174,2025-02-03,SP,indicacao,Premium
+C2175,21/04/2025,São Paulo,Indicação,premium
+C2176,07/09/2024,pe,indicacao,Premium
+C2177,2025-10-24,SP,indicacao,PREMIUM
+C2178,2025-03-29,MG,indicacao,premium
+C2179,2025-03-22,SP,INDICAÇÃO,PREMIUM
+C2180,03/05/2025,Pernambuco,indicacao,premium
+C2181,18/03/2025,sao paulo,indicacao,Premium
+C2182,2025-05-20,MG,Indicação,premium
+C2183,2025-02-20,SP,Indicação,premium
+C2184,02/05/2025,sp,Indicação,PREMIUM
+C2185,2024-10-20,rj,Indicação,PREMIUM
+C2186,2025-05-11,RJ ,Indicação,Premium
+C2187,2024-01-23,RJ,Indicação,PREMIUM
+C2188,2025-03-28,MG,Indicação,premium
+C2189,28/04/2024,go,INDICAÇÃO,PREMIUM
+C2190,26/05/2024,RJ,Indicação,Premium
+C2191,11/12/2024,Rio Grande do Sul,INDICAÇÃO,premium
+C2192,19/01/2025,SP ,Indicação,Premium
+C2193,2025-02-12,SP ,INDICAÇÃO,Premium
+C2194,2024-02-06,rs,Indicação,Premium
+C2195,2024-12-13,SP,Indicação,Premium
+C2196,2024-04-01,sp,Indicação,Premium
+C2197,12/04/2024,DF,Indicação,Premium
+C2198,2025-10-07,rj,INDICAÇÃO,Premium
+C2199,2023-11-21,sp,INDICAÇÃO,premium
+C2200,2024-07-31,sao paulo,indicacao,PREMIUM
+C2201,21/08/2024,RJ,Indicação,PREMIUM
+C2202,17/03/2024,mg,INDICAÇÃO,premium
+C2203,2025-05-29,RJ,Indicação,Premium
+C2204,2024-09-29,sp,indicacao,Premium
+C2205,05/04/2025,Distrito Federal,INDICAÇÃO,premium
+C2206,10/07/2024,MG,Indicação,PREMIUM
+C2207,2025-08-27,BA,indicacao,premium
+C2208,2025-04-13,MG,indicacao,Premium
+C2209,27/05/2024,pr,indicacao,Premium
+C2210,2025-10-19,SP,Indicação,Premium
+C2211,2025-08-01,BA,Indicação,Premium
+C2212,2024-12-23,sp,indicacao,PREMIUM
+C2213,2023-09-14,Santa Catarina,Indicação,Premium
+C2214,2024-12-22,MG,indicacao,PREMIUM
+C2215,13/03/2025,DF,INDICAÇÃO,PREMIUM
+C2216,2024-06-22,Santa Catarina,Indicação,PREMIUM
+C2217,26/12/2023,BA,Indicação,premium
+C2218,01/12/2024,Bahia,indicacao,Premium
+C2219,2025-06-11,sp,indicacao,Premium
+C2220,16/05/2024,rs,Indicação,premium
+C2221,2024-09-04,SP,indicacao,PREMIUM
+C2222,2023-09-01,SP ,Indicação,PREMIUM
+C2223,2025-03-24,MG,Indicação,Premium
+C2224,2025-08-02,BA,Indicação,premium
+C2225,2025-05-21,SP,INDICAÇÃO,premium
+C2226,2024-08-13,Paraná,INDICAÇÃO,PREMIUM
+C2227,2023-10-07,RJ,Indicação,Premium
+C2228,03/10/2024,RJ ,indicacao,PREMIUM
+C2229,2025-10-01,RS,Indicação,Premium
+C2230,2023-11-07,SP ,Indicação,PREMIUM
+C2231,21/02/2024,SP,indicacao,PREMIUM
+C2232,10/07/2025,PR,INDICAÇÃO,premium
+C2233,2024-12-04,RJ,Indicação,Premium
+C2234,2024-01-16,RJ,Indicação,Premium
+C2235,2023-09-20,Paraná,INDICAÇÃO,premium
+C2236,2024-07-29,SP ,Indicação,Premium
+C2237,2024-12-25,pr,Indicação,Premium
+C2238,2025-07-12,São Paulo,INDICAÇÃO,Premium
+C2239,2025-08-16,RJ,indicacao,Premium
+C2240,2024-09-05,PE,Indicação,PREMIUM
+C2241,2024-08-08,rj,Indicação,PREMIUM
+C2242,2025-09-24,sc,indicacao,premium
+C2243,2025-05-22,BA,indicacao,premium
+C2244,2024-02-17,Minas Gerais,indicacao,Premium
+C2245,2025-03-05,DF,Indicação,premium
+C2246,2025-04-02,Goiás,INDICAÇÃO,PREMIUM
+C2247,2024-03-08,PE,Indicação,PREMIUM
+C2248,2025-11-01,SP ,INDICAÇÃO,Premium
+C2249,2024-04-28,São Paulo,INDICAÇÃO,premium
+C2250,2024-11-19,Minas Gerais,Indicação,Premium
+C2251,2024-10-04,SP,indicacao,Premium
+C2252,2025-03-14,SP,Indicação,PREMIUM
+C2253,2025-08-31,RJ,indicacao,premium
+C2254,2024-07-15,MG,indicacao,Premium
+C2255,08/07/2024,sao paulo,INDICAÇÃO,premium
+C2256,2025-05-01,sao paulo,indicacao,Premium
+C2257,2025-10-11,SP,Indicação,Premium
+C2258,2025-09-06,PR,INDICAÇÃO,Premium
+C2259,02/05/2025,Rio de Janeiro,Indicação,premium
+C2260,23/03/2025,Pernambuco,indicacao,Premium
+C2261,2025-05-15,SP,INDICAÇÃO,premium
+C2262,2025-09-28,GO,indicacao,Premium
+C2263,09/09/2023,RS,Indicação,premium
+C2264,20/12/2024,PR,Indicação,Premium
+C2265,2023-09-28,pr,INDICAÇÃO,Premium
+C2266,2024-12-11,GO,INDICAÇÃO,premium
+C2267,2024-07-16,RS,indicacao,premium
+C2268,2024-05-04,PR,Indicação,premium
+C2269,22/08/2025,Santa Catarina,Indicação,Premium
+C2270,2025-03-28,Bahia,Indicação,Premium
+C2271,03/12/2024,SP,indicacao,Premium
+C2272,15/08/2025,sc,INDICAÇÃO,premium
+C2273,2023-11-19,pr,Indicação,PREMIUM
+C2274,2025-02-05,rs,Indicação,PREMIUM
+C2275,05/01/2024,sao paulo,Indicação,Premium
+C2276,2024-03-07,São Paulo,Indicação,Premium
+C2277,2024-01-28,RJ,INDICAÇÃO,premium
+C2278,2024-11-14,PR,indicacao,Premium
+C2279,2025-01-22,sao paulo,Indicação,Premium
+C2280,2025-05-05,RJ ,INDICAÇÃO,Premium
+C2281,22/08/2024,MG,Indicação,premium
+C2282,2025-09-30,BA,Indicação,Premium
+C2283,2024-06-29,SP ,indicacao,Premium
+C2284,2024-01-05,RJ,Indicação,Premium
+C2285,2023-09-30,MG,Indicação,Premium
+C2286,2023-12-13,Paraná,Indicação,premium
+C2287,26/08/2024,RJ,Indicação,PREMIUM
+C2288,2024-07-31,São Paulo,Indicação,premium
+C2289,2025-07-23,RJ ,indicacao,Premium
+C2290,2023-12-11,SP ,INDICAÇÃO,premium
+C2291,31/03/2024,pr,indicacao,PREMIUM
+C2292,2025-11-03,SP,Indicação,PREMIUM
+C2293,24/09/2023,sao paulo,Indicação,premium
+C2294,09/08/2024,Bahia,Indicação,Premium
+C2295,08/02/2024,SP,INDICAÇÃO,Premium
+C2296,2024-11-06,Rio de Janeiro,Indicação,Premium
+C2297,28/10/2025,RS,Indicação,Premium
+C2298,2024-03-02,SP ,Indicação,Premium
+C2299,2024-06-26,Pernambuco,Indicação,Premium
+C2300,29/08/2024,São Paulo,Indicação,Premium
+C2301,2025-06-08,sp,Indicação,premium
+C2302,2025-11-06,pe,Indicação,Premium
+C2303,2023-11-18,Rio de Janeiro,INDICAÇÃO,Premium
+C2304,2024-09-30,MG,Indicação,premium
+C2305,02/05/2025,SP ,Indicação,PREMIUM
+C2306,08/09/2023,pe,Indicação,Premium
+C2307,14/06/2025,mg,indicacao,Premium
+C2308,15/03/2024,PE,Indicação,Premium
+C2309,2024-10-24,pe,Indicação,Premium
+C2310,01/11/2025,BA,Indicação,Premium
+C2311,2025-01-27,RS,INDICAÇÃO,Premium
+C2312,2025-11-10,Rio de Janeiro,Indicação,Premium
+C2313,2025-01-01,RJ,INDICAÇÃO,premium
+C2314,2024-02-18,SP,indicacao,Premium
+C2315,2025-03-15,Bahia,Indicação,Premium
+C2316,2025-01-11,DF,INDICAÇÃO,Premium
+C2317,2024-05-09,RJ ,Indicação,premium
+C2318,2023-11-02,sp,Indicação,Premium
+C2319,2025-02-07,sp,Indicação,premium
+C2320,11/12/2024,pr,Indicação,PREMIUM
+C2321,2025-05-19,Paraná,INDICAÇÃO,PREMIUM
+C2322,11/12/2023,df,indicacao,Premium
+C2323,2024-11-10,DF,indicacao,Premium
+C2324,2025-06-25,MG,Indicação,Premium
+C2325,2025-08-22,PR,INDICAÇÃO,premium
+C2326,2025-06-17,rs,Instagram Ads ,premium
+C2327,2024-03-20,SP,Instagram Ads,Premium
+C2328,10/08/2025,SP ,Instagram Ads,Premium
+C2329,28/10/2023,BA,Instagram Ads ,Premium
+C2330,2025-08-22,São Paulo,Instagram Ads,Premium
+C2331,2025-08-05,SP,Instagram Ads ,PREMIUM
+C2332,2024-10-29,RJ ,Instagram Ads,Premium
+C2333,21/07/2025,RJ,Instagram Ads,PREMIUM
+C2334,2025-07-13,rs,Instagram Ads,PREMIUM
+C2335,2025-07-14,rs,Instagram Ads,Premium
+C2336,2025-06-16,sc,Instagram Ads ,Premium
+C2337,2025-06-26,GO,Instagram Ads,premium
+C2338,11/07/2025,RJ ,instagram ads,Premium
+C2339,2025-05-14,sp,instagram ads,premium
+C2340,19/03/2025,SC,Instagram Ads,premium
+C2341,2025-10-02,GO,instagram ads,Premium
+C2342,2024-09-03,rj,Instagram Ads,premium
+C2343,2025-07-20,SP,Instagram Ads ,Premium
+C2344,17/06/2025,BA,Instagram Ads,Premium
+C2345,2025-08-10,RJ,Instagram Ads ,PREMIUM
+C2346,2024-10-25,SP,instagram ads,Premium
+C2347,2025-08-16,pr,Instagram Ads,premium
+C2348,2025-05-20,Bahia,Instagram Ads ,PREMIUM
+C2349,2024-10-26,SP,Instagram Ads ,Premium
+C2350,2024-12-06,RJ,instagram ads,Premium
+C2351,03/08/2025,Paraná,Instagram Ads ,Premium
+C2352,2025-01-18,BA,Instagram Ads,Premium
+C2353,2024-11-16,RJ,Instagram Ads,PREMIUM
+C2354,19/09/2025,sp,instagram ads,PREMIUM
+C2355,03/10/2025,SP,Instagram Ads ,Premium
+C2356,10/02/2025,RJ ,Instagram Ads,Premium
+C2357,2025-03-23,RJ,Instagram Ads,premium
+C2358,2024-11-17,sc,Instagram Ads,premium
+C2359,18/09/2024,RJ,instagram ads,Premium
+C2360,01/10/2025,Minas Gerais,instagram ads,Premium
+C2361,19/02/2024,RS,Instagram Ads ,Premium
+C2362,2024-01-19,sao paulo,Instagram Ads,premium
+C2363,2024-12-10,Minas Gerais,Instagram Ads,Premium
+C2364,2024-09-09,rj,instagram ads,premium
+C2365,2024-03-08,RJ,instagram ads,Premium
+C2366,2023-11-22,RS,Instagram Ads,Premium
+C2367,26/12/2023,sp,instagram ads,Premium
+C2368,2024-06-01,RJ,Instagram Ads,Premium
+C2369,21/04/2025,SP,instagram ads,Premium
+C2370,2023-10-23,sp,Instagram Ads,PREMIUM
+C2371,2023-11-25,sao paulo,instagram ads,premium
+C2372,2024-04-02,MG,Instagram Ads ,premium
+C2373,2025-08-08,pr,Instagram Ads,Premium
+C2374,11/11/2025,pr,Instagram Ads ,Premium
+C2375,22/08/2024,RJ,Instagram Ads,PREMIUM
+C2376,2023-10-07,BA,Instagram Ads,Premium
+C2377,2023-09-10,SC,Instagram Ads,PREMIUM
+C2378,2025-07-27,Distrito Federal,Instagram Ads,PREMIUM
+C2379,26/08/2024,rj,Instagram Ads,Premium
+C2380,02/11/2023,MG,Instagram Ads ,Premium
+C2381,2025-07-07,rs,Instagram Ads,PREMIUM
+C2382,2024-11-02,Minas Gerais,Instagram Ads,PREMIUM
+C2383,2024-06-10,São Paulo,instagram ads,Premium
+C2384,2024-09-01,SP,Instagram Ads,PREMIUM
+C2385,2024-03-01,mg,Instagram Ads,Premium
+C2386,2025-09-24,sao paulo,Instagram Ads,PREMIUM
+C2387,2025-05-31,RJ ,instagram ads,Premium
+C2388,2024-02-09,sp,Instagram Ads,premium
+C2389,2025-04-18,RJ,Instagram Ads ,PREMIUM
+C2390,24/01/2024,MG,Instagram Ads,Premium
+C2391,02/09/2024,SC,Instagram Ads,Premium
+C2392,2025-04-29,RJ,Instagram Ads,premium
+C2393,2023-09-30,Bahia,Instagram Ads,Premium
+C2394,2025-04-10,SP ,Instagram Ads,Premium
+C2395,2024-03-02,PE,Instagram Ads,premium
+C2396,20/03/2025,MG,instagram ads,PREMIUM
+C2397,2024-10-09,SP ,instagram ads,premium
+C2398,22/09/2023,SC,Instagram Ads,premium
+C2399,10/05/2025,sc,Instagram Ads,Premium
+C2400,2024-03-29,sao paulo,Instagram Ads,PREMIUM
+C2401,2025-10-11,mg,Instagram Ads,premium
+C2402,2025-07-12,sp,Instagram Ads ,Premium
+C2403,2024-02-04,Goiás,Instagram Ads ,premium
+C2404,2024-12-30,SP,Instagram Ads ,PREMIUM
+C2405,2024-06-20,sao paulo,instagram ads,Premium
+C2406,31/12/2024,MG,instagram ads,premium
+C2407,2024-11-25,RJ,Instagram Ads,Premium
+C2408,2024-04-27,sao paulo,Instagram Ads,Premium
+C2409,2025-02-09,sp,instagram ads,premium
+C2410,2024-03-29,São Paulo,Instagram Ads,PREMIUM
+C2411,2025-09-04,SP,Instagram Ads,premium
+C2412,2025-10-06,sp,instagram ads,PREMIUM
+C2413,13/01/2024,SP,Instagram Ads ,Premium
+C2414,2025-04-12,São Paulo,Instagram Ads ,Premium
+C2415,2025-09-22,RJ,Instagram Ads ,Premium
+C2416,2023-12-12,PR,instagram ads,premium
+C2417,22/04/2025,SP,Instagram Ads,Premium
+C2418,2025-09-29,pr,Instagram Ads,Premium
+C2419,2024-03-01,pr,Instagram Ads ,PREMIUM
+C2420,2024-12-15,SP ,instagram ads,Premium
+C2421,2025-06-08,sao paulo,Instagram Ads ,Premium
+C2422,2024-05-28,SP,instagram ads,PREMIUM
+C2423,2024-03-11,MG,Instagram Ads,premium
+C2424,18/07/2024,SP,instagram ads,Premium
+C2425,2024-05-29,SP,Instagram Ads ,Premium
+C2426,2025-04-10,sao paulo,Instagram Ads,Premium
+C2427,2024-06-27,rj,Instagram Ads,Premium
+C2428,2024-07-01,SP,Instagram Ads,premium
+C2429,05/10/2025,Rio de Janeiro,Instagram Ads,PREMIUM
+C2430,2024-12-12,RS,Instagram Ads,Premium
+C2431,2025-09-22,PR,Instagram Ads ,PREMIUM
+C2432,2025-03-29,RJ,Instagram Ads ,Premium
+C2433,2025-08-18,SP,Instagram Ads,Premium
+C2434,2024-02-06,Rio Grande do Sul,Instagram Ads,Premium
+C2435,2025-09-29,sp,Instagram Ads ,PREMIUM
+C2436,2025-03-26,São Paulo,Google Ads ,PREMIUM
+C2437,05/04/2025,sao paulo,Google Ads,Premium
+C2438,2025-07-07,ba,Google Ads ,PREMIUM
+C2439,2025-06-29,SP,google ads,premium
+C2440,2024-10-01,SP,google ads,Premium
+C2441,2025-02-21,Santa Catarina,google ads,Premium
+C2442,2025-06-03,MG,Google Ads,Premium
+C2443,30/10/2024,Bahia,Google Ads ,premium
+C2444,2025-08-07,rj,Google Ads,Premium
+C2445,13/04/2025,rj,Google Ads,premium
+C2446,2025-04-06,São Paulo,Google Ads,Premium
+C2447,17/07/2024,Paraná,Google Ads,Premium
+C2448,2025-08-02,rs,Google Ads ,PREMIUM
+C2449,2025-04-21,BA,Google Ads ,PREMIUM
+C2450,2024-12-10,sp,Google Ads,Premium
+C2451,04/10/2025,rs,Google Ads,Premium
+C2452,2023-10-04,SP,Google Ads,premium
+C2453,15/06/2024,ba,google ads,PREMIUM
+C2454,2024-07-31,RS,Google Ads ,Premium
+C2455,2024-08-05,GO,Google Ads,PREMIUM
+C2456,2025-05-23,PE,Google Ads,premium
+C2457,2025-03-19,Rio de Janeiro,google ads,Premium
+C2458,20/02/2024,sao paulo,Google Ads ,premium
+C2459,06/01/2025,SP ,Google Ads,PREMIUM
+C2460,2025-10-29,Goiás,google ads,premium
+C2461,22/08/2024,rj,Google Ads ,PREMIUM
+C2462,21/09/2025,pr,Google Ads ,PREMIUM
+C2463,2025-02-08,SP,google ads,premium
+C2464,19/09/2025,Bahia,Google Ads ,PREMIUM
+C2465,2025-09-01,SP,google ads,Premium
+C2466,2023-09-14,SP ,Google Ads,Premium
+C2467,2025-06-10,SP,Google Ads,Premium
+C2468,2024-02-01,Pernambuco,Google Ads ,PREMIUM
+C2469,2025-06-29,SP,Google Ads,Premium
+C2470,2025-06-16,mg,google ads,PREMIUM
+C2471,2024-03-28,SP ,Google Ads,PREMIUM
+C2472,24/10/2023,sao paulo,google ads,Premium
+C2473,05/08/2024,SP,Google Ads,Premium
+C2474,2024-05-03,RJ ,google ads,PREMIUM
+C2475,2024-11-22,SP ,Google Ads,Premium
+C2476,06/11/2023,pe,Google Ads ,Premium
+C2477,2023-10-06,sao paulo,Google Ads,Premium
+C2478,2024-08-20,MG,Google Ads ,premium
+C2479,2025-05-16,sao paulo,Google Ads ,PREMIUM
+C2480,13/05/2024,SP ,Google Ads,Premium
+C2481,2024-05-20,rj,google ads,premium
+C2482,2024-01-11,SP,Google Ads,premium
+C2483,2024-04-16,DF,Google Ads,Premium
+C2484,2024-04-30,São Paulo,google ads,PREMIUM
+C2485,2024-03-29,sao paulo,Google Ads ,PREMIUM
+C2486,2024-06-05,Rio de Janeiro,Google Ads,Premium
+C2487,2024-04-17,BA,Google Ads,Premium
+C2488,2025-03-05,sao paulo,Google Ads,Premium
+C2489,2024-05-31,SP,Google Ads,PREMIUM
+C2490,2025-05-04,Rio de Janeiro,Google Ads,premium
+C2491,24/10/2024,Santa Catarina,,premium
+C2492,2025-06-27,PE,,Premium
+C2493,2025-01-02,PE,,Premium
+C2494,2025-01-31,Rio de Janeiro,,Premium
+C2495,2024-12-16,São Paulo,,Premium
+C2496,17/09/2025,pe, ,Premium
+C2497,26/03/2024,GO,,premium
+C2498,2025-11-04,Paraná,,premium
+C2499,2024-02-15,RJ, ,PREMIUM
+C2500,21/12/2023,MG,,Premium
